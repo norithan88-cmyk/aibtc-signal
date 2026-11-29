@@ -13,11 +13,46 @@
         "fear_greed_value": 11,
         "volume_1h": 10340821.76
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2026-11-29T12:40:13.081545+00:00",
+          "price": 58903.7,
+          "funding_rate_pct": null,
+          "fear_greed_value": 11,
+          "volume_1h": 47349201.31,
+          "delta_price_pct": -0.67
+        },
+        "1h": {
+          "t": "2026-11-29T12:40:13.081545+00:00",
+          "price": 58903.7,
+          "funding_rate_pct": null,
+          "fear_greed_value": 11,
+          "volume_1h": 47349201.31,
+          "delta_price_pct": -0.67
+        },
+        "2h": {
+          "t": "2026-11-29T12:40:13.081545+00:00",
+          "price": 58903.7,
+          "funding_rate_pct": null,
+          "fear_greed_value": 11,
+          "volume_1h": 47349201.31,
+          "delta_price_pct": -0.67
+        },
+        "4h": {
+          "t": "2026-11-29T12:40:13.081545+00:00",
+          "price": 58903.7,
+          "funding_rate_pct": null,
+          "fear_greed_value": 11,
+          "volume_1h": 47349201.31,
+          "delta_price_pct": -0.67
+        }
+      },
+      "flags": [
+        "出来高急増（+358%）"
+      ],
+      "relevance": "medium",
+      "summary": "「週刊仮想通貨ニュース（11/27）｜分離課税の提言・ グーグルのAI論文・BTC採掘の乗っ取りのまとめ」の報道後、BTCは4時間で-0.7%。Fear & Greedも11から11へ横ばい。出来高急増（+358%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "米FRB12月利上げ約99％織り込み、実質金利上昇はビットコインと株の重荷に",
@@ -3176,5 +3211,5 @@
       "finalized": true
     }
   ],
-  "updated_at_utc": "2026-11-29T03:39:48.868478+00:00"
+  "updated_at_utc": "2026-11-29T12:40:13.081545+00:00"
 }
