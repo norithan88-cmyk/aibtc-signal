@@ -13,11 +13,46 @@
         "fear_greed_value": 9,
         "volume_1h": 109346834.55
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-05T18:12:37.079626+00:00",
+          "price": 44450.97,
+          "funding_rate_pct": null,
+          "fear_greed_value": 9,
+          "volume_1h": 245104506.12,
+          "delta_price_pct": -1.15
+        },
+        "1h": {
+          "t": "2026-12-05T18:12:37.079626+00:00",
+          "price": 44450.97,
+          "funding_rate_pct": null,
+          "fear_greed_value": 9,
+          "volume_1h": 245104506.12,
+          "delta_price_pct": -1.15
+        },
+        "2h": {
+          "t": "2026-12-05T18:12:37.079626+00:00",
+          "price": 44450.97,
+          "funding_rate_pct": null,
+          "fear_greed_value": 9,
+          "volume_1h": 245104506.12,
+          "delta_price_pct": -1.15
+        },
+        "4h": {
+          "t": "2026-12-05T18:12:37.079626+00:00",
+          "price": 44450.97,
+          "funding_rate_pct": null,
+          "fear_greed_value": 9,
+          "volume_1h": 245104506.12,
+          "delta_price_pct": -1.15
+        }
+      },
+      "flags": [
+        "出来高急増（+124%）"
+      ],
+      "relevance": "medium",
+      "summary": "「トランプ・メディア、借り入れ直後のビットコイン急落で追加担保　40億円拠出」の報道後、BTCは4時間で-1.1%。Fear & Greedも9から9へ横ばい。出来高急増（+124%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "仕様変更なしでビットコインを量子攻撃から守れる、エスプレッソが新手法を発表",
@@ -32,11 +67,46 @@
         "fear_greed_value": 9,
         "volume_1h": 109346834.55
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-05T18:12:37.079626+00:00",
+          "price": 44450.97,
+          "funding_rate_pct": null,
+          "fear_greed_value": 9,
+          "volume_1h": 245104506.12,
+          "delta_price_pct": -1.15
+        },
+        "1h": {
+          "t": "2026-12-05T18:12:37.079626+00:00",
+          "price": 44450.97,
+          "funding_rate_pct": null,
+          "fear_greed_value": 9,
+          "volume_1h": 245104506.12,
+          "delta_price_pct": -1.15
+        },
+        "2h": {
+          "t": "2026-12-05T18:12:37.079626+00:00",
+          "price": 44450.97,
+          "funding_rate_pct": null,
+          "fear_greed_value": 9,
+          "volume_1h": 245104506.12,
+          "delta_price_pct": -1.15
+        },
+        "4h": {
+          "t": "2026-12-05T18:12:37.079626+00:00",
+          "price": 44450.97,
+          "funding_rate_pct": null,
+          "fear_greed_value": 9,
+          "volume_1h": 245104506.12,
+          "delta_price_pct": -1.15
+        }
+      },
+      "flags": [
+        "出来高急増（+124%）"
+      ],
+      "relevance": "medium",
+      "summary": "「仕様変更なしでビットコインを量子攻撃から守れる、エスプレッソが新手法を発表」の報道後、BTCは4時間で-1.1%。Fear & Greedも9から9へ横ばい。出来高急増（+124%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "採掘プール大手F2Pool、ビットコインの量子対策案を支持",
@@ -51,11 +121,46 @@
         "fear_greed_value": 9,
         "volume_1h": 109346834.55
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-05T18:12:37.079626+00:00",
+          "price": 44450.97,
+          "funding_rate_pct": null,
+          "fear_greed_value": 9,
+          "volume_1h": 245104506.12,
+          "delta_price_pct": -1.15
+        },
+        "1h": {
+          "t": "2026-12-05T18:12:37.079626+00:00",
+          "price": 44450.97,
+          "funding_rate_pct": null,
+          "fear_greed_value": 9,
+          "volume_1h": 245104506.12,
+          "delta_price_pct": -1.15
+        },
+        "2h": {
+          "t": "2026-12-05T18:12:37.079626+00:00",
+          "price": 44450.97,
+          "funding_rate_pct": null,
+          "fear_greed_value": 9,
+          "volume_1h": 245104506.12,
+          "delta_price_pct": -1.15
+        },
+        "4h": {
+          "t": "2026-12-05T18:12:37.079626+00:00",
+          "price": 44450.97,
+          "funding_rate_pct": null,
+          "fear_greed_value": 9,
+          "volume_1h": 245104506.12,
+          "delta_price_pct": -1.15
+        }
+      },
+      "flags": [
+        "出来高急増（+124%）"
+      ],
+      "relevance": "medium",
+      "summary": "「採掘プール大手F2Pool、ビットコインの量子対策案を支持」の報道後、BTCは4時間で-1.1%。Fear & Greedも9から9へ横ばい。出来高急増（+124%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "ビットコイン年初来安値更新、暗号解読の噂とメタプラネットなどDAT企業を巡る懸念｜仮想NISHI",
@@ -70,11 +175,46 @@
         "fear_greed_value": 9,
         "volume_1h": 109346834.55
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-05T18:12:37.079626+00:00",
+          "price": 44450.97,
+          "funding_rate_pct": null,
+          "fear_greed_value": 9,
+          "volume_1h": 245104506.12,
+          "delta_price_pct": -1.15
+        },
+        "1h": {
+          "t": "2026-12-05T18:12:37.079626+00:00",
+          "price": 44450.97,
+          "funding_rate_pct": null,
+          "fear_greed_value": 9,
+          "volume_1h": 245104506.12,
+          "delta_price_pct": -1.15
+        },
+        "2h": {
+          "t": "2026-12-05T18:12:37.079626+00:00",
+          "price": 44450.97,
+          "funding_rate_pct": null,
+          "fear_greed_value": 9,
+          "volume_1h": 245104506.12,
+          "delta_price_pct": -1.15
+        },
+        "4h": {
+          "t": "2026-12-05T18:12:37.079626+00:00",
+          "price": 44450.97,
+          "funding_rate_pct": null,
+          "fear_greed_value": 9,
+          "volume_1h": 245104506.12,
+          "delta_price_pct": -1.15
+        }
+      },
+      "flags": [
+        "出来高急増（+124%）"
+      ],
+      "relevance": "medium",
+      "summary": "「ビットコイン年初来安値更新、暗号解読の噂とメタプラネットなどDAT企業を巡る懸念｜仮想NISHI」の報道後、BTCは4時間で-1.1%。Fear & Greedも9から9へ横ばい。出来高急増（+124%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "「ビットコインの電子署名を脅かしうる成果は得ていない」、オープンAI科学者が噂を否定",
@@ -3087,5 +3227,5 @@
       "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-05T09:15:49.031179+00:00"
+  "updated_at_utc": "2026-12-05T18:12:37.079626+00:00"
 }
