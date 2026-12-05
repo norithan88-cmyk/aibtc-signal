@@ -1,6 +1,82 @@
 {
   "events": [
     {
+      "title": "トランプ・メディア、借り入れ直後のビットコイン急落で追加担保　40億円拠出",
+      "link": "https://coinpost.jp/?p=750875",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-05T07:00:27+00:00",
+      "detected_at_utc": "2026-12-05T09:15:49.031179+00:00",
+      "baseline": {
+        "t": "2026-12-05T09:15:49.031179+00:00",
+        "price": 44966.01,
+        "funding_rate_pct": null,
+        "fear_greed_value": 9,
+        "volume_1h": 109346834.55
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
+      "title": "仕様変更なしでビットコインを量子攻撃から守れる、エスプレッソが新手法を発表",
+      "link": "https://coinpost.jp/?p=750849",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-05T05:00:02+00:00",
+      "detected_at_utc": "2026-12-05T09:15:49.031179+00:00",
+      "baseline": {
+        "t": "2026-12-05T09:15:49.031179+00:00",
+        "price": 44966.01,
+        "funding_rate_pct": null,
+        "fear_greed_value": 9,
+        "volume_1h": 109346834.55
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
+      "title": "採掘プール大手F2Pool、ビットコインの量子対策案を支持",
+      "link": "https://coinpost.jp/?p=750850",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-05T04:00:04+00:00",
+      "detected_at_utc": "2026-12-05T09:15:49.031179+00:00",
+      "baseline": {
+        "t": "2026-12-05T09:15:49.031179+00:00",
+        "price": 44966.01,
+        "funding_rate_pct": null,
+        "fear_greed_value": 9,
+        "volume_1h": 109346834.55
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
+      "title": "ビットコイン年初来安値更新、暗号解読の噂とメタプラネットなどDAT企業を巡る懸念｜仮想NISHI",
+      "link": "https://coinpost.jp/?p=750830",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-05T01:15:43+00:00",
+      "detected_at_utc": "2026-12-05T09:15:49.031179+00:00",
+      "baseline": {
+        "t": "2026-12-05T09:15:49.031179+00:00",
+        "price": 44966.01,
+        "funding_rate_pct": null,
+        "fear_greed_value": 9,
+        "volume_1h": 109346834.55
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
       "title": "「ビットコインの電子署名を脅かしうる成果は得ていない」、オープンAI科学者が噂を否定",
       "link": "https://coinpost.jp/?p=750821",
       "source": "CoinPost",
@@ -13,11 +89,44 @@
         "fear_greed_value": 9,
         "volume_1h": 395243398.2
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-05T09:15:49.031179+00:00",
+          "price": 44966.01,
+          "funding_rate_pct": null,
+          "fear_greed_value": 9,
+          "volume_1h": 109346834.55,
+          "delta_price_pct": 1.04
+        },
+        "1h": {
+          "t": "2026-12-05T09:15:49.031179+00:00",
+          "price": 44966.01,
+          "funding_rate_pct": null,
+          "fear_greed_value": 9,
+          "volume_1h": 109346834.55,
+          "delta_price_pct": 1.04
+        },
+        "2h": {
+          "t": "2026-12-05T09:15:49.031179+00:00",
+          "price": 44966.01,
+          "funding_rate_pct": null,
+          "fear_greed_value": 9,
+          "volume_1h": 109346834.55,
+          "delta_price_pct": 1.04
+        },
+        "4h": {
+          "t": "2026-12-05T09:15:49.031179+00:00",
+          "price": 44966.01,
+          "funding_rate_pct": null,
+          "fear_greed_value": 9,
+          "volume_1h": 109346834.55,
+          "delta_price_pct": 1.04
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「「ビットコインの電子署名を脅かしうる成果は得ていない」、オープンAI科学者が噂を否定」の報道後、BTCは4時間で+1.0%。Fear & Greedも9から9へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "米上場トゥエンティワンが押し目買い、ビットコイン保有量でメタプラネット抜き上場企業2位に",
@@ -32,11 +141,44 @@
         "fear_greed_value": 9,
         "volume_1h": 395243398.2
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-05T09:15:49.031179+00:00",
+          "price": 44966.01,
+          "funding_rate_pct": null,
+          "fear_greed_value": 9,
+          "volume_1h": 109346834.55,
+          "delta_price_pct": 1.04
+        },
+        "1h": {
+          "t": "2026-12-05T09:15:49.031179+00:00",
+          "price": 44966.01,
+          "funding_rate_pct": null,
+          "fear_greed_value": 9,
+          "volume_1h": 109346834.55,
+          "delta_price_pct": 1.04
+        },
+        "2h": {
+          "t": "2026-12-05T09:15:49.031179+00:00",
+          "price": 44966.01,
+          "funding_rate_pct": null,
+          "fear_greed_value": 9,
+          "volume_1h": 109346834.55,
+          "delta_price_pct": 1.04
+        },
+        "4h": {
+          "t": "2026-12-05T09:15:49.031179+00:00",
+          "price": 44966.01,
+          "funding_rate_pct": null,
+          "fear_greed_value": 9,
+          "volume_1h": 109346834.55,
+          "delta_price_pct": 1.04
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「米上場トゥエンティワンが押し目買い、ビットコイン保有量でメタプラネット抜き上場企業2位に」の報道後、BTCは4時間で+1.0%。Fear & Greedも9から9へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "英大手銀、ビットコインの年末価格予想を10万ドルから6万ドルに引き下げ　AI・量子リスクを受け",
@@ -51,11 +193,44 @@
         "fear_greed_value": 9,
         "volume_1h": 395243398.2
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-05T09:15:49.031179+00:00",
+          "price": 44966.01,
+          "funding_rate_pct": null,
+          "fear_greed_value": 9,
+          "volume_1h": 109346834.55,
+          "delta_price_pct": 1.04
+        },
+        "1h": {
+          "t": "2026-12-05T09:15:49.031179+00:00",
+          "price": 44966.01,
+          "funding_rate_pct": null,
+          "fear_greed_value": 9,
+          "volume_1h": 109346834.55,
+          "delta_price_pct": 1.04
+        },
+        "2h": {
+          "t": "2026-12-05T09:15:49.031179+00:00",
+          "price": 44966.01,
+          "funding_rate_pct": null,
+          "fear_greed_value": 9,
+          "volume_1h": 109346834.55,
+          "delta_price_pct": 1.04
+        },
+        "4h": {
+          "t": "2026-12-05T09:15:49.031179+00:00",
+          "price": 44966.01,
+          "funding_rate_pct": null,
+          "fear_greed_value": 9,
+          "volume_1h": 109346834.55,
+          "delta_price_pct": 1.04
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「英大手銀、ビットコインの年末価格予想を10万ドルから6万ドルに引き下げ　AI・量子リスクを受け」の報道後、BTCは4時間で+1.0%。Fear & Greedも9から9へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "ビットコインの「量子パニック」はIT企業の宣伝効果、セイラーが指摘",
@@ -70,11 +245,44 @@
         "fear_greed_value": 9,
         "volume_1h": 395243398.2
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-05T09:15:49.031179+00:00",
+          "price": 44966.01,
+          "funding_rate_pct": null,
+          "fear_greed_value": 9,
+          "volume_1h": 109346834.55,
+          "delta_price_pct": 1.04
+        },
+        "1h": {
+          "t": "2026-12-05T09:15:49.031179+00:00",
+          "price": 44966.01,
+          "funding_rate_pct": null,
+          "fear_greed_value": 9,
+          "volume_1h": 109346834.55,
+          "delta_price_pct": 1.04
+        },
+        "2h": {
+          "t": "2026-12-05T09:15:49.031179+00:00",
+          "price": 44966.01,
+          "funding_rate_pct": null,
+          "fear_greed_value": 9,
+          "volume_1h": 109346834.55,
+          "delta_price_pct": 1.04
+        },
+        "4h": {
+          "t": "2026-12-05T09:15:49.031179+00:00",
+          "price": 44966.01,
+          "funding_rate_pct": null,
+          "fear_greed_value": 9,
+          "volume_1h": 109346834.55,
+          "delta_price_pct": 1.04
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「ビットコインの「量子パニック」はIT企業の宣伝効果、セイラーが指摘」の報道後、BTCは4時間で+1.0%。Fear & Greedも9から9へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "ブラックロックなどが支援するビットコイン業界団体、米NSA警告の根拠共有を要請",
@@ -89,11 +297,44 @@
         "fear_greed_value": 9,
         "volume_1h": 395243398.2
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-05T09:15:49.031179+00:00",
+          "price": 44966.01,
+          "funding_rate_pct": null,
+          "fear_greed_value": 9,
+          "volume_1h": 109346834.55,
+          "delta_price_pct": 1.04
+        },
+        "1h": {
+          "t": "2026-12-05T09:15:49.031179+00:00",
+          "price": 44966.01,
+          "funding_rate_pct": null,
+          "fear_greed_value": 9,
+          "volume_1h": 109346834.55,
+          "delta_price_pct": 1.04
+        },
+        "2h": {
+          "t": "2026-12-05T09:15:49.031179+00:00",
+          "price": 44966.01,
+          "funding_rate_pct": null,
+          "fear_greed_value": 9,
+          "volume_1h": 109346834.55,
+          "delta_price_pct": 1.04
+        },
+        "4h": {
+          "t": "2026-12-05T09:15:49.031179+00:00",
+          "price": 44966.01,
+          "funding_rate_pct": null,
+          "fear_greed_value": 9,
+          "volume_1h": 109346834.55,
+          "delta_price_pct": 1.04
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「ブラックロックなどが支援するビットコイン業界団体、米NSA警告の根拠共有を要請」の報道後、BTCは4時間で+1.0%。Fear & Greedも9から9へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "ビットコインが一時4万7000ドル台に急落、時価総額1兆ドル割れ　暗号技術巡る不安広がる",
@@ -108,11 +349,44 @@
         "fear_greed_value": 9,
         "volume_1h": 395243398.2
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-05T09:15:49.031179+00:00",
+          "price": 44966.01,
+          "funding_rate_pct": null,
+          "fear_greed_value": 9,
+          "volume_1h": 109346834.55,
+          "delta_price_pct": 1.04
+        },
+        "1h": {
+          "t": "2026-12-05T09:15:49.031179+00:00",
+          "price": 44966.01,
+          "funding_rate_pct": null,
+          "fear_greed_value": 9,
+          "volume_1h": 109346834.55,
+          "delta_price_pct": 1.04
+        },
+        "2h": {
+          "t": "2026-12-05T09:15:49.031179+00:00",
+          "price": 44966.01,
+          "funding_rate_pct": null,
+          "fear_greed_value": 9,
+          "volume_1h": 109346834.55,
+          "delta_price_pct": 1.04
+        },
+        "4h": {
+          "t": "2026-12-05T09:15:49.031179+00:00",
+          "price": 44966.01,
+          "funding_rate_pct": null,
+          "fear_greed_value": 9,
+          "volume_1h": 109346834.55,
+          "delta_price_pct": 1.04
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「ビットコインが一時4万7000ドル台に急落、時価総額1兆ドル割れ　暗号技術巡る不安広がる」の報道後、BTCは4時間で+1.0%。Fear & Greedも9から9へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "ビットコイン急落、CZ氏やセイラー氏ら業界幹部が量子懸念に反論",
@@ -2811,226 +3085,7 @@
       "relevance": "medium",
       "summary": "「ナスダック上場ネクスト・テクノロジー、500ビットコイン売却　AI開発へ」の報道後、BTCは4時間で+4.0%。Fear & Greedも13から13へ横ばい。価格急変（+4.0%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": true
-    },
-    {
-      "title": "なぜ167億円相当のビットコインが不正流出したのか？　ハードウォレット「コールドカード」が原因報告",
-      "link": "https://coinpost.jp/?p=749430",
-      "source": "CoinPost",
-      "published_at_utc": "2026-11-25T06:15:23+00:00",
-      "detected_at_utc": "2026-11-25T15:26:25.618304+00:00",
-      "baseline": {
-        "t": "2026-11-25T15:26:25.618304+00:00",
-        "price": 58068.0,
-        "funding_rate_pct": null,
-        "fear_greed_value": 13,
-        "volume_1h": 140215642.2
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-11-25T23:44:55.010864+00:00",
-          "price": 60382.01,
-          "funding_rate_pct": null,
-          "fear_greed_value": 13,
-          "volume_1h": 28348283.74,
-          "delta_price_pct": 3.99
-        },
-        "1h": {
-          "t": "2026-11-25T23:44:55.010864+00:00",
-          "price": 60382.01,
-          "funding_rate_pct": null,
-          "fear_greed_value": 13,
-          "volume_1h": 28348283.74,
-          "delta_price_pct": 3.99
-        },
-        "2h": {
-          "t": "2026-11-25T23:44:55.010864+00:00",
-          "price": 60382.01,
-          "funding_rate_pct": null,
-          "fear_greed_value": 13,
-          "volume_1h": 28348283.74,
-          "delta_price_pct": 3.99
-        },
-        "4h": {
-          "t": "2026-11-25T23:44:55.010864+00:00",
-          "price": 60382.01,
-          "funding_rate_pct": null,
-          "fear_greed_value": 13,
-          "volume_1h": 28348283.74,
-          "delta_price_pct": 3.99
-        }
-      },
-      "flags": [
-        "価格急変（+4.0%）"
-      ],
-      "relevance": "medium",
-      "summary": "「なぜ167億円相当のビットコインが不正流出したのか？　ハードウォレット「コールドカード」が原因報告」の報道後、BTCは4時間で+4.0%。Fear & Greedも13から13へ横ばい。価格急変（+4.0%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
-    },
-    {
-      "title": "米マイニング大手クリーンスパーク、ビットコイン評価益で4Q黒字　売上46％減",
-      "link": "https://coinpost.jp/?p=749409",
-      "source": "CoinPost",
-      "published_at_utc": "2026-11-25T01:15:21+00:00",
-      "detected_at_utc": "2026-11-25T04:56:34.848517+00:00",
-      "baseline": {
-        "t": "2026-11-25T04:56:34.848517+00:00",
-        "price": 59219.99,
-        "funding_rate_pct": null,
-        "fear_greed_value": 13,
-        "volume_1h": 38120202.94
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-11-25T15:26:25.618304+00:00",
-          "price": 58068.0,
-          "funding_rate_pct": null,
-          "fear_greed_value": 13,
-          "volume_1h": 140215642.2,
-          "delta_price_pct": -1.95
-        },
-        "1h": {
-          "t": "2026-11-25T15:26:25.618304+00:00",
-          "price": 58068.0,
-          "funding_rate_pct": null,
-          "fear_greed_value": 13,
-          "volume_1h": 140215642.2,
-          "delta_price_pct": -1.95
-        },
-        "2h": {
-          "t": "2026-11-25T15:26:25.618304+00:00",
-          "price": 58068.0,
-          "funding_rate_pct": null,
-          "fear_greed_value": 13,
-          "volume_1h": 140215642.2,
-          "delta_price_pct": -1.95
-        },
-        "4h": {
-          "t": "2026-11-25T15:26:25.618304+00:00",
-          "price": 58068.0,
-          "funding_rate_pct": null,
-          "fear_greed_value": 13,
-          "volume_1h": 140215642.2,
-          "delta_price_pct": -1.95
-        }
-      },
-      "flags": [
-        "価格急変（-1.9%）",
-        "出来高急増（+268%）"
-      ],
-      "relevance": "high",
-      "summary": "「米マイニング大手クリーンスパーク、ビットコイン評価益で4Q黒字　売上46％減」の報道後、BTCは4時間で-1.9%。Fear & Greedも13から13へ横ばい。価格急変（-1.9%）、出来高急増（+268%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
-    },
-    {
-      "title": "ビットコイン、実現損失がFTX破綻以来の水準に",
-      "link": "https://coinpost.jp/?p=749397",
-      "source": "CoinPost",
-      "published_at_utc": "2026-11-25T00:40:56+00:00",
-      "detected_at_utc": "2026-11-25T04:56:34.848517+00:00",
-      "baseline": {
-        "t": "2026-11-25T04:56:34.848517+00:00",
-        "price": 59219.99,
-        "funding_rate_pct": null,
-        "fear_greed_value": 13,
-        "volume_1h": 38120202.94
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-11-25T15:26:25.618304+00:00",
-          "price": 58068.0,
-          "funding_rate_pct": null,
-          "fear_greed_value": 13,
-          "volume_1h": 140215642.2,
-          "delta_price_pct": -1.95
-        },
-        "1h": {
-          "t": "2026-11-25T15:26:25.618304+00:00",
-          "price": 58068.0,
-          "funding_rate_pct": null,
-          "fear_greed_value": 13,
-          "volume_1h": 140215642.2,
-          "delta_price_pct": -1.95
-        },
-        "2h": {
-          "t": "2026-11-25T15:26:25.618304+00:00",
-          "price": 58068.0,
-          "funding_rate_pct": null,
-          "fear_greed_value": 13,
-          "volume_1h": 140215642.2,
-          "delta_price_pct": -1.95
-        },
-        "4h": {
-          "t": "2026-11-25T15:26:25.618304+00:00",
-          "price": 58068.0,
-          "funding_rate_pct": null,
-          "fear_greed_value": 13,
-          "volume_1h": 140215642.2,
-          "delta_price_pct": -1.95
-        }
-      },
-      "flags": [
-        "価格急変（-1.9%）",
-        "出来高急増（+268%）"
-      ],
-      "relevance": "high",
-      "summary": "「ビットコイン、実現損失がFTX破綻以来の水準に」の報道後、BTCは4時間で-1.9%。Fear & Greedも13から13へ横ばい。価格急変（-1.9%）、出来高急増（+268%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
-    },
-    {
-      "title": "オンド、ビットコイン保有4位ストライブの株式をトークン化",
-      "link": "https://coinpost.jp/?p=749347",
-      "source": "CoinPost",
-      "published_at_utc": "2026-11-24T23:30:32+00:00",
-      "detected_at_utc": "2026-11-25T04:56:34.848517+00:00",
-      "baseline": {
-        "t": "2026-11-25T04:56:34.848517+00:00",
-        "price": 59219.99,
-        "funding_rate_pct": null,
-        "fear_greed_value": 13,
-        "volume_1h": 38120202.94
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-11-25T15:26:25.618304+00:00",
-          "price": 58068.0,
-          "funding_rate_pct": null,
-          "fear_greed_value": 13,
-          "volume_1h": 140215642.2,
-          "delta_price_pct": -1.95
-        },
-        "1h": {
-          "t": "2026-11-25T15:26:25.618304+00:00",
-          "price": 58068.0,
-          "funding_rate_pct": null,
-          "fear_greed_value": 13,
-          "volume_1h": 140215642.2,
-          "delta_price_pct": -1.95
-        },
-        "2h": {
-          "t": "2026-11-25T15:26:25.618304+00:00",
-          "price": 58068.0,
-          "funding_rate_pct": null,
-          "fear_greed_value": 13,
-          "volume_1h": 140215642.2,
-          "delta_price_pct": -1.95
-        },
-        "4h": {
-          "t": "2026-11-25T15:26:25.618304+00:00",
-          "price": 58068.0,
-          "funding_rate_pct": null,
-          "fear_greed_value": 13,
-          "volume_1h": 140215642.2,
-          "delta_price_pct": -1.95
-        }
-      },
-      "flags": [
-        "価格急変（-1.9%）",
-        "出来高急増（+268%）"
-      ],
-      "relevance": "high",
-      "summary": "「オンド、ビットコイン保有4位ストライブの株式をトークン化」の報道後、BTCは4時間で-1.9%。Fear & Greedも13から13へ横ばい。価格急変（-1.9%）、出来高急増（+268%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-05T01:16:52.407965+00:00"
+  "updated_at_utc": "2026-12-05T09:15:49.031179+00:00"
 }
