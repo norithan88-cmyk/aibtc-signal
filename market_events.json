@@ -1,6 +1,44 @@
 {
   "events": [
     {
+      "title": "ビットコイン、暗号解読懸念で840万円台　来週のFOMC・CPIが焦点｜bitbankアナリスト寄稿",
+      "link": "https://coinpost.jp/?p=750757",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-06T02:30:52+00:00",
+      "detected_at_utc": "2026-12-06T07:49:28.810172+00:00",
+      "baseline": {
+        "t": "2026-12-06T07:49:28.810172+00:00",
+        "price": 43967.94,
+        "funding_rate_pct": null,
+        "fear_greed_value": 8,
+        "volume_1h": 71758825.51
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
+      "title": "週刊仮想通貨ニュース（12/4）｜暗号リスク・BTC成長局面分析・MTGOXのBTC移動のまとめ",
+      "link": "https://coinpost.jp/?p=750693",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-06T00:25:37+00:00",
+      "detected_at_utc": "2026-12-06T07:49:28.810172+00:00",
+      "baseline": {
+        "t": "2026-12-06T07:49:28.810172+00:00",
+        "price": 43967.94,
+        "funding_rate_pct": null,
+        "fear_greed_value": 8,
+        "volume_1h": 71758825.51
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
       "title": "トランプ・メディア、借り入れ直後のビットコイン急落で追加担保　40億円拠出",
       "link": "https://coinpost.jp/?p=750875",
       "source": "CoinPost",
@@ -3117,115 +3155,7 @@
       "relevance": "medium",
       "summary": "「ビットコインETF流出、前週の2.4倍に　過去1年で最大＝アナリスト」の報道後、BTCは4時間で+4.0%。Fear & Greedも13から13へ横ばい。価格急変（+4.0%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": true
-    },
-    {
-      "title": "ビットコイン日次新規アドレス数が約5万件増、相場軟調でも＝サンティメント",
-      "link": "https://coinpost.jp/?p=749487",
-      "source": "CoinPost",
-      "published_at_utc": "2026-11-25T08:00:49+00:00",
-      "detected_at_utc": "2026-11-25T15:26:25.618304+00:00",
-      "baseline": {
-        "t": "2026-11-25T15:26:25.618304+00:00",
-        "price": 58068.0,
-        "funding_rate_pct": null,
-        "fear_greed_value": 13,
-        "volume_1h": 140215642.2
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-11-25T23:44:55.010864+00:00",
-          "price": 60382.01,
-          "funding_rate_pct": null,
-          "fear_greed_value": 13,
-          "volume_1h": 28348283.74,
-          "delta_price_pct": 3.99
-        },
-        "1h": {
-          "t": "2026-11-25T23:44:55.010864+00:00",
-          "price": 60382.01,
-          "funding_rate_pct": null,
-          "fear_greed_value": 13,
-          "volume_1h": 28348283.74,
-          "delta_price_pct": 3.99
-        },
-        "2h": {
-          "t": "2026-11-25T23:44:55.010864+00:00",
-          "price": 60382.01,
-          "funding_rate_pct": null,
-          "fear_greed_value": 13,
-          "volume_1h": 28348283.74,
-          "delta_price_pct": 3.99
-        },
-        "4h": {
-          "t": "2026-11-25T23:44:55.010864+00:00",
-          "price": 60382.01,
-          "funding_rate_pct": null,
-          "fear_greed_value": 13,
-          "volume_1h": 28348283.74,
-          "delta_price_pct": 3.99
-        }
-      },
-      "flags": [
-        "価格急変（+4.0%）"
-      ],
-      "relevance": "medium",
-      "summary": "「ビットコイン日次新規アドレス数が約5万件増、相場軟調でも＝サンティメント」の報道後、BTCは4時間で+4.0%。Fear & Greedも13から13へ横ばい。価格急変（+4.0%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
-    },
-    {
-      "title": "ナスダック上場ネクスト・テクノロジー、500ビットコイン売却　AI開発へ",
-      "link": "https://coinpost.jp/?p=749473",
-      "source": "CoinPost",
-      "published_at_utc": "2026-11-25T07:30:36+00:00",
-      "detected_at_utc": "2026-11-25T15:26:25.618304+00:00",
-      "baseline": {
-        "t": "2026-11-25T15:26:25.618304+00:00",
-        "price": 58068.0,
-        "funding_rate_pct": null,
-        "fear_greed_value": 13,
-        "volume_1h": 140215642.2
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-11-25T23:44:55.010864+00:00",
-          "price": 60382.01,
-          "funding_rate_pct": null,
-          "fear_greed_value": 13,
-          "volume_1h": 28348283.74,
-          "delta_price_pct": 3.99
-        },
-        "1h": {
-          "t": "2026-11-25T23:44:55.010864+00:00",
-          "price": 60382.01,
-          "funding_rate_pct": null,
-          "fear_greed_value": 13,
-          "volume_1h": 28348283.74,
-          "delta_price_pct": 3.99
-        },
-        "2h": {
-          "t": "2026-11-25T23:44:55.010864+00:00",
-          "price": 60382.01,
-          "funding_rate_pct": null,
-          "fear_greed_value": 13,
-          "volume_1h": 28348283.74,
-          "delta_price_pct": 3.99
-        },
-        "4h": {
-          "t": "2026-11-25T23:44:55.010864+00:00",
-          "price": 60382.01,
-          "funding_rate_pct": null,
-          "fear_greed_value": 13,
-          "volume_1h": 28348283.74,
-          "delta_price_pct": 3.99
-        }
-      },
-      "flags": [
-        "価格急変（+4.0%）"
-      ],
-      "relevance": "medium",
-      "summary": "「ナスダック上場ネクスト・テクノロジー、500ビットコイン売却　AI開発へ」の報道後、BTCは4時間で+4.0%。Fear & Greedも13から13へ横ばい。価格急変（+4.0%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-06T00:14:04.325456+00:00"
+  "updated_at_utc": "2026-12-06T07:49:28.810172+00:00"
 }
