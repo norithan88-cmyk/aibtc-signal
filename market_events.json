@@ -13,11 +13,46 @@
         "fear_greed_value": 8,
         "volume_1h": 71758825.51
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-06T16:43:28.864200+00:00",
+          "price": 46763.21,
+          "funding_rate_pct": null,
+          "fear_greed_value": 8,
+          "volume_1h": 90255440.26,
+          "delta_price_pct": 6.36
+        },
+        "1h": {
+          "t": "2026-12-06T16:43:28.864200+00:00",
+          "price": 46763.21,
+          "funding_rate_pct": null,
+          "fear_greed_value": 8,
+          "volume_1h": 90255440.26,
+          "delta_price_pct": 6.36
+        },
+        "2h": {
+          "t": "2026-12-06T16:43:28.864200+00:00",
+          "price": 46763.21,
+          "funding_rate_pct": null,
+          "fear_greed_value": 8,
+          "volume_1h": 90255440.26,
+          "delta_price_pct": 6.36
+        },
+        "4h": {
+          "t": "2026-12-06T16:43:28.864200+00:00",
+          "price": 46763.21,
+          "funding_rate_pct": null,
+          "fear_greed_value": 8,
+          "volume_1h": 90255440.26,
+          "delta_price_pct": 6.36
+        }
+      },
+      "flags": [
+        "価格急変（+6.4%）"
+      ],
+      "relevance": "medium",
+      "summary": "「ビットコイン、暗号解読懸念で840万円台　来週のFOMC・CPIが焦点｜bitbankアナリスト寄稿」の報道後、BTCは4時間で+6.4%。Fear & Greedも8から8へ横ばい。価格急変（+6.4%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "週刊仮想通貨ニュース（12/4）｜暗号リスク・BTC成長局面分析・MTGOXのBTC移動のまとめ",
@@ -32,11 +67,46 @@
         "fear_greed_value": 8,
         "volume_1h": 71758825.51
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-06T16:43:28.864200+00:00",
+          "price": 46763.21,
+          "funding_rate_pct": null,
+          "fear_greed_value": 8,
+          "volume_1h": 90255440.26,
+          "delta_price_pct": 6.36
+        },
+        "1h": {
+          "t": "2026-12-06T16:43:28.864200+00:00",
+          "price": 46763.21,
+          "funding_rate_pct": null,
+          "fear_greed_value": 8,
+          "volume_1h": 90255440.26,
+          "delta_price_pct": 6.36
+        },
+        "2h": {
+          "t": "2026-12-06T16:43:28.864200+00:00",
+          "price": 46763.21,
+          "funding_rate_pct": null,
+          "fear_greed_value": 8,
+          "volume_1h": 90255440.26,
+          "delta_price_pct": 6.36
+        },
+        "4h": {
+          "t": "2026-12-06T16:43:28.864200+00:00",
+          "price": 46763.21,
+          "funding_rate_pct": null,
+          "fear_greed_value": 8,
+          "volume_1h": 90255440.26,
+          "delta_price_pct": 6.36
+        }
+      },
+      "flags": [
+        "価格急変（+6.4%）"
+      ],
+      "relevance": "medium",
+      "summary": "「週刊仮想通貨ニュース（12/4）｜暗号リスク・BTC成長局面分析・MTGOXのBTC移動のまとめ」の報道後、BTCは4時間で+6.4%。Fear & Greedも8から8へ横ばい。価格急変（+6.4%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "トランプ・メディア、借り入れ直後のビットコイン急落で追加担保　40億円拠出",
@@ -3157,5 +3227,5 @@
       "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-06T07:49:28.810172+00:00"
+  "updated_at_utc": "2026-12-06T16:43:28.864200+00:00"
 }
