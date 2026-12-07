@@ -1,6 +1,44 @@
 {
   "events": [
     {
+      "title": "リミックスポイント、10億円でビットコイン127.5BTC追加購入",
+      "link": "https://coinpost.jp/?p=750937",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-07T02:00:49+00:00",
+      "detected_at_utc": "2026-12-07T04:09:43.548703+00:00",
+      "baseline": {
+        "t": "2026-12-07T04:09:43.548703+00:00",
+        "price": 47250.39,
+        "funding_rate_pct": null,
+        "fear_greed_value": 6,
+        "volume_1h": 69162761.04
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
+      "title": "ビットコイン耐量子化、1月末に提案へ　バック氏「重い作業はすでに終わった」",
+      "link": "https://coinpost.jp/?p=750903",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-06T23:00:56+00:00",
+      "detected_at_utc": "2026-12-07T04:09:43.548703+00:00",
+      "baseline": {
+        "t": "2026-12-07T04:09:43.548703+00:00",
+        "price": 47250.39,
+        "funding_rate_pct": null,
+        "fear_greed_value": 6,
+        "volume_1h": 69162761.04
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
       "title": "セイラー氏、ビットコイン量子対策の3段階を提示　コイン凍結は支持せず",
       "link": "https://coinpost.jp/?p=750899",
       "source": "CoinPost",
@@ -13,11 +51,46 @@
         "fear_greed_value": 8,
         "volume_1h": 61571627.63
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-07T04:09:43.548703+00:00",
+          "price": 47250.39,
+          "funding_rate_pct": null,
+          "fear_greed_value": 6,
+          "volume_1h": 69162761.04,
+          "delta_price_pct": 3.21
+        },
+        "1h": {
+          "t": "2026-12-07T04:09:43.548703+00:00",
+          "price": 47250.39,
+          "funding_rate_pct": null,
+          "fear_greed_value": 6,
+          "volume_1h": 69162761.04,
+          "delta_price_pct": 3.21
+        },
+        "2h": {
+          "t": "2026-12-07T04:09:43.548703+00:00",
+          "price": 47250.39,
+          "funding_rate_pct": null,
+          "fear_greed_value": 6,
+          "volume_1h": 69162761.04,
+          "delta_price_pct": 3.21
+        },
+        "4h": {
+          "t": "2026-12-07T04:09:43.548703+00:00",
+          "price": 47250.39,
+          "funding_rate_pct": null,
+          "fear_greed_value": 6,
+          "volume_1h": 69162761.04,
+          "delta_price_pct": 3.21
+        }
+      },
+      "flags": [
+        "価格急変（+3.2%）"
+      ],
+      "relevance": "medium",
+      "summary": "「セイラー氏、ビットコイン量子対策の3段階を提示　コイン凍結は支持せず」の報道後、BTCは4時間で+3.2%。Fear & Greedも8から6へ悪化。価格急変（+3.2%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "ビットコイン、暗号解読懸念で840万円台　来週のFOMC・CPIが焦点｜bitbankアナリスト寄稿",
@@ -3082,115 +3155,7 @@
       "relevance": "medium",
       "summary": "「グーグルのAI論文、RSAやビットコインの暗号に影響なし＝専門家」の報道後、BTCは4時間で-0.8%。Fear & Greedも11から11へ横ばい。出来高急増（+119%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": true
-    },
-    {
-      "title": "チェコ中銀のビットコイン試験保有から1年　保有量・評価額は非開示",
-      "link": "https://coinpost.jp/?p=749480",
-      "source": "CoinPost",
-      "published_at_utc": "2026-11-25T13:00:59+00:00",
-      "detected_at_utc": "2026-11-25T15:26:25.618304+00:00",
-      "baseline": {
-        "t": "2026-11-25T15:26:25.618304+00:00",
-        "price": 58068.0,
-        "funding_rate_pct": null,
-        "fear_greed_value": 13,
-        "volume_1h": 140215642.2
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-11-25T23:44:55.010864+00:00",
-          "price": 60382.01,
-          "funding_rate_pct": null,
-          "fear_greed_value": 13,
-          "volume_1h": 28348283.74,
-          "delta_price_pct": 3.99
-        },
-        "1h": {
-          "t": "2026-11-25T23:44:55.010864+00:00",
-          "price": 60382.01,
-          "funding_rate_pct": null,
-          "fear_greed_value": 13,
-          "volume_1h": 28348283.74,
-          "delta_price_pct": 3.99
-        },
-        "2h": {
-          "t": "2026-11-25T23:44:55.010864+00:00",
-          "price": 60382.01,
-          "funding_rate_pct": null,
-          "fear_greed_value": 13,
-          "volume_1h": 28348283.74,
-          "delta_price_pct": 3.99
-        },
-        "4h": {
-          "t": "2026-11-25T23:44:55.010864+00:00",
-          "price": 60382.01,
-          "funding_rate_pct": null,
-          "fear_greed_value": 13,
-          "volume_1h": 28348283.74,
-          "delta_price_pct": 3.99
-        }
-      },
-      "flags": [
-        "価格急変（+4.0%）"
-      ],
-      "relevance": "medium",
-      "summary": "「チェコ中銀のビットコイン試験保有から1年　保有量・評価額は非開示」の報道後、BTCは4時間で+4.0%。Fear & Greedも13から13へ横ばい。価格急変（+4.0%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
-    },
-    {
-      "title": "ビットコインETF、保有機関2200超　投資アドバイザーが主体",
-      "link": "https://coinpost.jp/?p=749469",
-      "source": "CoinPost",
-      "published_at_utc": "2026-11-25T12:00:52+00:00",
-      "detected_at_utc": "2026-11-25T15:26:25.618304+00:00",
-      "baseline": {
-        "t": "2026-11-25T15:26:25.618304+00:00",
-        "price": 58068.0,
-        "funding_rate_pct": null,
-        "fear_greed_value": 13,
-        "volume_1h": 140215642.2
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-11-25T23:44:55.010864+00:00",
-          "price": 60382.01,
-          "funding_rate_pct": null,
-          "fear_greed_value": 13,
-          "volume_1h": 28348283.74,
-          "delta_price_pct": 3.99
-        },
-        "1h": {
-          "t": "2026-11-25T23:44:55.010864+00:00",
-          "price": 60382.01,
-          "funding_rate_pct": null,
-          "fear_greed_value": 13,
-          "volume_1h": 28348283.74,
-          "delta_price_pct": 3.99
-        },
-        "2h": {
-          "t": "2026-11-25T23:44:55.010864+00:00",
-          "price": 60382.01,
-          "funding_rate_pct": null,
-          "fear_greed_value": 13,
-          "volume_1h": 28348283.74,
-          "delta_price_pct": 3.99
-        },
-        "4h": {
-          "t": "2026-11-25T23:44:55.010864+00:00",
-          "price": 60382.01,
-          "funding_rate_pct": null,
-          "fear_greed_value": 13,
-          "volume_1h": 28348283.74,
-          "delta_price_pct": 3.99
-        }
-      },
-      "flags": [
-        "価格急変（+4.0%）"
-      ],
-      "relevance": "medium",
-      "summary": "「ビットコインETF、保有機関2200超　投資アドバイザーが主体」の報道後、BTCは4時間で+4.0%。Fear & Greedも13から13へ横ばい。価格急変（+4.0%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-06T22:58:02.897389+00:00"
+  "updated_at_utc": "2026-12-07T04:09:43.548703+00:00"
 }
