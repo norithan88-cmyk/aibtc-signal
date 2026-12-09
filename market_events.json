@@ -1,6 +1,25 @@
 {
   "events": [
     {
+      "title": "米上場ゲームストップ、第3四半期にビットコインを売却　約130億円の損失",
+      "link": "https://coinpost.jp/?p=751198",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-09T00:05:04+00:00",
+      "detected_at_utc": "2026-12-09T01:46:12.672180+00:00",
+      "baseline": {
+        "t": "2026-12-09T01:46:12.672180+00:00",
+        "price": 47578.74,
+        "funding_rate_pct": null,
+        "fear_greed_value": 5,
+        "volume_1h": 50461012.96
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
       "title": "米アイオニック、2991BTCを全売却　ビットコイン採掘から撤退へ",
       "link": "https://coinpost.jp/?p=751137",
       "source": "CoinPost",
@@ -13,11 +32,46 @@
         "fear_greed_value": 7,
         "volume_1h": 77730913.33
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-09T01:46:12.672180+00:00",
+          "price": 47578.74,
+          "funding_rate_pct": null,
+          "fear_greed_value": 5,
+          "volume_1h": 50461012.96,
+          "delta_price_pct": 2.07
+        },
+        "1h": {
+          "t": "2026-12-09T01:46:12.672180+00:00",
+          "price": 47578.74,
+          "funding_rate_pct": null,
+          "fear_greed_value": 5,
+          "volume_1h": 50461012.96,
+          "delta_price_pct": 2.07
+        },
+        "2h": {
+          "t": "2026-12-09T01:46:12.672180+00:00",
+          "price": 47578.74,
+          "funding_rate_pct": null,
+          "fear_greed_value": 5,
+          "volume_1h": 50461012.96,
+          "delta_price_pct": 2.07
+        },
+        "4h": {
+          "t": "2026-12-09T01:46:12.672180+00:00",
+          "price": 47578.74,
+          "funding_rate_pct": null,
+          "fear_greed_value": 5,
+          "volume_1h": 50461012.96,
+          "delta_price_pct": 2.07
+        }
+      },
+      "flags": [
+        "価格急変（+2.1%）"
+      ],
+      "relevance": "medium",
+      "summary": "「米アイオニック、2991BTCを全売却　ビットコイン採掘から撤退へ」の報道後、BTCは4時間で+2.1%。Fear & Greedも7から5へ悪化。価格急変（+2.1%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "ストラテジー、配当負担重く　ビットコイン低迷なら28年資金不足も＝分析",
@@ -32,11 +86,46 @@
         "fear_greed_value": 7,
         "volume_1h": 77730913.33
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-09T01:46:12.672180+00:00",
+          "price": 47578.74,
+          "funding_rate_pct": null,
+          "fear_greed_value": 5,
+          "volume_1h": 50461012.96,
+          "delta_price_pct": 2.07
+        },
+        "1h": {
+          "t": "2026-12-09T01:46:12.672180+00:00",
+          "price": 47578.74,
+          "funding_rate_pct": null,
+          "fear_greed_value": 5,
+          "volume_1h": 50461012.96,
+          "delta_price_pct": 2.07
+        },
+        "2h": {
+          "t": "2026-12-09T01:46:12.672180+00:00",
+          "price": 47578.74,
+          "funding_rate_pct": null,
+          "fear_greed_value": 5,
+          "volume_1h": 50461012.96,
+          "delta_price_pct": 2.07
+        },
+        "4h": {
+          "t": "2026-12-09T01:46:12.672180+00:00",
+          "price": 47578.74,
+          "funding_rate_pct": null,
+          "fear_greed_value": 5,
+          "volume_1h": 50461012.96,
+          "delta_price_pct": 2.07
+        }
+      },
+      "flags": [
+        "価格急変（+2.1%）"
+      ],
+      "relevance": "medium",
+      "summary": "「ストラテジー、配当負担重く　ビットコイン低迷なら28年資金不足も＝分析」の報道後、BTCは4時間で+2.1%。Fear & Greedも7から5へ悪化。価格急変（+2.1%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "初期マイナーが1万8450BTC移動　量子リスクへの備えか＝分析",
@@ -51,11 +140,46 @@
         "fear_greed_value": 7,
         "volume_1h": 77730913.33
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-09T01:46:12.672180+00:00",
+          "price": 47578.74,
+          "funding_rate_pct": null,
+          "fear_greed_value": 5,
+          "volume_1h": 50461012.96,
+          "delta_price_pct": 2.07
+        },
+        "1h": {
+          "t": "2026-12-09T01:46:12.672180+00:00",
+          "price": 47578.74,
+          "funding_rate_pct": null,
+          "fear_greed_value": 5,
+          "volume_1h": 50461012.96,
+          "delta_price_pct": 2.07
+        },
+        "2h": {
+          "t": "2026-12-09T01:46:12.672180+00:00",
+          "price": 47578.74,
+          "funding_rate_pct": null,
+          "fear_greed_value": 5,
+          "volume_1h": 50461012.96,
+          "delta_price_pct": 2.07
+        },
+        "4h": {
+          "t": "2026-12-09T01:46:12.672180+00:00",
+          "price": 47578.74,
+          "funding_rate_pct": null,
+          "fear_greed_value": 5,
+          "volume_1h": 50461012.96,
+          "delta_price_pct": 2.07
+        }
+      },
+      "flags": [
+        "価格急変（+2.1%）"
+      ],
+      "relevance": "medium",
+      "summary": "「初期マイナーが1万8450BTC移動　量子リスクへの備えか＝分析」の報道後、BTCは4時間で+2.1%。Fear & Greedも7から5へ悪化。価格急変（+2.1%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "公開鍵を隠せば量子攻撃は防げる？　大手取引所の創業者がビットコインのセルフ防御策を紹介",
@@ -70,11 +194,46 @@
         "fear_greed_value": 7,
         "volume_1h": 77730913.33
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-09T01:46:12.672180+00:00",
+          "price": 47578.74,
+          "funding_rate_pct": null,
+          "fear_greed_value": 5,
+          "volume_1h": 50461012.96,
+          "delta_price_pct": 2.07
+        },
+        "1h": {
+          "t": "2026-12-09T01:46:12.672180+00:00",
+          "price": 47578.74,
+          "funding_rate_pct": null,
+          "fear_greed_value": 5,
+          "volume_1h": 50461012.96,
+          "delta_price_pct": 2.07
+        },
+        "2h": {
+          "t": "2026-12-09T01:46:12.672180+00:00",
+          "price": 47578.74,
+          "funding_rate_pct": null,
+          "fear_greed_value": 5,
+          "volume_1h": 50461012.96,
+          "delta_price_pct": 2.07
+        },
+        "4h": {
+          "t": "2026-12-09T01:46:12.672180+00:00",
+          "price": 47578.74,
+          "funding_rate_pct": null,
+          "fear_greed_value": 5,
+          "volume_1h": 50461012.96,
+          "delta_price_pct": 2.07
+        }
+      },
+      "flags": [
+        "価格急変（+2.1%）"
+      ],
+      "relevance": "medium",
+      "summary": "「公開鍵を隠せば量子攻撃は防げる？　大手取引所の創業者がビットコインのセルフ防御策を紹介」の報道後、BTCは4時間で+2.1%。Fear & Greedも7から5へ悪化。価格急変（+2.1%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "楕円曲線暗号の一部に弱点、10月に判明済み　ビットコイン下落は事前に知る者の売りか",
@@ -3027,62 +3186,7 @@
       "relevance": "high",
       "summary": "「ビットコイン暗号解読の噂は裏付けなし、真の脅威は量子コンピュータ＝専門家」の報道後、BTCは4時間で+2.1%。Fear & Greedも19から12へ悪化。価格急変（+2.1%）、出来高急増（+233%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": true
-    },
-    {
-      "title": "ビットコイン保有企業の価値はどこにあるか　上場3社が語る次の一手",
-      "link": "https://coinpost.jp/?p=749758",
-      "source": "CoinPost",
-      "published_at_utc": "2026-11-30T04:40:17+00:00",
-      "detected_at_utc": "2026-11-30T12:20:48.620676+00:00",
-      "baseline": {
-        "t": "2026-11-30T12:20:48.620676+00:00",
-        "price": 59275.13,
-        "funding_rate_pct": null,
-        "fear_greed_value": 19,
-        "volume_1h": 45964897.29
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-01T02:51:27.276142+00:00",
-          "price": 60494.31,
-          "funding_rate_pct": null,
-          "fear_greed_value": 12,
-          "volume_1h": 153268102.82,
-          "delta_price_pct": 2.06
-        },
-        "1h": {
-          "t": "2026-12-01T02:51:27.276142+00:00",
-          "price": 60494.31,
-          "funding_rate_pct": null,
-          "fear_greed_value": 12,
-          "volume_1h": 153268102.82,
-          "delta_price_pct": 2.06
-        },
-        "2h": {
-          "t": "2026-12-01T02:51:27.276142+00:00",
-          "price": 60494.31,
-          "funding_rate_pct": null,
-          "fear_greed_value": 12,
-          "volume_1h": 153268102.82,
-          "delta_price_pct": 2.06
-        },
-        "4h": {
-          "t": "2026-12-01T02:51:27.276142+00:00",
-          "price": 60494.31,
-          "funding_rate_pct": null,
-          "fear_greed_value": 12,
-          "volume_1h": 153268102.82,
-          "delta_price_pct": 2.06
-        }
-      },
-      "flags": [
-        "価格急変（+2.1%）",
-        "出来高急増（+233%）"
-      ],
-      "relevance": "high",
-      "summary": "「ビットコイン保有企業の価値はどこにあるか　上場3社が語る次の一手」の報道後、BTCは4時間で+2.1%。Fear & Greedも19から12へ悪化。価格急変（+2.1%）、出来高急増（+233%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-08T15:55:47.005447+00:00"
+  "updated_at_utc": "2026-12-09T01:46:12.672180+00:00"
 }
