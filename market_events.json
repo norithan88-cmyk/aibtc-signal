@@ -1,6 +1,63 @@
 {
   "events": [
     {
+      "title": "ビットコイン、暗号解読懸念後退も上げ幅失う　焦点はAI投資に｜bitbankアナリスト寄稿",
+      "link": "https://coinpost.jp/?p=751853",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-13T02:30:10+00:00",
+      "detected_at_utc": "2026-12-13T07:56:04.944559+00:00",
+      "baseline": {
+        "t": "2026-12-13T07:56:04.944559+00:00",
+        "price": 48658.32,
+        "funding_rate_pct": null,
+        "fear_greed_value": 7,
+        "volume_1h": 32403838.09
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
+      "title": "週刊仮想通貨ニュース（12/11）｜量子対策・米FRB利上げ・BTC底打ち分析のまとめ",
+      "link": "https://coinpost.jp/?p=751709",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-13T00:25:43+00:00",
+      "detected_at_utc": "2026-12-13T07:56:04.944559+00:00",
+      "baseline": {
+        "t": "2026-12-13T07:56:04.944559+00:00",
+        "price": 48658.32,
+        "funding_rate_pct": null,
+        "fear_greed_value": 7,
+        "volume_1h": 32403838.09
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
+      "title": "ビットコイン軟調、米国株23時間取引開始とクリスマス休暇を警戒｜仮想NISHI",
+      "link": "https://coinpost.jp/?p=751965",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-13T00:10:57+00:00",
+      "detected_at_utc": "2026-12-13T07:56:04.944559+00:00",
+      "baseline": {
+        "t": "2026-12-13T07:56:04.944559+00:00",
+        "price": 48658.32,
+        "funding_rate_pct": null,
+        "fear_greed_value": 7,
+        "volume_1h": 32403838.09
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
       "title": "量子リスクへの懸念で、ビットコイン供給量の3％超が新アドレスへ移動",
       "link": "https://coinpost.jp/?p=751946",
       "source": "CoinPost",
@@ -13,11 +70,46 @@
         "fear_greed_value": 7,
         "volume_1h": 26590094.57
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-13T07:56:04.944559+00:00",
+          "price": 48658.32,
+          "funding_rate_pct": null,
+          "fear_greed_value": 7,
+          "volume_1h": 32403838.09,
+          "delta_price_pct": 1.98
+        },
+        "1h": {
+          "t": "2026-12-13T07:56:04.944559+00:00",
+          "price": 48658.32,
+          "funding_rate_pct": null,
+          "fear_greed_value": 7,
+          "volume_1h": 32403838.09,
+          "delta_price_pct": 1.98
+        },
+        "2h": {
+          "t": "2026-12-13T07:56:04.944559+00:00",
+          "price": 48658.32,
+          "funding_rate_pct": null,
+          "fear_greed_value": 7,
+          "volume_1h": 32403838.09,
+          "delta_price_pct": 1.98
+        },
+        "4h": {
+          "t": "2026-12-13T07:56:04.944559+00:00",
+          "price": 48658.32,
+          "funding_rate_pct": null,
+          "fear_greed_value": 7,
+          "volume_1h": 32403838.09,
+          "delta_price_pct": 1.98
+        }
+      },
+      "flags": [
+        "価格急変（+2.0%）"
+      ],
+      "relevance": "medium",
+      "summary": "「量子リスクへの懸念で、ビットコイン供給量の3％超が新アドレスへ移動」の報道後、BTCは4時間で+2.0%。Fear & Greedも7から7へ横ばい。価格急変（+2.0%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "ビットコインは環境に良い存在か、2031〜47年にCO2削減が排出上回る可能性＝アナリスト試算",
@@ -32,11 +124,46 @@
         "fear_greed_value": 7,
         "volume_1h": 26590094.57
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-13T07:56:04.944559+00:00",
+          "price": 48658.32,
+          "funding_rate_pct": null,
+          "fear_greed_value": 7,
+          "volume_1h": 32403838.09,
+          "delta_price_pct": 1.98
+        },
+        "1h": {
+          "t": "2026-12-13T07:56:04.944559+00:00",
+          "price": 48658.32,
+          "funding_rate_pct": null,
+          "fear_greed_value": 7,
+          "volume_1h": 32403838.09,
+          "delta_price_pct": 1.98
+        },
+        "2h": {
+          "t": "2026-12-13T07:56:04.944559+00:00",
+          "price": 48658.32,
+          "funding_rate_pct": null,
+          "fear_greed_value": 7,
+          "volume_1h": 32403838.09,
+          "delta_price_pct": 1.98
+        },
+        "4h": {
+          "t": "2026-12-13T07:56:04.944559+00:00",
+          "price": 48658.32,
+          "funding_rate_pct": null,
+          "fear_greed_value": 7,
+          "volume_1h": 32403838.09,
+          "delta_price_pct": 1.98
+        }
+      },
+      "flags": [
+        "価格急変（+2.0%）"
+      ],
+      "relevance": "medium",
+      "summary": "「ビットコインは環境に良い存在か、2031〜47年にCO2削減が排出上回る可能性＝アナリスト試算」の報道後、BTCは4時間で+2.0%。Fear & Greedも7から7へ横ばい。価格急変（+2.0%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "ビル・ゲイツ「AIでビットコインの暗号技術を破れる」と発言　業界リーダーの見解は？",
@@ -51,11 +178,46 @@
         "fear_greed_value": 7,
         "volume_1h": 26590094.57
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-13T07:56:04.944559+00:00",
+          "price": 48658.32,
+          "funding_rate_pct": null,
+          "fear_greed_value": 7,
+          "volume_1h": 32403838.09,
+          "delta_price_pct": 1.98
+        },
+        "1h": {
+          "t": "2026-12-13T07:56:04.944559+00:00",
+          "price": 48658.32,
+          "funding_rate_pct": null,
+          "fear_greed_value": 7,
+          "volume_1h": 32403838.09,
+          "delta_price_pct": 1.98
+        },
+        "2h": {
+          "t": "2026-12-13T07:56:04.944559+00:00",
+          "price": 48658.32,
+          "funding_rate_pct": null,
+          "fear_greed_value": 7,
+          "volume_1h": 32403838.09,
+          "delta_price_pct": 1.98
+        },
+        "4h": {
+          "t": "2026-12-13T07:56:04.944559+00:00",
+          "price": 48658.32,
+          "funding_rate_pct": null,
+          "fear_greed_value": 7,
+          "volume_1h": 32403838.09,
+          "delta_price_pct": 1.98
+        }
+      },
+      "flags": [
+        "価格急変（+2.0%）"
+      ],
+      "relevance": "medium",
+      "summary": "「ビル・ゲイツ「AIでビットコインの暗号技術を破れる」と発言　業界リーダーの見解は？」の報道後、BTCは4時間で+2.0%。Fear & Greedも7から7へ横ばい。価格急変（+2.0%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "第2のビットコイン量子対策、開発者が任意導入の『Hashcover』を提案",
@@ -2921,167 +3083,7 @@
       "relevance": "low",
       "summary": "「ブラックロックなどが支援するビットコイン業界団体、米NSA警告の根拠共有を要請」の報道後、BTCは4時間で+1.0%。Fear & Greedも9から9へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": true
-    },
-    {
-      "title": "ビットコインが一時4万7000ドル台に急落、時価総額1兆ドル割れ　暗号技術巡る不安広がる",
-      "link": "https://coinpost.jp/?p=750809",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-04T20:50:26+00:00",
-      "detected_at_utc": "2026-12-05T01:16:52.407965+00:00",
-      "baseline": {
-        "t": "2026-12-05T01:16:52.407965+00:00",
-        "price": 44503.74,
-        "funding_rate_pct": null,
-        "fear_greed_value": 9,
-        "volume_1h": 395243398.2
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-05T09:15:49.031179+00:00",
-          "price": 44966.01,
-          "funding_rate_pct": null,
-          "fear_greed_value": 9,
-          "volume_1h": 109346834.55,
-          "delta_price_pct": 1.04
-        },
-        "1h": {
-          "t": "2026-12-05T09:15:49.031179+00:00",
-          "price": 44966.01,
-          "funding_rate_pct": null,
-          "fear_greed_value": 9,
-          "volume_1h": 109346834.55,
-          "delta_price_pct": 1.04
-        },
-        "2h": {
-          "t": "2026-12-05T09:15:49.031179+00:00",
-          "price": 44966.01,
-          "funding_rate_pct": null,
-          "fear_greed_value": 9,
-          "volume_1h": 109346834.55,
-          "delta_price_pct": 1.04
-        },
-        "4h": {
-          "t": "2026-12-05T09:15:49.031179+00:00",
-          "price": 44966.01,
-          "funding_rate_pct": null,
-          "fear_greed_value": 9,
-          "volume_1h": 109346834.55,
-          "delta_price_pct": 1.04
-        }
-      },
-      "flags": [],
-      "relevance": "low",
-      "summary": "「ビットコインが一時4万7000ドル台に急落、時価総額1兆ドル割れ　暗号技術巡る不安広がる」の報道後、BTCは4時間で+1.0%。Fear & Greedも9から9へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
-    },
-    {
-      "title": "ビットコイン急落、CZ氏やセイラー氏ら業界幹部が量子懸念に反論",
-      "link": "https://coinpost.jp/?p=750728",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-04T13:30:54+00:00",
-      "detected_at_utc": "2026-12-04T18:27:24.993203+00:00",
-      "baseline": {
-        "t": "2026-12-04T18:27:24.993203+00:00",
-        "price": 49946.83,
-        "funding_rate_pct": null,
-        "fear_greed_value": 6,
-        "volume_1h": 337236288.37
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-05T01:16:52.407965+00:00",
-          "price": 44503.74,
-          "funding_rate_pct": null,
-          "fear_greed_value": 9,
-          "volume_1h": 395243398.2,
-          "delta_price_pct": -10.9
-        },
-        "1h": {
-          "t": "2026-12-05T01:16:52.407965+00:00",
-          "price": 44503.74,
-          "funding_rate_pct": null,
-          "fear_greed_value": 9,
-          "volume_1h": 395243398.2,
-          "delta_price_pct": -10.9
-        },
-        "2h": {
-          "t": "2026-12-05T01:16:52.407965+00:00",
-          "price": 44503.74,
-          "funding_rate_pct": null,
-          "fear_greed_value": 9,
-          "volume_1h": 395243398.2,
-          "delta_price_pct": -10.9
-        },
-        "4h": {
-          "t": "2026-12-05T01:16:52.407965+00:00",
-          "price": 44503.74,
-          "funding_rate_pct": null,
-          "fear_greed_value": 9,
-          "volume_1h": 395243398.2,
-          "delta_price_pct": -10.9
-        }
-      },
-      "flags": [
-        "価格急変（-10.9%）"
-      ],
-      "relevance": "medium",
-      "summary": "「ビットコイン急落、CZ氏やセイラー氏ら業界幹部が量子懸念に反論」の報道後、BTCは4時間で-10.9%。Fear & Greedも6から9へ改善。価格急変（-10.9%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
-    },
-    {
-      "title": "ビットコイン保有者の実現損失、1日約6400億円で過去最大に＝グラスノード",
-      "link": "https://coinpost.jp/?p=750776",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-04T13:00:56+00:00",
-      "detected_at_utc": "2026-12-04T18:27:24.993203+00:00",
-      "baseline": {
-        "t": "2026-12-04T18:27:24.993203+00:00",
-        "price": 49946.83,
-        "funding_rate_pct": null,
-        "fear_greed_value": 6,
-        "volume_1h": 337236288.37
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-05T01:16:52.407965+00:00",
-          "price": 44503.74,
-          "funding_rate_pct": null,
-          "fear_greed_value": 9,
-          "volume_1h": 395243398.2,
-          "delta_price_pct": -10.9
-        },
-        "1h": {
-          "t": "2026-12-05T01:16:52.407965+00:00",
-          "price": 44503.74,
-          "funding_rate_pct": null,
-          "fear_greed_value": 9,
-          "volume_1h": 395243398.2,
-          "delta_price_pct": -10.9
-        },
-        "2h": {
-          "t": "2026-12-05T01:16:52.407965+00:00",
-          "price": 44503.74,
-          "funding_rate_pct": null,
-          "fear_greed_value": 9,
-          "volume_1h": 395243398.2,
-          "delta_price_pct": -10.9
-        },
-        "4h": {
-          "t": "2026-12-05T01:16:52.407965+00:00",
-          "price": 44503.74,
-          "funding_rate_pct": null,
-          "fear_greed_value": 9,
-          "volume_1h": 395243398.2,
-          "delta_price_pct": -10.9
-        }
-      },
-      "flags": [
-        "価格急変（-10.9%）"
-      ],
-      "relevance": "medium",
-      "summary": "「ビットコイン保有者の実現損失、1日約6400億円で過去最大に＝グラスノード」の報道後、BTCは4時間で-10.9%。Fear & Greedも6から9へ改善。価格急変（-10.9%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-12T18:58:03.353040+00:00"
+  "updated_at_utc": "2026-12-13T07:56:04.944559+00:00"
 }
