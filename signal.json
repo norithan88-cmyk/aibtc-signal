@@ -1,19 +1,19 @@
 {
-  "generated_at_utc": "2026-12-16T03:55:46.726290+00:00",
+  "generated_at_utc": "2026-12-16T15:15:48.264129+00:00",
   "pair": "BTC/USDT",
-  "latest_price": 44816.56,
-  "day_change_pct": 0.15,
+  "latest_price": 43299.0,
+  "day_change_pct": -3.77,
   "signal": {
     "bias": "WAIT",
     "bias_label": "方向感なし",
     "stars": 2,
     "confidence": 50,
     "confidence_breakdown": {
-      "timeframes_note": "5分足:上方向 / 15分足:中央 / 1時間足:中央 → 3時間足の方向が一致していません",
+      "timeframes_note": "5分足:中央 / 15分足:下方向 / 1時間足:中央 → 3時間足の方向が一致していません",
       "calc_note": "3時間足の方向が揃っていないため、基本値50%のままです。"
     }
   },
-  "volatility_risk": "LOW",
+  "volatility_risk": "MID",
   "market_mode": "RANGE",
   "market_mode_note": "時間足ごとに方向が割れており、方向感に乏しいレンジ地合い。",
   "priority_trade": {
@@ -27,43 +27,61 @@
     {
       "key": "m5",
       "label": "5分足",
-      "position_sigma": 1.42,
-      "trend": "UP",
-      "momentum": "UP",
-      "mid": 44411.64,
-      "upper": 44983.89,
-      "lower": 43839.4
+      "position_sigma": -1.2,
+      "trend": "DOWN",
+      "momentum": "FLAT",
+      "mid": 43566.25,
+      "upper": 44026.2,
+      "lower": 43106.29
     },
     {
       "key": "m15",
       "label": "15分足",
-      "position_sigma": -0.44,
+      "position_sigma": -1.48,
       "trend": "DOWN",
-      "momentum": "FLAT",
-      "mid": 45031.25,
-      "upper": 46007.4,
-      "lower": 44055.1
+      "momentum": "DOWN",
+      "mid": 43770.05,
+      "upper": 44418.05,
+      "lower": 43122.05
     },
     {
       "key": "h1",
       "label": "1時間足",
-      "position_sigma": -0.27,
+      "position_sigma": -1.29,
       "trend": "DOWN",
       "momentum": "FLAT",
-      "mid": 44998.75,
-      "upper": 46355.78,
-      "lower": 43641.72
+      "mid": 44000.52,
+      "upper": 45103.48,
+      "lower": 42897.56
     }
   ],
   "macro": {
     "fear_greed_value": 6,
     "fear_greed_label": "Extreme Fear",
     "funding_rate_pct": null,
-    "btc_dominance_pct": 53.31
+    "btc_dominance_pct": 52.98
   },
   "commentary": "方向感のない日は、休むも相場。無理に取りにいかない。",
-  "market_context": "BTC/USDTは現在$44,817付近で推移（直近1時間比+0.15%）。5分・15分・1時間足の方向が揃っておらず、方向感に乏しいレンジ地合い。市場心理は「Extreme Fear」（6/100）、BTCドミナンスは53.3%。明確な方向一致が出るまでは、無理に取りにいかず様子見が無難な局面。※このまとめは実データから自動生成された定型解説です。個別のニュース速報の内容までは反映していません。",
+  "market_context": "BTC/USDTは現在$43,299付近で推移（直近1時間比-3.77%）。5分・15分・1時間足の方向が揃っておらず、方向感に乏しいレンジ地合い。市場心理は「Extreme Fear」（6/100）、BTCドミナンスは53.0%。明確な方向一致が出るまでは、無理に取りにいかず様子見が無難な局面。※このまとめは実データから自動生成された定型解説です。個別のニュース速報の内容までは反映していません。",
   "news": [
+    {
+      "source": "CoinPost",
+      "title": "ビットコインのマイナー赤字示すプエル倍数0.6、底値形成か＝アナリスト",
+      "link": "https://coinpost.jp/?p=752488",
+      "published_at_utc": "2026-12-16T13:00:30+00:00"
+    },
+    {
+      "source": "CoinPost",
+      "title": "AI執筆の論文、楕円曲線の新解法を主張　ビットコイン攻撃は示さず",
+      "link": "https://coinpost.jp/?p=752450",
+      "published_at_utc": "2026-12-16T06:00:10+00:00"
+    },
+    {
+      "source": "CoinPost",
+      "title": "「安全性低下の恐れ」、ビットコイン新署名方式案についてビットゴーCEOがアダム・バックと議論",
+      "link": "https://coinpost.jp/?p=752338",
+      "published_at_utc": "2026-12-16T04:35:24+00:00"
+    },
     {
       "source": "CoinPost",
       "title": "リミックスポイント、16.61ビットコインを追加購入　3日間で計26BTC超",
@@ -81,80 +99,62 @@
       "title": "15年以上休眠のビットコイン、30日間で1600億円相当分が移動　量子コンピュータ対策か",
       "link": "https://coinpost.jp/?p=752335",
       "published_at_utc": "2026-12-15T23:15:18+00:00"
-    },
-    {
-      "source": "CoinPost",
-      "title": "ビットコインが4万5000ドル台、米利上げとドル高で直近安値圏へ再下落のリスク＝グラスノード",
-      "link": "https://coinpost.jp/?p=752334",
-      "published_at_utc": "2026-12-15T21:55:16+00:00"
-    },
-    {
-      "source": "CoinPost",
-      "title": "ストラテジー、「調達資金を全額ビットコインの購入に回すべきではなかった」",
-      "link": "https://coinpost.jp/?p=752333",
-      "published_at_utc": "2026-12-15T21:12:14+00:00"
-    },
-    {
-      "source": "CoinPost",
-      "title": "ビットコインの耐量子化へ2段階案、強制移行なしのソフトフォーク",
-      "link": "https://coinpost.jp/?p=752304",
-      "published_at_utc": "2026-12-15T13:30:56+00:00"
     }
   ],
   "disclaimer": "本データはルールベースの参考情報であり、投資成果を保証するものではありません。",
   "daily_analysis": {
-    "generated_at_utc": "2026-12-16T03:55:46.726290+00:00",
+    "generated_at_utc": "2026-12-16T15:15:48.264129+00:00",
     "title": "今日のBTC/USDT分析",
     "conclusion": "方向一致が出るまで見送り。休むも相場を優先。",
-    "market_context": "BTC/USDTは現在$44,817付近で推移（直近1時間比+0.15%）。5分・15分・1時間足の方向が揃っておらず、方向感に乏しいレンジ地合い。市場心理は「Extreme Fear」（6/100）、BTCドミナンスは53.3%。明確な方向一致が出るまでは、無理に取りにいかず様子見が無難な局面。※このまとめは実データから自動生成された定型解説です。個別のニュース速報の内容までは反映していません。",
-    "support": 43641.72,
-    "resistance": 46355.78,
+    "market_context": "BTC/USDTは現在$43,299付近で推移（直近1時間比-3.77%）。5分・15分・1時間足の方向が揃っておらず、方向感に乏しいレンジ地合い。市場心理は「Extreme Fear」（6/100）、BTCドミナンスは53.0%。明確な方向一致が出るまでは、無理に取りにいかず様子見が無難な局面。※このまとめは実データから自動生成された定型解説です。個別のニュース速報の内容までは反映していません。",
+    "support": 42897.56,
+    "resistance": 45103.48,
     "timeframes": [
       {
         "key": "m5",
         "label": "5分足",
-        "position_sigma": 1.42,
-        "trend": "UP",
-        "momentum": "UP",
-        "mid": 44411.64,
-        "upper": 44983.89,
-        "lower": 43839.4
+        "position_sigma": -1.2,
+        "trend": "DOWN",
+        "momentum": "FLAT",
+        "mid": 43566.25,
+        "upper": 44026.2,
+        "lower": 43106.29
       },
       {
         "key": "m15",
         "label": "15分足",
-        "position_sigma": -0.44,
+        "position_sigma": -1.48,
         "trend": "DOWN",
-        "momentum": "FLAT",
-        "mid": 45031.25,
-        "upper": 46007.4,
-        "lower": 44055.1
+        "momentum": "DOWN",
+        "mid": 43770.05,
+        "upper": 44418.05,
+        "lower": 43122.05
       },
       {
         "key": "h1",
         "label": "1時間足",
-        "position_sigma": -0.27,
+        "position_sigma": -1.29,
         "trend": "DOWN",
         "momentum": "FLAT",
-        "mid": 44998.75,
-        "upper": 46355.78,
-        "lower": 43641.72
+        "mid": 44000.52,
+        "upper": 45103.48,
+        "lower": 42897.56
       }
     ],
     "scenarios": [
       {
         "name": "上昇",
-        "condition": "$46,356を明確に上抜けて定着",
+        "condition": "$45,103を明確に上抜けて定着",
         "action": "押し目を待って買いを検討。高値への飛び乗りは避ける。"
       },
       {
         "name": "レンジ",
-        "condition": "$43,642〜$46,356で往来",
+        "condition": "$42,898〜$45,103で往来",
         "action": "中央では見送り、上下限で反発確認後のみ検討。"
       },
       {
         "name": "下落",
-        "condition": "$43,642を明確に下抜け",
+        "condition": "$42,898を明確に下抜け",
         "action": "戻りを待って売りを検討。急落後の安値追いは避ける。"
       }
     ],
@@ -163,7 +163,7 @@
       "label": "Extreme Fear"
     },
     "funding_rate_pct": null,
-    "btc_dominance_pct": 53.31,
+    "btc_dominance_pct": 52.98,
     "priority_trade": {
       "lead": "様子見 ― 5分・15分・1時間足の方向が一致していない",
       "entry": null,

@@ -1,6 +1,63 @@
 {
   "events": [
     {
+      "title": "ビットコインのマイナー赤字示すプエル倍数0.6、底値形成か＝アナリスト",
+      "link": "https://coinpost.jp/?p=752488",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-16T13:00:30+00:00",
+      "detected_at_utc": "2026-12-16T15:15:48.264129+00:00",
+      "baseline": {
+        "t": "2026-12-16T15:15:48.264129+00:00",
+        "price": 43299.0,
+        "funding_rate_pct": null,
+        "fear_greed_value": 6,
+        "volume_1h": 119286597.85
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
+      "title": "AI執筆の論文、楕円曲線の新解法を主張　ビットコイン攻撃は示さず",
+      "link": "https://coinpost.jp/?p=752450",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-16T06:00:10+00:00",
+      "detected_at_utc": "2026-12-16T15:15:48.264129+00:00",
+      "baseline": {
+        "t": "2026-12-16T15:15:48.264129+00:00",
+        "price": 43299.0,
+        "funding_rate_pct": null,
+        "fear_greed_value": 6,
+        "volume_1h": 119286597.85
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
+      "title": "「安全性低下の恐れ」、ビットコイン新署名方式案についてビットゴーCEOがアダム・バックと議論",
+      "link": "https://coinpost.jp/?p=752338",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-16T04:35:24+00:00",
+      "detected_at_utc": "2026-12-16T15:15:48.264129+00:00",
+      "baseline": {
+        "t": "2026-12-16T15:15:48.264129+00:00",
+        "price": 43299.0,
+        "funding_rate_pct": null,
+        "fear_greed_value": 6,
+        "volume_1h": 119286597.85
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
       "title": "リミックスポイント、16.61ビットコインを追加購入　3日間で計26BTC超",
       "link": "https://coinpost.jp/?p=752396",
       "source": "CoinPost",
@@ -13,11 +70,47 @@
         "fear_greed_value": 6,
         "volume_1h": 35158138.5
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-16T15:15:48.264129+00:00",
+          "price": 43299.0,
+          "funding_rate_pct": null,
+          "fear_greed_value": 6,
+          "volume_1h": 119286597.85,
+          "delta_price_pct": -3.39
+        },
+        "1h": {
+          "t": "2026-12-16T15:15:48.264129+00:00",
+          "price": 43299.0,
+          "funding_rate_pct": null,
+          "fear_greed_value": 6,
+          "volume_1h": 119286597.85,
+          "delta_price_pct": -3.39
+        },
+        "2h": {
+          "t": "2026-12-16T15:15:48.264129+00:00",
+          "price": 43299.0,
+          "funding_rate_pct": null,
+          "fear_greed_value": 6,
+          "volume_1h": 119286597.85,
+          "delta_price_pct": -3.39
+        },
+        "4h": {
+          "t": "2026-12-16T15:15:48.264129+00:00",
+          "price": 43299.0,
+          "funding_rate_pct": null,
+          "fear_greed_value": 6,
+          "volume_1h": 119286597.85,
+          "delta_price_pct": -3.39
+        }
+      },
+      "flags": [
+        "価格急変（-3.4%）",
+        "出来高急増（+239%）"
+      ],
+      "relevance": "high",
+      "summary": "「リミックスポイント、16.61ビットコインを追加購入　3日間で計26BTC超」の報道後、BTCは4時間で-3.4%。Fear & Greedも6から6へ横ばい。価格急変（-3.4%）、出来高急増（+239%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "メタプラネット関連ウォレット、コインベースへ8410ビットコイン入金＝分析",
@@ -32,11 +125,47 @@
         "fear_greed_value": 6,
         "volume_1h": 35158138.5
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-16T15:15:48.264129+00:00",
+          "price": 43299.0,
+          "funding_rate_pct": null,
+          "fear_greed_value": 6,
+          "volume_1h": 119286597.85,
+          "delta_price_pct": -3.39
+        },
+        "1h": {
+          "t": "2026-12-16T15:15:48.264129+00:00",
+          "price": 43299.0,
+          "funding_rate_pct": null,
+          "fear_greed_value": 6,
+          "volume_1h": 119286597.85,
+          "delta_price_pct": -3.39
+        },
+        "2h": {
+          "t": "2026-12-16T15:15:48.264129+00:00",
+          "price": 43299.0,
+          "funding_rate_pct": null,
+          "fear_greed_value": 6,
+          "volume_1h": 119286597.85,
+          "delta_price_pct": -3.39
+        },
+        "4h": {
+          "t": "2026-12-16T15:15:48.264129+00:00",
+          "price": 43299.0,
+          "funding_rate_pct": null,
+          "fear_greed_value": 6,
+          "volume_1h": 119286597.85,
+          "delta_price_pct": -3.39
+        }
+      },
+      "flags": [
+        "価格急変（-3.4%）",
+        "出来高急増（+239%）"
+      ],
+      "relevance": "high",
+      "summary": "「メタプラネット関連ウォレット、コインベースへ8410ビットコイン入金＝分析」の報道後、BTCは4時間で-3.4%。Fear & Greedも6から6へ横ばい。価格急変（-3.4%）、出来高急増（+239%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "15年以上休眠のビットコイン、30日間で1600億円相当分が移動　量子コンピュータ対策か",
@@ -51,11 +180,47 @@
         "fear_greed_value": 6,
         "volume_1h": 35158138.5
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-16T15:15:48.264129+00:00",
+          "price": 43299.0,
+          "funding_rate_pct": null,
+          "fear_greed_value": 6,
+          "volume_1h": 119286597.85,
+          "delta_price_pct": -3.39
+        },
+        "1h": {
+          "t": "2026-12-16T15:15:48.264129+00:00",
+          "price": 43299.0,
+          "funding_rate_pct": null,
+          "fear_greed_value": 6,
+          "volume_1h": 119286597.85,
+          "delta_price_pct": -3.39
+        },
+        "2h": {
+          "t": "2026-12-16T15:15:48.264129+00:00",
+          "price": 43299.0,
+          "funding_rate_pct": null,
+          "fear_greed_value": 6,
+          "volume_1h": 119286597.85,
+          "delta_price_pct": -3.39
+        },
+        "4h": {
+          "t": "2026-12-16T15:15:48.264129+00:00",
+          "price": 43299.0,
+          "funding_rate_pct": null,
+          "fear_greed_value": 6,
+          "volume_1h": 119286597.85,
+          "delta_price_pct": -3.39
+        }
+      },
+      "flags": [
+        "価格急変（-3.4%）",
+        "出来高急増（+239%）"
+      ],
+      "relevance": "high",
+      "summary": "「15年以上休眠のビットコイン、30日間で1600億円相当分が移動　量子コンピュータ対策か」の報道後、BTCは4時間で-3.4%。Fear & Greedも6から6へ横ばい。価格急変（-3.4%）、出来高急増（+239%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "ビットコインが4万5000ドル台、米利上げとドル高で直近安値圏へ再下落のリスク＝グラスノード",
@@ -70,11 +235,47 @@
         "fear_greed_value": 6,
         "volume_1h": 35158138.5
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-16T15:15:48.264129+00:00",
+          "price": 43299.0,
+          "funding_rate_pct": null,
+          "fear_greed_value": 6,
+          "volume_1h": 119286597.85,
+          "delta_price_pct": -3.39
+        },
+        "1h": {
+          "t": "2026-12-16T15:15:48.264129+00:00",
+          "price": 43299.0,
+          "funding_rate_pct": null,
+          "fear_greed_value": 6,
+          "volume_1h": 119286597.85,
+          "delta_price_pct": -3.39
+        },
+        "2h": {
+          "t": "2026-12-16T15:15:48.264129+00:00",
+          "price": 43299.0,
+          "funding_rate_pct": null,
+          "fear_greed_value": 6,
+          "volume_1h": 119286597.85,
+          "delta_price_pct": -3.39
+        },
+        "4h": {
+          "t": "2026-12-16T15:15:48.264129+00:00",
+          "price": 43299.0,
+          "funding_rate_pct": null,
+          "fear_greed_value": 6,
+          "volume_1h": 119286597.85,
+          "delta_price_pct": -3.39
+        }
+      },
+      "flags": [
+        "価格急変（-3.4%）",
+        "出来高急増（+239%）"
+      ],
+      "relevance": "high",
+      "summary": "「ビットコインが4万5000ドル台、米利上げとドル高で直近安値圏へ再下落のリスク＝グラスノード」の報道後、BTCは4時間で-3.4%。Fear & Greedも6から6へ横ばい。価格急変（-3.4%）、出来高急増（+239%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "ストラテジー、「調達資金を全額ビットコインの購入に回すべきではなかった」",
@@ -89,11 +290,47 @@
         "fear_greed_value": 6,
         "volume_1h": 35158138.5
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-16T15:15:48.264129+00:00",
+          "price": 43299.0,
+          "funding_rate_pct": null,
+          "fear_greed_value": 6,
+          "volume_1h": 119286597.85,
+          "delta_price_pct": -3.39
+        },
+        "1h": {
+          "t": "2026-12-16T15:15:48.264129+00:00",
+          "price": 43299.0,
+          "funding_rate_pct": null,
+          "fear_greed_value": 6,
+          "volume_1h": 119286597.85,
+          "delta_price_pct": -3.39
+        },
+        "2h": {
+          "t": "2026-12-16T15:15:48.264129+00:00",
+          "price": 43299.0,
+          "funding_rate_pct": null,
+          "fear_greed_value": 6,
+          "volume_1h": 119286597.85,
+          "delta_price_pct": -3.39
+        },
+        "4h": {
+          "t": "2026-12-16T15:15:48.264129+00:00",
+          "price": 43299.0,
+          "funding_rate_pct": null,
+          "fear_greed_value": 6,
+          "volume_1h": 119286597.85,
+          "delta_price_pct": -3.39
+        }
+      },
+      "flags": [
+        "価格急変（-3.4%）",
+        "出来高急増（+239%）"
+      ],
+      "relevance": "high",
+      "summary": "「ストラテジー、「調達資金を全額ビットコインの購入に回すべきではなかった」」の報道後、BTCは4時間で-3.4%。Fear & Greedも6から6へ横ばい。価格急変（-3.4%）、出来高急増（+239%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "ビットコインの耐量子化へ2段階案、強制移行なしのソフトフォーク",
@@ -108,11 +345,47 @@
         "fear_greed_value": 6,
         "volume_1h": 35158138.5
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-16T15:15:48.264129+00:00",
+          "price": 43299.0,
+          "funding_rate_pct": null,
+          "fear_greed_value": 6,
+          "volume_1h": 119286597.85,
+          "delta_price_pct": -3.39
+        },
+        "1h": {
+          "t": "2026-12-16T15:15:48.264129+00:00",
+          "price": 43299.0,
+          "funding_rate_pct": null,
+          "fear_greed_value": 6,
+          "volume_1h": 119286597.85,
+          "delta_price_pct": -3.39
+        },
+        "2h": {
+          "t": "2026-12-16T15:15:48.264129+00:00",
+          "price": 43299.0,
+          "funding_rate_pct": null,
+          "fear_greed_value": 6,
+          "volume_1h": 119286597.85,
+          "delta_price_pct": -3.39
+        },
+        "4h": {
+          "t": "2026-12-16T15:15:48.264129+00:00",
+          "price": 43299.0,
+          "funding_rate_pct": null,
+          "fear_greed_value": 6,
+          "volume_1h": 119286597.85,
+          "delta_price_pct": -3.39
+        }
+      },
+      "flags": [
+        "価格急変（-3.4%）",
+        "出来高急増（+239%）"
+      ],
+      "relevance": "high",
+      "summary": "「ビットコインの耐量子化へ2段階案、強制移行なしのソフトフォーク」の報道後、BTCは4時間で-3.4%。Fear & Greedも6から6へ横ばい。価格急変（-3.4%）、出来高急増（+239%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "メタプラネット、1600BTC移動　12月の純移動は保有の32％に＝分析",
@@ -2835,165 +3108,7 @@
       "relevance": "medium",
       "summary": "「ビットコイン週間22％安、米中間選挙後の値動きは2018年と酷似＝DWF Labsレポート」の報道後、BTCは4時間で-1.3%。Fear & Greedも7から7へ横ばい。出来高急増（+209%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": true
-    },
-    {
-      "title": "米上場企業エンペリー・デジタルがビットコインを全売却、ソラナ保有企業は13週連続で保有増",
-      "link": "https://coinpost.jp/?p=751023",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-07T23:10:55+00:00",
-      "detected_at_utc": "2026-12-08T04:34:54.062120+00:00",
-      "baseline": {
-        "t": "2026-12-08T04:34:54.062120+00:00",
-        "price": 47239.62,
-        "funding_rate_pct": null,
-        "fear_greed_value": 7,
-        "volume_1h": 25130799.84
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-08T15:55:47.005447+00:00",
-          "price": 46613.07,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 77730913.33,
-          "delta_price_pct": -1.33
-        },
-        "1h": {
-          "t": "2026-12-08T15:55:47.005447+00:00",
-          "price": 46613.07,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 77730913.33,
-          "delta_price_pct": -1.33
-        },
-        "2h": {
-          "t": "2026-12-08T15:55:47.005447+00:00",
-          "price": 46613.07,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 77730913.33,
-          "delta_price_pct": -1.33
-        },
-        "4h": {
-          "t": "2026-12-08T15:55:47.005447+00:00",
-          "price": 46613.07,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 77730913.33,
-          "delta_price_pct": -1.33
-        }
-      },
-      "flags": [
-        "出来高急増（+209%）"
-      ],
-      "relevance": "medium",
-      "summary": "「米上場企業エンペリー・デジタルがビットコインを全売却、ソラナ保有企業は13週連続で保有増」の報道後、BTCは4時間で-1.3%。Fear & Greedも7から7へ横ばい。出来高急増（+209%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
-    },
-    {
-      "title": "ビットコイン含み損1200万BTC超え、2019年以来の深刻さ＝グラスノード",
-      "link": "https://coinpost.jp/?p=750984",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-07T14:30:48+00:00",
-      "detected_at_utc": "2026-12-07T15:29:21.586969+00:00",
-      "baseline": {
-        "t": "2026-12-07T15:29:21.586969+00:00",
-        "price": 47035.51,
-        "funding_rate_pct": null,
-        "fear_greed_value": 6,
-        "volume_1h": 190018878.55
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-08T04:34:54.062120+00:00",
-          "price": 47239.62,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 25130799.84,
-          "delta_price_pct": 0.43
-        },
-        "1h": {
-          "t": "2026-12-08T04:34:54.062120+00:00",
-          "price": 47239.62,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 25130799.84,
-          "delta_price_pct": 0.43
-        },
-        "2h": {
-          "t": "2026-12-08T04:34:54.062120+00:00",
-          "price": 47239.62,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 25130799.84,
-          "delta_price_pct": 0.43
-        },
-        "4h": {
-          "t": "2026-12-08T04:34:54.062120+00:00",
-          "price": 47239.62,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 25130799.84,
-          "delta_price_pct": 0.43
-        }
-      },
-      "flags": [],
-      "relevance": "low",
-      "summary": "「ビットコイン含み損1200万BTC超え、2019年以来の深刻さ＝グラスノード」の報道後、BTCは4時間で+0.4%。Fear & Greedも6から7へ改善。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
-    },
-    {
-      "title": "ビットコイン、2027年後半に2万〜3万ドルで底打ちか　CoinEX創業者が予測",
-      "link": "https://coinpost.jp/?p=750958",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-07T14:00:11+00:00",
-      "detected_at_utc": "2026-12-07T15:29:21.586969+00:00",
-      "baseline": {
-        "t": "2026-12-07T15:29:21.586969+00:00",
-        "price": 47035.51,
-        "funding_rate_pct": null,
-        "fear_greed_value": 6,
-        "volume_1h": 190018878.55
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-08T04:34:54.062120+00:00",
-          "price": 47239.62,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 25130799.84,
-          "delta_price_pct": 0.43
-        },
-        "1h": {
-          "t": "2026-12-08T04:34:54.062120+00:00",
-          "price": 47239.62,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 25130799.84,
-          "delta_price_pct": 0.43
-        },
-        "2h": {
-          "t": "2026-12-08T04:34:54.062120+00:00",
-          "price": 47239.62,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 25130799.84,
-          "delta_price_pct": 0.43
-        },
-        "4h": {
-          "t": "2026-12-08T04:34:54.062120+00:00",
-          "price": 47239.62,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 25130799.84,
-          "delta_price_pct": 0.43
-        }
-      },
-      "flags": [],
-      "relevance": "low",
-      "summary": "「ビットコイン、2027年後半に2万〜3万ドルで底打ちか　CoinEX創業者が予測」の報道後、BTCは4時間で+0.4%。Fear & Greedも6から7へ改善。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-16T03:55:46.726290+00:00"
+  "updated_at_utc": "2026-12-16T15:15:48.264129+00:00"
 }
