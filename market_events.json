@@ -13,11 +13,46 @@
         "fear_greed_value": 6,
         "volume_1h": 119286597.85
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-16T22:41:24.029851+00:00",
+          "price": 44157.69,
+          "funding_rate_pct": null,
+          "fear_greed_value": 6,
+          "volume_1h": 39029270.81,
+          "delta_price_pct": 1.98
+        },
+        "1h": {
+          "t": "2026-12-16T22:41:24.029851+00:00",
+          "price": 44157.69,
+          "funding_rate_pct": null,
+          "fear_greed_value": 6,
+          "volume_1h": 39029270.81,
+          "delta_price_pct": 1.98
+        },
+        "2h": {
+          "t": "2026-12-16T22:41:24.029851+00:00",
+          "price": 44157.69,
+          "funding_rate_pct": null,
+          "fear_greed_value": 6,
+          "volume_1h": 39029270.81,
+          "delta_price_pct": 1.98
+        },
+        "4h": {
+          "t": "2026-12-16T22:41:24.029851+00:00",
+          "price": 44157.69,
+          "funding_rate_pct": null,
+          "fear_greed_value": 6,
+          "volume_1h": 39029270.81,
+          "delta_price_pct": 1.98
+        }
+      },
+      "flags": [
+        "価格急変（+2.0%）"
+      ],
+      "relevance": "medium",
+      "summary": "「ビットコインのマイナー赤字示すプエル倍数0.6、底値形成か＝アナリスト」の報道後、BTCは4時間で+2.0%。Fear & Greedも6から6へ横ばい。価格急変（+2.0%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "AI執筆の論文、楕円曲線の新解法を主張　ビットコイン攻撃は示さず",
@@ -32,11 +67,46 @@
         "fear_greed_value": 6,
         "volume_1h": 119286597.85
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-16T22:41:24.029851+00:00",
+          "price": 44157.69,
+          "funding_rate_pct": null,
+          "fear_greed_value": 6,
+          "volume_1h": 39029270.81,
+          "delta_price_pct": 1.98
+        },
+        "1h": {
+          "t": "2026-12-16T22:41:24.029851+00:00",
+          "price": 44157.69,
+          "funding_rate_pct": null,
+          "fear_greed_value": 6,
+          "volume_1h": 39029270.81,
+          "delta_price_pct": 1.98
+        },
+        "2h": {
+          "t": "2026-12-16T22:41:24.029851+00:00",
+          "price": 44157.69,
+          "funding_rate_pct": null,
+          "fear_greed_value": 6,
+          "volume_1h": 39029270.81,
+          "delta_price_pct": 1.98
+        },
+        "4h": {
+          "t": "2026-12-16T22:41:24.029851+00:00",
+          "price": 44157.69,
+          "funding_rate_pct": null,
+          "fear_greed_value": 6,
+          "volume_1h": 39029270.81,
+          "delta_price_pct": 1.98
+        }
+      },
+      "flags": [
+        "価格急変（+2.0%）"
+      ],
+      "relevance": "medium",
+      "summary": "「AI執筆の論文、楕円曲線の新解法を主張　ビットコイン攻撃は示さず」の報道後、BTCは4時間で+2.0%。Fear & Greedも6から6へ横ばい。価格急変（+2.0%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "「安全性低下の恐れ」、ビットコイン新署名方式案についてビットゴーCEOがアダム・バックと議論",
@@ -51,11 +121,46 @@
         "fear_greed_value": 6,
         "volume_1h": 119286597.85
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-16T22:41:24.029851+00:00",
+          "price": 44157.69,
+          "funding_rate_pct": null,
+          "fear_greed_value": 6,
+          "volume_1h": 39029270.81,
+          "delta_price_pct": 1.98
+        },
+        "1h": {
+          "t": "2026-12-16T22:41:24.029851+00:00",
+          "price": 44157.69,
+          "funding_rate_pct": null,
+          "fear_greed_value": 6,
+          "volume_1h": 39029270.81,
+          "delta_price_pct": 1.98
+        },
+        "2h": {
+          "t": "2026-12-16T22:41:24.029851+00:00",
+          "price": 44157.69,
+          "funding_rate_pct": null,
+          "fear_greed_value": 6,
+          "volume_1h": 39029270.81,
+          "delta_price_pct": 1.98
+        },
+        "4h": {
+          "t": "2026-12-16T22:41:24.029851+00:00",
+          "price": 44157.69,
+          "funding_rate_pct": null,
+          "fear_greed_value": 6,
+          "volume_1h": 39029270.81,
+          "delta_price_pct": 1.98
+        }
+      },
+      "flags": [
+        "価格急変（+2.0%）"
+      ],
+      "relevance": "medium",
+      "summary": "「「安全性低下の恐れ」、ビットコイン新署名方式案についてビットゴーCEOがアダム・バックと議論」の報道後、BTCは4時間で+2.0%。Fear & Greedも6から6へ横ばい。価格急変（+2.0%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "リミックスポイント、16.61ビットコインを追加購入　3日間で計26BTC超",
@@ -3110,5 +3215,5 @@
       "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-16T15:15:48.264129+00:00"
+  "updated_at_utc": "2026-12-16T22:41:24.029851+00:00"
 }
