@@ -13,11 +13,44 @@
         "fear_greed_value": 8,
         "volume_1h": 84066980.14
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-17T20:26:53.491078+00:00",
+          "price": 46090.77,
+          "funding_rate_pct": null,
+          "fear_greed_value": 8,
+          "volume_1h": 51631556.27,
+          "delta_price_pct": 1.41
+        },
+        "1h": {
+          "t": "2026-12-17T20:26:53.491078+00:00",
+          "price": 46090.77,
+          "funding_rate_pct": null,
+          "fear_greed_value": 8,
+          "volume_1h": 51631556.27,
+          "delta_price_pct": 1.41
+        },
+        "2h": {
+          "t": "2026-12-17T20:26:53.491078+00:00",
+          "price": 46090.77,
+          "funding_rate_pct": null,
+          "fear_greed_value": 8,
+          "volume_1h": 51631556.27,
+          "delta_price_pct": 1.41
+        },
+        "4h": {
+          "t": "2026-12-17T20:26:53.491078+00:00",
+          "price": 46090.77,
+          "funding_rate_pct": null,
+          "fear_greed_value": 8,
+          "volume_1h": 51631556.27,
+          "delta_price_pct": 1.41
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「クリプトクアントCEO、量子攻撃の最大損失を約200万ビットコインと試算」の報道後、BTCは4時間で+1.4%。Fear & Greedも8から8へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "ビットコインは銀行より量子・AIに強いか、5項目で比較＝レポート",
@@ -32,11 +65,44 @@
         "fear_greed_value": 8,
         "volume_1h": 84066980.14
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-17T20:26:53.491078+00:00",
+          "price": 46090.77,
+          "funding_rate_pct": null,
+          "fear_greed_value": 8,
+          "volume_1h": 51631556.27,
+          "delta_price_pct": 1.41
+        },
+        "1h": {
+          "t": "2026-12-17T20:26:53.491078+00:00",
+          "price": 46090.77,
+          "funding_rate_pct": null,
+          "fear_greed_value": 8,
+          "volume_1h": 51631556.27,
+          "delta_price_pct": 1.41
+        },
+        "2h": {
+          "t": "2026-12-17T20:26:53.491078+00:00",
+          "price": 46090.77,
+          "funding_rate_pct": null,
+          "fear_greed_value": 8,
+          "volume_1h": 51631556.27,
+          "delta_price_pct": 1.41
+        },
+        "4h": {
+          "t": "2026-12-17T20:26:53.491078+00:00",
+          "price": 46090.77,
+          "funding_rate_pct": null,
+          "fear_greed_value": 8,
+          "volume_1h": 51631556.27,
+          "delta_price_pct": 1.41
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「ビットコインは銀行より量子・AIに強いか、5項目で比較＝レポート」の報道後、BTCは4時間で+1.4%。Fear & Greedも8から8へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "半減期後のビットコイン採掘コスト、現難易度なら12.4万ドル　現価格の約3倍",
@@ -3141,5 +3207,5 @@
       "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-17T15:55:50.287128+00:00"
+  "updated_at_utc": "2026-12-17T20:26:53.491078+00:00"
 }
