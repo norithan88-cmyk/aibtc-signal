@@ -1,6 +1,44 @@
 {
   "events": [
     {
+      "title": "クリプトクアントCEO、量子攻撃の最大損失を約200万ビットコインと試算",
+      "link": "https://coinpost.jp/?p=752661",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-17T14:30:00+00:00",
+      "detected_at_utc": "2026-12-17T15:55:50.287128+00:00",
+      "baseline": {
+        "t": "2026-12-17T15:55:50.287128+00:00",
+        "price": 45451.47,
+        "funding_rate_pct": null,
+        "fear_greed_value": 8,
+        "volume_1h": 84066980.14
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
+      "title": "ビットコインは銀行より量子・AIに強いか、5項目で比較＝レポート",
+      "link": "https://coinpost.jp/?p=752608",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-17T13:30:53+00:00",
+      "detected_at_utc": "2026-12-17T15:55:50.287128+00:00",
+      "baseline": {
+        "t": "2026-12-17T15:55:50.287128+00:00",
+        "price": 45451.47,
+        "funding_rate_pct": null,
+        "fear_greed_value": 8,
+        "volume_1h": 84066980.14
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
       "title": "半減期後のビットコイン採掘コスト、現難易度なら12.4万ドル　現価格の約3倍",
       "link": "https://coinpost.jp/?p=752590",
       "source": "CoinPost",
@@ -13,11 +51,46 @@
         "fear_greed_value": 8,
         "volume_1h": 40137647.41
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-17T15:55:50.287128+00:00",
+          "price": 45451.47,
+          "funding_rate_pct": null,
+          "fear_greed_value": 8,
+          "volume_1h": 84066980.14,
+          "delta_price_pct": 1.11
+        },
+        "1h": {
+          "t": "2026-12-17T15:55:50.287128+00:00",
+          "price": 45451.47,
+          "funding_rate_pct": null,
+          "fear_greed_value": 8,
+          "volume_1h": 84066980.14,
+          "delta_price_pct": 1.11
+        },
+        "2h": {
+          "t": "2026-12-17T15:55:50.287128+00:00",
+          "price": 45451.47,
+          "funding_rate_pct": null,
+          "fear_greed_value": 8,
+          "volume_1h": 84066980.14,
+          "delta_price_pct": 1.11
+        },
+        "4h": {
+          "t": "2026-12-17T15:55:50.287128+00:00",
+          "price": 45451.47,
+          "funding_rate_pct": null,
+          "fear_greed_value": 8,
+          "volume_1h": 84066980.14,
+          "delta_price_pct": 1.11
+        }
+      },
+      "flags": [
+        "出来高急増（+109%）"
+      ],
+      "relevance": "medium",
+      "summary": "「半減期後のビットコイン採掘コスト、現難易度なら12.4万ドル　現価格の約3倍」の報道後、BTCは4時間で+1.1%。Fear & Greedも8から8へ横ばい。出来高急増（+109%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "リミックスポイント、6000万円で8.56ビットコイン追加購入",
@@ -3066,115 +3139,7 @@
       "relevance": "medium",
       "summary": "「公開鍵を隠せば量子攻撃は防げる？　大手取引所の創業者がビットコインのセルフ防御策を紹介」の報道後、BTCは4時間で+2.1%。Fear & Greedも7から5へ悪化。価格急変（+2.1%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": true
-    },
-    {
-      "title": "楕円曲線暗号の一部に弱点、10月に判明済み　ビットコイン下落は事前に知る者の売りか",
-      "link": "https://coinpost.jp/?p=751066",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-08T03:35:03+00:00",
-      "detected_at_utc": "2026-12-08T04:34:54.062120+00:00",
-      "baseline": {
-        "t": "2026-12-08T04:34:54.062120+00:00",
-        "price": 47239.62,
-        "funding_rate_pct": null,
-        "fear_greed_value": 7,
-        "volume_1h": 25130799.84
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-08T15:55:47.005447+00:00",
-          "price": 46613.07,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 77730913.33,
-          "delta_price_pct": -1.33
-        },
-        "1h": {
-          "t": "2026-12-08T15:55:47.005447+00:00",
-          "price": 46613.07,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 77730913.33,
-          "delta_price_pct": -1.33
-        },
-        "2h": {
-          "t": "2026-12-08T15:55:47.005447+00:00",
-          "price": 46613.07,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 77730913.33,
-          "delta_price_pct": -1.33
-        },
-        "4h": {
-          "t": "2026-12-08T15:55:47.005447+00:00",
-          "price": 46613.07,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 77730913.33,
-          "delta_price_pct": -1.33
-        }
-      },
-      "flags": [
-        "出来高急増（+209%）"
-      ],
-      "relevance": "medium",
-      "summary": "「楕円曲線暗号の一部に弱点、10月に判明済み　ビットコイン下落は事前に知る者の売りか」の報道後、BTCは4時間で-1.3%。Fear & Greedも7から7へ横ばい。出来高急増（+209%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
-    },
-    {
-      "title": "リミックスポイント、1200BTC貸出　BTC取得目的のワラント調達せず",
-      "link": "https://coinpost.jp/?p=751084",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-08T02:41:56+00:00",
-      "detected_at_utc": "2026-12-08T04:34:54.062120+00:00",
-      "baseline": {
-        "t": "2026-12-08T04:34:54.062120+00:00",
-        "price": 47239.62,
-        "funding_rate_pct": null,
-        "fear_greed_value": 7,
-        "volume_1h": 25130799.84
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-08T15:55:47.005447+00:00",
-          "price": 46613.07,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 77730913.33,
-          "delta_price_pct": -1.33
-        },
-        "1h": {
-          "t": "2026-12-08T15:55:47.005447+00:00",
-          "price": 46613.07,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 77730913.33,
-          "delta_price_pct": -1.33
-        },
-        "2h": {
-          "t": "2026-12-08T15:55:47.005447+00:00",
-          "price": 46613.07,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 77730913.33,
-          "delta_price_pct": -1.33
-        },
-        "4h": {
-          "t": "2026-12-08T15:55:47.005447+00:00",
-          "price": 46613.07,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 77730913.33,
-          "delta_price_pct": -1.33
-        }
-      },
-      "flags": [
-        "出来高急増（+209%）"
-      ],
-      "relevance": "medium",
-      "summary": "「リミックスポイント、1200BTC貸出　BTC取得目的のワラント調達せず」の報道後、BTCは4時間で-1.3%。Fear & Greedも7から7へ横ばい。出来高急増（+209%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-17T09:18:54.285812+00:00"
+  "updated_at_utc": "2026-12-17T15:55:50.287128+00:00"
 }
