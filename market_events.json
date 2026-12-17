@@ -1,6 +1,25 @@
 {
   "events": [
     {
+      "title": "量子懸念でビットコインが「極端な弱気水準」に、JPモルガン分析",
+      "link": "https://coinpost.jp/?p=752686",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-17T21:15:17+00:00",
+      "detected_at_utc": "2026-12-17T23:48:14.721864+00:00",
+      "baseline": {
+        "t": "2026-12-17T23:48:14.721864+00:00",
+        "price": 44733.16,
+        "funding_rate_pct": null,
+        "fear_greed_value": 8,
+        "volume_1h": 74332360.16
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
       "title": "クリプトクアントCEO、量子攻撃の最大損失を約200万ビットコインと試算",
       "link": "https://coinpost.jp/?p=752661",
       "source": "CoinPost",
@@ -3151,61 +3170,7 @@
       "relevance": "medium",
       "summary": "「初期マイナーが1万8450BTC移動　量子リスクへの備えか＝分析」の報道後、BTCは4時間で+2.1%。Fear & Greedも7から5へ悪化。価格急変（+2.1%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": true
-    },
-    {
-      "title": "公開鍵を隠せば量子攻撃は防げる？　大手取引所の創業者がビットコインのセルフ防御策を紹介",
-      "link": "https://coinpost.jp/?p=751060",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-08T07:30:36+00:00",
-      "detected_at_utc": "2026-12-08T15:55:47.005447+00:00",
-      "baseline": {
-        "t": "2026-12-08T15:55:47.005447+00:00",
-        "price": 46613.07,
-        "funding_rate_pct": null,
-        "fear_greed_value": 7,
-        "volume_1h": 77730913.33
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-09T01:46:12.672180+00:00",
-          "price": 47578.74,
-          "funding_rate_pct": null,
-          "fear_greed_value": 5,
-          "volume_1h": 50461012.96,
-          "delta_price_pct": 2.07
-        },
-        "1h": {
-          "t": "2026-12-09T01:46:12.672180+00:00",
-          "price": 47578.74,
-          "funding_rate_pct": null,
-          "fear_greed_value": 5,
-          "volume_1h": 50461012.96,
-          "delta_price_pct": 2.07
-        },
-        "2h": {
-          "t": "2026-12-09T01:46:12.672180+00:00",
-          "price": 47578.74,
-          "funding_rate_pct": null,
-          "fear_greed_value": 5,
-          "volume_1h": 50461012.96,
-          "delta_price_pct": 2.07
-        },
-        "4h": {
-          "t": "2026-12-09T01:46:12.672180+00:00",
-          "price": 47578.74,
-          "funding_rate_pct": null,
-          "fear_greed_value": 5,
-          "volume_1h": 50461012.96,
-          "delta_price_pct": 2.07
-        }
-      },
-      "flags": [
-        "価格急変（+2.1%）"
-      ],
-      "relevance": "medium",
-      "summary": "「公開鍵を隠せば量子攻撃は防げる？　大手取引所の創業者がビットコインのセルフ防御策を紹介」の報道後、BTCは4時間で+2.1%。Fear & Greedも7から5へ悪化。価格急変（+2.1%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-17T20:26:53.491078+00:00"
+  "updated_at_utc": "2026-12-17T23:48:14.721864+00:00"
 }
