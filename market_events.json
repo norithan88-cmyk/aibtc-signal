@@ -1,6 +1,25 @@
 {
   "events": [
     {
+      "title": "米採掘大手クリーンスパーク、9月末以降にビットコインを約7442BTC売却",
+      "link": "https://coinpost.jp/?p=752700",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-17T23:55:04+00:00",
+      "detected_at_utc": "2026-12-18T02:58:55.582944+00:00",
+      "baseline": {
+        "t": "2026-12-18T02:58:55.582944+00:00",
+        "price": 44542.52,
+        "funding_rate_pct": null,
+        "fear_greed_value": 8,
+        "volume_1h": 61731918.93
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
       "title": "量子懸念でビットコインが「極端な弱気水準」に、JPモルガン分析",
       "link": "https://coinpost.jp/?p=752686",
       "source": "CoinPost",
@@ -13,10 +32,35 @@
         "fear_greed_value": 8,
         "volume_1h": 74332360.16
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-18T02:58:55.582944+00:00",
+          "price": 44542.52,
+          "funding_rate_pct": null,
+          "fear_greed_value": 8,
+          "volume_1h": 61731918.93,
+          "delta_price_pct": -0.43
+        },
+        "1h": {
+          "t": "2026-12-18T02:58:55.582944+00:00",
+          "price": 44542.52,
+          "funding_rate_pct": null,
+          "fear_greed_value": 8,
+          "volume_1h": 61731918.93,
+          "delta_price_pct": -0.43
+        },
+        "2h": {
+          "t": "2026-12-18T02:58:55.582944+00:00",
+          "price": 44542.52,
+          "funding_rate_pct": null,
+          "fear_greed_value": 8,
+          "volume_1h": 61731918.93,
+          "delta_price_pct": -0.43
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
+      "relevance": "low",
+      "summary": "「量子懸念でビットコインが「極端な弱気水準」に、JPモルガン分析」の報道後、BTCは2時間で-0.4%。Fear & Greedも8から8へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": false
     },
     {
@@ -3116,61 +3160,7 @@
       "relevance": "medium",
       "summary": "「ストラテジー、配当負担重く　ビットコイン低迷なら28年資金不足も＝分析」の報道後、BTCは4時間で+2.1%。Fear & Greedも7から5へ悪化。価格急変（+2.1%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": true
-    },
-    {
-      "title": "初期マイナーが1万8450BTC移動　量子リスクへの備えか＝分析",
-      "link": "https://coinpost.jp/?p=751144",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-08T08:00:24+00:00",
-      "detected_at_utc": "2026-12-08T15:55:47.005447+00:00",
-      "baseline": {
-        "t": "2026-12-08T15:55:47.005447+00:00",
-        "price": 46613.07,
-        "funding_rate_pct": null,
-        "fear_greed_value": 7,
-        "volume_1h": 77730913.33
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-09T01:46:12.672180+00:00",
-          "price": 47578.74,
-          "funding_rate_pct": null,
-          "fear_greed_value": 5,
-          "volume_1h": 50461012.96,
-          "delta_price_pct": 2.07
-        },
-        "1h": {
-          "t": "2026-12-09T01:46:12.672180+00:00",
-          "price": 47578.74,
-          "funding_rate_pct": null,
-          "fear_greed_value": 5,
-          "volume_1h": 50461012.96,
-          "delta_price_pct": 2.07
-        },
-        "2h": {
-          "t": "2026-12-09T01:46:12.672180+00:00",
-          "price": 47578.74,
-          "funding_rate_pct": null,
-          "fear_greed_value": 5,
-          "volume_1h": 50461012.96,
-          "delta_price_pct": 2.07
-        },
-        "4h": {
-          "t": "2026-12-09T01:46:12.672180+00:00",
-          "price": 47578.74,
-          "funding_rate_pct": null,
-          "fear_greed_value": 5,
-          "volume_1h": 50461012.96,
-          "delta_price_pct": 2.07
-        }
-      },
-      "flags": [
-        "価格急変（+2.1%）"
-      ],
-      "relevance": "medium",
-      "summary": "「初期マイナーが1万8450BTC移動　量子リスクへの備えか＝分析」の報道後、BTCは4時間で+2.1%。Fear & Greedも7から5へ悪化。価格急変（+2.1%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-17T23:48:14.721864+00:00"
+  "updated_at_utc": "2026-12-18T02:58:55.582944+00:00"
 }
