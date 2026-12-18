@@ -13,11 +13,44 @@
         "fear_greed_value": 10,
         "volume_1h": 113199411.16
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-18T20:25:10.715252+00:00",
+          "price": 45653.95,
+          "funding_rate_pct": null,
+          "fear_greed_value": 10,
+          "volume_1h": 29960017.14,
+          "delta_price_pct": 1.39
+        },
+        "1h": {
+          "t": "2026-12-18T20:25:10.715252+00:00",
+          "price": 45653.95,
+          "funding_rate_pct": null,
+          "fear_greed_value": 10,
+          "volume_1h": 29960017.14,
+          "delta_price_pct": 1.39
+        },
+        "2h": {
+          "t": "2026-12-18T20:25:10.715252+00:00",
+          "price": 45653.95,
+          "funding_rate_pct": null,
+          "fear_greed_value": 10,
+          "volume_1h": 29960017.14,
+          "delta_price_pct": 1.39
+        },
+        "4h": {
+          "t": "2026-12-18T20:25:10.715252+00:00",
+          "price": 45653.95,
+          "funding_rate_pct": null,
+          "fear_greed_value": 10,
+          "volume_1h": 29960017.14,
+          "delta_price_pct": 1.39
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「ビットコイン長期保有者の売り、実際は見かけの約半分＝ギャラクシー」の報道後、BTCは4時間で+1.4%。Fear & Greedも10から10へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "ビットコイン開発者、批判受け暗号の更新案を修正　導入しやすさを重視",
@@ -3168,5 +3201,5 @@
       "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-18T15:54:46.046832+00:00"
+  "updated_at_utc": "2026-12-18T20:25:10.715252+00:00"
 }
