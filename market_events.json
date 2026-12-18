@@ -1,6 +1,25 @@
 {
   "events": [
     {
+      "title": "ビットコイン開発者、批判受け暗号の更新案を修正　導入しやすさを重視",
+      "link": "https://coinpost.jp/?p=752759",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-18T07:00:40+00:00",
+      "detected_at_utc": "2026-12-18T09:24:43.828589+00:00",
+      "baseline": {
+        "t": "2026-12-18T09:24:43.828589+00:00",
+        "price": 44612.31,
+        "funding_rate_pct": null,
+        "fear_greed_value": 10,
+        "volume_1h": 27383738.94
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
       "title": "米採掘大手クリーンスパーク、9月末以降にビットコインを約7442BTC売却",
       "link": "https://coinpost.jp/?p=752700",
       "source": "CoinPost",
@@ -13,11 +32,44 @@
         "fear_greed_value": 8,
         "volume_1h": 61731918.93
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-18T09:24:43.828589+00:00",
+          "price": 44612.31,
+          "funding_rate_pct": null,
+          "fear_greed_value": 10,
+          "volume_1h": 27383738.94,
+          "delta_price_pct": 0.16
+        },
+        "1h": {
+          "t": "2026-12-18T09:24:43.828589+00:00",
+          "price": 44612.31,
+          "funding_rate_pct": null,
+          "fear_greed_value": 10,
+          "volume_1h": 27383738.94,
+          "delta_price_pct": 0.16
+        },
+        "2h": {
+          "t": "2026-12-18T09:24:43.828589+00:00",
+          "price": 44612.31,
+          "funding_rate_pct": null,
+          "fear_greed_value": 10,
+          "volume_1h": 27383738.94,
+          "delta_price_pct": 0.16
+        },
+        "4h": {
+          "t": "2026-12-18T09:24:43.828589+00:00",
+          "price": 44612.31,
+          "funding_rate_pct": null,
+          "fear_greed_value": 10,
+          "volume_1h": 27383738.94,
+          "delta_price_pct": 0.16
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「米採掘大手クリーンスパーク、9月末以降にビットコインを約7442BTC売却」の報道後、BTCは4時間で+0.2%。Fear & Greedも8から10へ改善。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "量子懸念でビットコインが「極端な弱気水準」に、JPモルガン分析",
@@ -56,12 +108,20 @@
           "fear_greed_value": 8,
           "volume_1h": 61731918.93,
           "delta_price_pct": -0.43
+        },
+        "4h": {
+          "t": "2026-12-18T09:24:43.828589+00:00",
+          "price": 44612.31,
+          "funding_rate_pct": null,
+          "fear_greed_value": 10,
+          "volume_1h": 27383738.94,
+          "delta_price_pct": -0.27
         }
       },
       "flags": [],
       "relevance": "low",
-      "summary": "「量子懸念でビットコインが「極端な弱気水準」に、JPモルガン分析」の報道後、BTCは2時間で-0.4%。Fear & Greedも8から8へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": false
+      "summary": "「量子懸念でビットコインが「極端な弱気水準」に、JPモルガン分析」の報道後、BTCは4時間で-0.3%。Fear & Greedも8から10へ改善。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "クリプトクアントCEO、量子攻撃の最大損失を約200万ビットコインと試算",
@@ -3106,61 +3166,7 @@
       "relevance": "medium",
       "summary": "「米アイオニック、2991BTCを全売却　ビットコイン採掘から撤退へ」の報道後、BTCは4時間で+2.1%。Fear & Greedも7から5へ悪化。価格急変（+2.1%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": true
-    },
-    {
-      "title": "ストラテジー、配当負担重く　ビットコイン低迷なら28年資金不足も＝分析",
-      "link": "https://coinpost.jp/?p=751126",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-08T13:00:46+00:00",
-      "detected_at_utc": "2026-12-08T15:55:47.005447+00:00",
-      "baseline": {
-        "t": "2026-12-08T15:55:47.005447+00:00",
-        "price": 46613.07,
-        "funding_rate_pct": null,
-        "fear_greed_value": 7,
-        "volume_1h": 77730913.33
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-09T01:46:12.672180+00:00",
-          "price": 47578.74,
-          "funding_rate_pct": null,
-          "fear_greed_value": 5,
-          "volume_1h": 50461012.96,
-          "delta_price_pct": 2.07
-        },
-        "1h": {
-          "t": "2026-12-09T01:46:12.672180+00:00",
-          "price": 47578.74,
-          "funding_rate_pct": null,
-          "fear_greed_value": 5,
-          "volume_1h": 50461012.96,
-          "delta_price_pct": 2.07
-        },
-        "2h": {
-          "t": "2026-12-09T01:46:12.672180+00:00",
-          "price": 47578.74,
-          "funding_rate_pct": null,
-          "fear_greed_value": 5,
-          "volume_1h": 50461012.96,
-          "delta_price_pct": 2.07
-        },
-        "4h": {
-          "t": "2026-12-09T01:46:12.672180+00:00",
-          "price": 47578.74,
-          "funding_rate_pct": null,
-          "fear_greed_value": 5,
-          "volume_1h": 50461012.96,
-          "delta_price_pct": 2.07
-        }
-      },
-      "flags": [
-        "価格急変（+2.1%）"
-      ],
-      "relevance": "medium",
-      "summary": "「ストラテジー、配当負担重く　ビットコイン低迷なら28年資金不足も＝分析」の報道後、BTCは4時間で+2.1%。Fear & Greedも7から5へ悪化。価格急変（+2.1%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-18T02:58:55.582944+00:00"
+  "updated_at_utc": "2026-12-18T09:24:43.828589+00:00"
 }
