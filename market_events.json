@@ -13,10 +13,35 @@
         "fear_greed_value": 12,
         "volume_1h": 21459316.63
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-19T19:08:45.849399+00:00",
+          "price": 46901.15,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 17529228.26,
+          "delta_price_pct": -0.91
+        },
+        "1h": {
+          "t": "2026-12-19T19:08:45.849399+00:00",
+          "price": 46901.15,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 17529228.26,
+          "delta_price_pct": -0.91
+        },
+        "2h": {
+          "t": "2026-12-19T19:08:45.849399+00:00",
+          "price": 46901.15,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 17529228.26,
+          "delta_price_pct": -0.91
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
+      "relevance": "low",
+      "summary": "「ヴァンエック、ビットコインの12か月見通しは「慎重ながら楽観的」 耐量子化の進展が焦点」の報道後、BTCは2時間で-0.9%。Fear & Greedも12から12へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": false
     },
     {
@@ -3171,5 +3196,5 @@
       "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-19T15:11:42.956026+00:00"
+  "updated_at_utc": "2026-12-19T19:08:45.849399+00:00"
 }
