@@ -13,11 +13,44 @@
         "fear_greed_value": 12,
         "volume_1h": 42063141.94
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-19T09:37:33.876911+00:00",
+          "price": 47001.58,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 31334877.85,
+          "delta_price_pct": 0.18
+        },
+        "1h": {
+          "t": "2026-12-19T09:37:33.876911+00:00",
+          "price": 47001.58,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 31334877.85,
+          "delta_price_pct": 0.18
+        },
+        "2h": {
+          "t": "2026-12-19T09:37:33.876911+00:00",
+          "price": 47001.58,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 31334877.85,
+          "delta_price_pct": 0.18
+        },
+        "4h": {
+          "t": "2026-12-19T09:37:33.876911+00:00",
+          "price": 47001.58,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 31334877.85,
+          "delta_price_pct": 0.18
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「米保管企業アンカレッジ、鍵を専用機器内に置いたまま量子対策でビットコイン送金を実証」の報道後、BTCは4時間で+0.2%。Fear & Greedも12から12へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "日銀が31年ぶり高水準の1.5％に利上げ、ビットコインは4万5000ドル前後で推移",
@@ -56,14 +89,23 @@
           "fear_greed_value": 12,
           "volume_1h": 42063141.94,
           "delta_price_pct": 2.41
+        },
+        "4h": {
+          "t": "2026-12-19T09:37:33.876911+00:00",
+          "price": 47001.58,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 31334877.85,
+          "delta_price_pct": 2.59
         }
       },
       "flags": [
-        "価格急変（+2.4%）"
+        "価格急変（+2.4%）",
+        "価格急変（+2.6%）"
       ],
-      "relevance": "medium",
-      "summary": "「日銀が31年ぶり高水準の1.5％に利上げ、ビットコインは4万5000ドル前後で推移」の報道後、BTCは2時間で+2.4%。Fear & Greedも10から12へ改善。価格急変（+2.4%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": false
+      "relevance": "high",
+      "summary": "「日銀が31年ぶり高水準の1.5％に利上げ、ビットコインは4万5000ドル前後で推移」の報道後、BTCは4時間で+2.6%。Fear & Greedも10から12へ改善。価格急変（+2.4%）、価格急変（+2.6%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "カナダ投資会社Tony G Corp、購入価格割れでビットコインの半分を売却",
@@ -102,14 +144,23 @@
           "fear_greed_value": 12,
           "volume_1h": 42063141.94,
           "delta_price_pct": 2.41
+        },
+        "4h": {
+          "t": "2026-12-19T09:37:33.876911+00:00",
+          "price": 47001.58,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 31334877.85,
+          "delta_price_pct": 2.59
         }
       },
       "flags": [
-        "価格急変（+2.4%）"
+        "価格急変（+2.4%）",
+        "価格急変（+2.6%）"
       ],
-      "relevance": "medium",
-      "summary": "「カナダ投資会社Tony G Corp、購入価格割れでビットコインの半分を売却」の報道後、BTCは2時間で+2.4%。Fear & Greedも10から12へ改善。価格急変（+2.4%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": false
+      "relevance": "high",
+      "summary": "「カナダ投資会社Tony G Corp、購入価格割れでビットコインの半分を売却」の報道後、BTCは4時間で+2.6%。Fear & Greedも10から12へ改善。価格急変（+2.4%）、価格急変（+2.6%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "ビットコイン長期保有者の売り、実際は見かけの約半分＝ギャラクシー",
@@ -3153,5 +3204,5 @@
       "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-19T03:33:09.784654+00:00"
+  "updated_at_utc": "2026-12-19T09:37:33.876911+00:00"
 }
