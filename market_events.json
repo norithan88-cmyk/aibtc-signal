@@ -1,6 +1,44 @@
 {
   "events": [
     {
+      "title": "ビットコイン含み損64兆円超、2022年の約2倍に＝報道",
+      "link": "https://coinpost.jp/?p=752916",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-20T23:40:14+00:00",
+      "detected_at_utc": "2026-12-20T23:56:30.738024+00:00",
+      "baseline": {
+        "t": "2026-12-20T23:56:30.738024+00:00",
+        "price": 46438.03,
+        "funding_rate_pct": null,
+        "fear_greed_value": 13,
+        "volume_1h": 32675116.81
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
+      "title": "セイラー氏、サトシ保有ビットコインの鍵は18年無傷　量子対策の拙速に警鐘",
+      "link": "https://coinpost.jp/?p=752909",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-20T22:22:15+00:00",
+      "detected_at_utc": "2026-12-20T23:56:30.738024+00:00",
+      "baseline": {
+        "t": "2026-12-20T23:56:30.738024+00:00",
+        "price": 46438.03,
+        "funding_rate_pct": null,
+        "fear_greed_value": 13,
+        "volume_1h": 32675116.81
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
       "title": "ビットコイン、一時700万円割れ　マイクロン決算と23日PCE発表が焦点｜bitbankアナリスト寄稿",
       "link": "https://coinpost.jp/?p=752710",
       "source": "CoinPost",
@@ -3096,115 +3134,7 @@
       "relevance": "medium",
       "summary": "「アダム・バック「ビットコインは量子対策で先行」」の報道後、BTCは4時間で-3.0%。Fear & Greedも5から5へ横ばい。価格急変（-3.0%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": true
-    },
-    {
-      "title": "ビットコインの価格見通し、耐量子署名への移行議論が鍵＝クリプトクアント",
-      "link": "https://coinpost.jp/?p=751400",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-09T21:35:22+00:00",
-      "detected_at_utc": "2026-12-10T04:42:46.855286+00:00",
-      "baseline": {
-        "t": "2026-12-10T04:42:46.855286+00:00",
-        "price": 49035.31,
-        "funding_rate_pct": null,
-        "fear_greed_value": 5,
-        "volume_1h": 61656271.35
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-10T20:19:22.518230+00:00",
-          "price": 47569.82,
-          "funding_rate_pct": -0.0001,
-          "fear_greed_value": 5,
-          "volume_1h": 68846756.64,
-          "delta_price_pct": -2.99
-        },
-        "1h": {
-          "t": "2026-12-10T20:19:22.518230+00:00",
-          "price": 47569.82,
-          "funding_rate_pct": -0.0001,
-          "fear_greed_value": 5,
-          "volume_1h": 68846756.64,
-          "delta_price_pct": -2.99
-        },
-        "2h": {
-          "t": "2026-12-10T20:19:22.518230+00:00",
-          "price": 47569.82,
-          "funding_rate_pct": -0.0001,
-          "fear_greed_value": 5,
-          "volume_1h": 68846756.64,
-          "delta_price_pct": -2.99
-        },
-        "4h": {
-          "t": "2026-12-10T20:19:22.518230+00:00",
-          "price": 47569.82,
-          "funding_rate_pct": -0.0001,
-          "fear_greed_value": 5,
-          "volume_1h": 68846756.64,
-          "delta_price_pct": -2.99
-        }
-      },
-      "flags": [
-        "価格急変（-3.0%）"
-      ],
-      "relevance": "medium",
-      "summary": "「ビットコインの価格見通し、耐量子署名への移行議論が鍵＝クリプトクアント」の報道後、BTCは4時間で-3.0%。Fear & Greedも5から5へ横ばい。価格急変（-3.0%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
-    },
-    {
-      "title": "米FRBが利上げ実施、来年さらに2回見込む　ビットコインは一時5万ドル割れ",
-      "link": "https://coinpost.jp/?p=751397",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-09T20:50:05+00:00",
-      "detected_at_utc": "2026-12-10T04:42:46.855286+00:00",
-      "baseline": {
-        "t": "2026-12-10T04:42:46.855286+00:00",
-        "price": 49035.31,
-        "funding_rate_pct": null,
-        "fear_greed_value": 5,
-        "volume_1h": 61656271.35
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-10T20:19:22.518230+00:00",
-          "price": 47569.82,
-          "funding_rate_pct": -0.0001,
-          "fear_greed_value": 5,
-          "volume_1h": 68846756.64,
-          "delta_price_pct": -2.99
-        },
-        "1h": {
-          "t": "2026-12-10T20:19:22.518230+00:00",
-          "price": 47569.82,
-          "funding_rate_pct": -0.0001,
-          "fear_greed_value": 5,
-          "volume_1h": 68846756.64,
-          "delta_price_pct": -2.99
-        },
-        "2h": {
-          "t": "2026-12-10T20:19:22.518230+00:00",
-          "price": 47569.82,
-          "funding_rate_pct": -0.0001,
-          "fear_greed_value": 5,
-          "volume_1h": 68846756.64,
-          "delta_price_pct": -2.99
-        },
-        "4h": {
-          "t": "2026-12-10T20:19:22.518230+00:00",
-          "price": 47569.82,
-          "funding_rate_pct": -0.0001,
-          "fear_greed_value": 5,
-          "volume_1h": 68846756.64,
-          "delta_price_pct": -2.99
-        }
-      },
-      "flags": [
-        "価格急変（-3.0%）"
-      ],
-      "relevance": "medium",
-      "summary": "「米FRBが利上げ実施、来年さらに2回見込む　ビットコインは一時5万ドル割れ」の報道後、BTCは4時間で-3.0%。Fear & Greedも5から5へ横ばい。価格急変（-3.0%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-20T20:42:16.304088+00:00"
+  "updated_at_utc": "2026-12-20T23:56:30.738024+00:00"
 }
