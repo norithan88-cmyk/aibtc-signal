@@ -1,6 +1,25 @@
 {
   "events": [
     {
+      "title": "コールドカード盗難5カ月、盗まれたビットコインの行方　73％が未移動",
+      "link": "https://coinpost.jp/?p=752940",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-21T06:00:09+00:00",
+      "detected_at_utc": "2026-12-21T13:14:46.758858+00:00",
+      "baseline": {
+        "t": "2026-12-21T13:14:46.758858+00:00",
+        "price": 45122.88,
+        "funding_rate_pct": null,
+        "fear_greed_value": 14,
+        "volume_1h": 18453735.94
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
       "title": "マイクロソフトCEO、AI防御に3提言　BTCも揺れた暗号切替に言及",
       "link": "https://coinpost.jp/?p=752952",
       "source": "CoinPost",
@@ -13,11 +32,44 @@
         "fear_greed_value": 14,
         "volume_1h": 26574741.5
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-21T13:14:46.758858+00:00",
+          "price": 45122.88,
+          "funding_rate_pct": null,
+          "fear_greed_value": 14,
+          "volume_1h": 18453735.94,
+          "delta_price_pct": -1.14
+        },
+        "1h": {
+          "t": "2026-12-21T13:14:46.758858+00:00",
+          "price": 45122.88,
+          "funding_rate_pct": null,
+          "fear_greed_value": 14,
+          "volume_1h": 18453735.94,
+          "delta_price_pct": -1.14
+        },
+        "2h": {
+          "t": "2026-12-21T13:14:46.758858+00:00",
+          "price": 45122.88,
+          "funding_rate_pct": null,
+          "fear_greed_value": 14,
+          "volume_1h": 18453735.94,
+          "delta_price_pct": -1.14
+        },
+        "4h": {
+          "t": "2026-12-21T13:14:46.758858+00:00",
+          "price": 45122.88,
+          "funding_rate_pct": null,
+          "fear_greed_value": 14,
+          "volume_1h": 18453735.94,
+          "delta_price_pct": -1.14
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「マイクロソフトCEO、AI防御に3提言　BTCも揺れた暗号切替に言及」の報道後、BTCは4時間で-1.1%。Fear & Greedも14から14へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "公開鍵露出のビットコイン、供給の28％に　12月に156万BTC減＝アナリスト",
@@ -32,11 +84,44 @@
         "fear_greed_value": 14,
         "volume_1h": 26574741.5
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-21T13:14:46.758858+00:00",
+          "price": 45122.88,
+          "funding_rate_pct": null,
+          "fear_greed_value": 14,
+          "volume_1h": 18453735.94,
+          "delta_price_pct": -1.14
+        },
+        "1h": {
+          "t": "2026-12-21T13:14:46.758858+00:00",
+          "price": 45122.88,
+          "funding_rate_pct": null,
+          "fear_greed_value": 14,
+          "volume_1h": 18453735.94,
+          "delta_price_pct": -1.14
+        },
+        "2h": {
+          "t": "2026-12-21T13:14:46.758858+00:00",
+          "price": 45122.88,
+          "funding_rate_pct": null,
+          "fear_greed_value": 14,
+          "volume_1h": 18453735.94,
+          "delta_price_pct": -1.14
+        },
+        "4h": {
+          "t": "2026-12-21T13:14:46.758858+00:00",
+          "price": 45122.88,
+          "funding_rate_pct": null,
+          "fear_greed_value": 14,
+          "volume_1h": 18453735.94,
+          "delta_price_pct": -1.14
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「公開鍵露出のビットコイン、供給の28％に　12月に156万BTC減＝アナリスト」の報道後、BTCは4時間で-1.1%。Fear & Greedも14から14へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "オープンAIの楕円曲線論文、ビットコインの鍵には影響せず＝スカイブリッジ創設者",
@@ -51,11 +136,44 @@
         "fear_greed_value": 14,
         "volume_1h": 26574741.5
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-21T13:14:46.758858+00:00",
+          "price": 45122.88,
+          "funding_rate_pct": null,
+          "fear_greed_value": 14,
+          "volume_1h": 18453735.94,
+          "delta_price_pct": -1.14
+        },
+        "1h": {
+          "t": "2026-12-21T13:14:46.758858+00:00",
+          "price": 45122.88,
+          "funding_rate_pct": null,
+          "fear_greed_value": 14,
+          "volume_1h": 18453735.94,
+          "delta_price_pct": -1.14
+        },
+        "2h": {
+          "t": "2026-12-21T13:14:46.758858+00:00",
+          "price": 45122.88,
+          "funding_rate_pct": null,
+          "fear_greed_value": 14,
+          "volume_1h": 18453735.94,
+          "delta_price_pct": -1.14
+        },
+        "4h": {
+          "t": "2026-12-21T13:14:46.758858+00:00",
+          "price": 45122.88,
+          "funding_rate_pct": null,
+          "fear_greed_value": 14,
+          "volume_1h": 18453735.94,
+          "delta_price_pct": -1.14
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「オープンAIの楕円曲線論文、ビットコインの鍵には影響せず＝スカイブリッジ創設者」の報道後、BTCは4時間で-1.1%。Fear & Greedも14から14へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "衛星でビットコインを採掘、米発明家の特許出願が公開",
@@ -70,11 +188,44 @@
         "fear_greed_value": 14,
         "volume_1h": 26574741.5
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-21T13:14:46.758858+00:00",
+          "price": 45122.88,
+          "funding_rate_pct": null,
+          "fear_greed_value": 14,
+          "volume_1h": 18453735.94,
+          "delta_price_pct": -1.14
+        },
+        "1h": {
+          "t": "2026-12-21T13:14:46.758858+00:00",
+          "price": 45122.88,
+          "funding_rate_pct": null,
+          "fear_greed_value": 14,
+          "volume_1h": 18453735.94,
+          "delta_price_pct": -1.14
+        },
+        "2h": {
+          "t": "2026-12-21T13:14:46.758858+00:00",
+          "price": 45122.88,
+          "funding_rate_pct": null,
+          "fear_greed_value": 14,
+          "volume_1h": 18453735.94,
+          "delta_price_pct": -1.14
+        },
+        "4h": {
+          "t": "2026-12-21T13:14:46.758858+00:00",
+          "price": 45122.88,
+          "funding_rate_pct": null,
+          "fear_greed_value": 14,
+          "volume_1h": 18453735.94,
+          "delta_price_pct": -1.14
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「衛星でビットコインを採掘、米発明家の特許出願が公開」の報道後、BTCは4時間で-1.1%。Fear & Greedも14から14へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "ビットコイン含み損64兆円超、2022年の約2倍に＝報道",
@@ -3010,61 +3161,7 @@
       "relevance": "medium",
       "summary": "「ビットコイン取引所純流入が約2年ぶり規模、売り圧力に警戒感＝アナリスト」の報道後、BTCは4時間で-1.6%。Fear & Greedも5から5へ横ばい。価格急変（-1.6%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": true
-    },
-    {
-      "title": "初期マイナーが15年ぶりに44億円相当のビットコインを移動、最近の大口送金事例も",
-      "link": "https://coinpost.jp/?p=751647",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-10T12:30:23+00:00",
-      "detected_at_utc": "2026-12-10T20:19:22.518230+00:00",
-      "baseline": {
-        "t": "2026-12-10T20:19:22.518230+00:00",
-        "price": 47569.82,
-        "funding_rate_pct": -0.0001,
-        "fear_greed_value": 5,
-        "volume_1h": 68846756.64
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-11T10:28:09.188314+00:00",
-          "price": 46808.03,
-          "funding_rate_pct": null,
-          "fear_greed_value": 5,
-          "volume_1h": 40364798.28,
-          "delta_price_pct": -1.6
-        },
-        "1h": {
-          "t": "2026-12-11T10:28:09.188314+00:00",
-          "price": 46808.03,
-          "funding_rate_pct": null,
-          "fear_greed_value": 5,
-          "volume_1h": 40364798.28,
-          "delta_price_pct": -1.6
-        },
-        "2h": {
-          "t": "2026-12-11T10:28:09.188314+00:00",
-          "price": 46808.03,
-          "funding_rate_pct": null,
-          "fear_greed_value": 5,
-          "volume_1h": 40364798.28,
-          "delta_price_pct": -1.6
-        },
-        "4h": {
-          "t": "2026-12-11T10:28:09.188314+00:00",
-          "price": 46808.03,
-          "funding_rate_pct": null,
-          "fear_greed_value": 5,
-          "volume_1h": 40364798.28,
-          "delta_price_pct": -1.6
-        }
-      },
-      "flags": [
-        "価格急変（-1.6%）"
-      ],
-      "relevance": "medium",
-      "summary": "「初期マイナーが15年ぶりに44億円相当のビットコインを移動、最近の大口送金事例も」の報道後、BTCは4時間で-1.6%。Fear & Greedも5から5へ横ばい。価格急変（-1.6%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-21T05:14:35.500013+00:00"
+  "updated_at_utc": "2026-12-21T13:14:46.758858+00:00"
 }
