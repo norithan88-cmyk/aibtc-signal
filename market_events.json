@@ -1,6 +1,25 @@
 {
   "events": [
     {
+      "title": "韓国ビットマックス、保有ビットコイン全量売却へ　USDTに転換",
+      "link": "https://coinpost.jp/?p=753142",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-22T06:00:11+00:00",
+      "detected_at_utc": "2026-12-22T09:56:16.325980+00:00",
+      "baseline": {
+        "t": "2026-12-22T09:56:16.325980+00:00",
+        "price": 45403.81,
+        "funding_rate_pct": null,
+        "fear_greed_value": 12,
+        "volume_1h": 56522993.96
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
       "title": "コインベース、保管ビットコインの9割以上が量子攻撃に耐性　残りも1月19日まで完了予定",
       "link": "https://coinpost.jp/?p=753033",
       "source": "CoinPost",
@@ -13,11 +32,44 @@
         "fear_greed_value": 12,
         "volume_1h": 57589781.52
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-22T09:56:16.325980+00:00",
+          "price": 45403.81,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 56522993.96,
+          "delta_price_pct": -0.17
+        },
+        "1h": {
+          "t": "2026-12-22T09:56:16.325980+00:00",
+          "price": 45403.81,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 56522993.96,
+          "delta_price_pct": -0.17
+        },
+        "2h": {
+          "t": "2026-12-22T09:56:16.325980+00:00",
+          "price": 45403.81,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 56522993.96,
+          "delta_price_pct": -0.17
+        },
+        "4h": {
+          "t": "2026-12-22T09:56:16.325980+00:00",
+          "price": 45403.81,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 56522993.96,
+          "delta_price_pct": -0.17
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「コインベース、保管ビットコインの9割以上が量子攻撃に耐性　残りも1月19日まで完了予定」の報道後、BTCは4時間で-0.2%。Fear & Greedも12から12へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "リミックスポイント、8000万円で10.74BTC追加購入",
@@ -32,11 +84,44 @@
         "fear_greed_value": 12,
         "volume_1h": 57589781.52
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-22T09:56:16.325980+00:00",
+          "price": 45403.81,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 56522993.96,
+          "delta_price_pct": -0.17
+        },
+        "1h": {
+          "t": "2026-12-22T09:56:16.325980+00:00",
+          "price": 45403.81,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 56522993.96,
+          "delta_price_pct": -0.17
+        },
+        "2h": {
+          "t": "2026-12-22T09:56:16.325980+00:00",
+          "price": 45403.81,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 56522993.96,
+          "delta_price_pct": -0.17
+        },
+        "4h": {
+          "t": "2026-12-22T09:56:16.325980+00:00",
+          "price": 45403.81,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 56522993.96,
+          "delta_price_pct": -0.17
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「リミックスポイント、8000万円で10.74BTC追加購入」の報道後、BTCは4時間で-0.2%。Fear & Greedも12から12へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "ビットゴー、保管ビットコイン8割超が量子対策済み",
@@ -51,11 +136,44 @@
         "fear_greed_value": 12,
         "volume_1h": 57589781.52
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-22T09:56:16.325980+00:00",
+          "price": 45403.81,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 56522993.96,
+          "delta_price_pct": -0.17
+        },
+        "1h": {
+          "t": "2026-12-22T09:56:16.325980+00:00",
+          "price": 45403.81,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 56522993.96,
+          "delta_price_pct": -0.17
+        },
+        "2h": {
+          "t": "2026-12-22T09:56:16.325980+00:00",
+          "price": 45403.81,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 56522993.96,
+          "delta_price_pct": -0.17
+        },
+        "4h": {
+          "t": "2026-12-22T09:56:16.325980+00:00",
+          "price": 45403.81,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 56522993.96,
+          "delta_price_pct": -0.17
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「ビットゴー、保管ビットコイン8割超が量子対策済み」の報道後、BTCは4時間で-0.2%。Fear & Greedも12から12へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "キャピタルB、3110万円超相当のビットコインを追加取得",
@@ -70,11 +188,44 @@
         "fear_greed_value": 12,
         "volume_1h": 57589781.52
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-22T09:56:16.325980+00:00",
+          "price": 45403.81,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 56522993.96,
+          "delta_price_pct": -0.17
+        },
+        "1h": {
+          "t": "2026-12-22T09:56:16.325980+00:00",
+          "price": 45403.81,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 56522993.96,
+          "delta_price_pct": -0.17
+        },
+        "2h": {
+          "t": "2026-12-22T09:56:16.325980+00:00",
+          "price": 45403.81,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 56522993.96,
+          "delta_price_pct": -0.17
+        },
+        "4h": {
+          "t": "2026-12-22T09:56:16.325980+00:00",
+          "price": 45403.81,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 56522993.96,
+          "delta_price_pct": -0.17
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「キャピタルB、3110万円超相当のビットコインを追加取得」の報道後、BTCは4時間で-0.2%。Fear & Greedも12から12へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "ビットコイン量子対策に新案『ハッシュストーン』、先行案『ウェイストーン』との違いは？",
@@ -89,11 +240,44 @@
         "fear_greed_value": 12,
         "volume_1h": 57589781.52
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-22T09:56:16.325980+00:00",
+          "price": 45403.81,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 56522993.96,
+          "delta_price_pct": -0.17
+        },
+        "1h": {
+          "t": "2026-12-22T09:56:16.325980+00:00",
+          "price": 45403.81,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 56522993.96,
+          "delta_price_pct": -0.17
+        },
+        "2h": {
+          "t": "2026-12-22T09:56:16.325980+00:00",
+          "price": 45403.81,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 56522993.96,
+          "delta_price_pct": -0.17
+        },
+        "4h": {
+          "t": "2026-12-22T09:56:16.325980+00:00",
+          "price": 45403.81,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 56522993.96,
+          "delta_price_pct": -0.17
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「ビットコイン量子対策に新案『ハッシュストーン』、先行案『ウェイストーン』との違いは？」の報道後、BTCは4時間で-0.2%。Fear & Greedも12から12へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "アダム・バックがサトシのビットコイン移動を予想、売却懸念に賛否",
@@ -2989,59 +3173,7 @@
       "relevance": "low",
       "summary": "「米投資銀行、量子懸念でビットコインの2027年末価格予想を約35％引き下げ」の報道後、BTCは4時間で+0.5%。Fear & Greedも7から7へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": true
-    },
-    {
-      "title": "ビットコインの採掘収益、計算能力単位で過去最低に＝グラスノード",
-      "link": "https://coinpost.jp/?p=751876",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-12T00:50:59+00:00",
-      "detected_at_utc": "2026-12-12T03:40:00.705583+00:00",
-      "baseline": {
-        "t": "2026-12-12T03:40:00.705583+00:00",
-        "price": 47485.41,
-        "funding_rate_pct": null,
-        "fear_greed_value": 7,
-        "volume_1h": 29539282.36
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-12T18:58:03.353040+00:00",
-          "price": 47714.26,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 26590094.57,
-          "delta_price_pct": 0.48
-        },
-        "1h": {
-          "t": "2026-12-12T18:58:03.353040+00:00",
-          "price": 47714.26,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 26590094.57,
-          "delta_price_pct": 0.48
-        },
-        "2h": {
-          "t": "2026-12-12T18:58:03.353040+00:00",
-          "price": 47714.26,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 26590094.57,
-          "delta_price_pct": 0.48
-        },
-        "4h": {
-          "t": "2026-12-12T18:58:03.353040+00:00",
-          "price": 47714.26,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 26590094.57,
-          "delta_price_pct": 0.48
-        }
-      },
-      "flags": [],
-      "relevance": "low",
-      "summary": "「ビットコインの採掘収益、計算能力単位で過去最低に＝グラスノード」の報道後、BTCは4時間で+0.5%。Fear & Greedも7から7へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-22T02:54:00.874931+00:00"
+  "updated_at_utc": "2026-12-22T09:56:16.325980+00:00"
 }
