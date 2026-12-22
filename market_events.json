@@ -1,6 +1,44 @@
 {
   "events": [
     {
+      "title": "アンソロピック、ビットコイン量子対策を分析",
+      "link": "https://coinpost.jp/?p=753202",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-22T21:55:38+00:00",
+      "detected_at_utc": "2026-12-22T22:23:44.841414+00:00",
+      "baseline": {
+        "t": "2026-12-22T22:23:44.841414+00:00",
+        "price": 49219.64,
+        "funding_rate_pct": null,
+        "fear_greed_value": 12,
+        "volume_1h": 177954093.4
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
+      "title": "ビットコイン価格、年末年始も4万1000ドルから5万1000ドルで推移か＝レポート",
+      "link": "https://coinpost.jp/?p=753201",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-22T21:20:34+00:00",
+      "detected_at_utc": "2026-12-22T22:23:44.841414+00:00",
+      "baseline": {
+        "t": "2026-12-22T22:23:44.841414+00:00",
+        "price": 49219.64,
+        "funding_rate_pct": null,
+        "fear_greed_value": 12,
+        "volume_1h": 177954093.4
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
       "title": "ビットコインの資金流出、2020年以降で最大ペース＝グラスノード",
       "link": "https://coinpost.jp/?p=753180",
       "source": "CoinPost",
@@ -13,11 +51,47 @@
         "fear_greed_value": 12,
         "volume_1h": 59608813.99
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-22T22:23:44.841414+00:00",
+          "price": 49219.64,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 177954093.4,
+          "delta_price_pct": 9.35
+        },
+        "1h": {
+          "t": "2026-12-22T22:23:44.841414+00:00",
+          "price": 49219.64,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 177954093.4,
+          "delta_price_pct": 9.35
+        },
+        "2h": {
+          "t": "2026-12-22T22:23:44.841414+00:00",
+          "price": 49219.64,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 177954093.4,
+          "delta_price_pct": 9.35
+        },
+        "4h": {
+          "t": "2026-12-22T22:23:44.841414+00:00",
+          "price": 49219.64,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 177954093.4,
+          "delta_price_pct": 9.35
+        }
+      },
+      "flags": [
+        "価格急変（+9.4%）",
+        "出来高急増（+199%）"
+      ],
+      "relevance": "high",
+      "summary": "「ビットコインの資金流出、2020年以降で最大ペース＝グラスノード」の報道後、BTCは4時間で+9.3%。Fear & Greedも12から12へ横ばい。価格急変（+9.4%）、出来高急増（+199%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "韓国ビットマックス、保有ビットコイン全量売却へ　USDTに転換",
@@ -3069,111 +3143,7 @@
       "relevance": "medium",
       "summary": "「ビル・ゲイツ「AIでビットコインの暗号技術を破れる」と発言　業界リーダーの見解は？」の報道後、BTCは4時間で+2.0%。Fear & Greedも7から7へ横ばい。価格急変（+2.0%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": true
-    },
-    {
-      "title": "第2のビットコイン量子対策、開発者が任意導入の『Hashcover』を提案",
-      "link": "https://coinpost.jp/?p=751927",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-12T02:40:31+00:00",
-      "detected_at_utc": "2026-12-12T03:40:00.705583+00:00",
-      "baseline": {
-        "t": "2026-12-12T03:40:00.705583+00:00",
-        "price": 47485.41,
-        "funding_rate_pct": null,
-        "fear_greed_value": 7,
-        "volume_1h": 29539282.36
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-12T18:58:03.353040+00:00",
-          "price": 47714.26,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 26590094.57,
-          "delta_price_pct": 0.48
-        },
-        "1h": {
-          "t": "2026-12-12T18:58:03.353040+00:00",
-          "price": 47714.26,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 26590094.57,
-          "delta_price_pct": 0.48
-        },
-        "2h": {
-          "t": "2026-12-12T18:58:03.353040+00:00",
-          "price": 47714.26,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 26590094.57,
-          "delta_price_pct": 0.48
-        },
-        "4h": {
-          "t": "2026-12-12T18:58:03.353040+00:00",
-          "price": 47714.26,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 26590094.57,
-          "delta_price_pct": 0.48
-        }
-      },
-      "flags": [],
-      "relevance": "low",
-      "summary": "「第2のビットコイン量子対策、開発者が任意導入の『Hashcover』を提案」の報道後、BTCは4時間で+0.5%。Fear & Greedも7から7へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
-    },
-    {
-      "title": "ビットコイン、3万ドル台前半まで下落の可能性＝SkyBridge創業者スカラムチ氏",
-      "link": "https://coinpost.jp/?p=751928",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-12T02:25:36+00:00",
-      "detected_at_utc": "2026-12-12T03:40:00.705583+00:00",
-      "baseline": {
-        "t": "2026-12-12T03:40:00.705583+00:00",
-        "price": 47485.41,
-        "funding_rate_pct": null,
-        "fear_greed_value": 7,
-        "volume_1h": 29539282.36
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-12T18:58:03.353040+00:00",
-          "price": 47714.26,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 26590094.57,
-          "delta_price_pct": 0.48
-        },
-        "1h": {
-          "t": "2026-12-12T18:58:03.353040+00:00",
-          "price": 47714.26,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 26590094.57,
-          "delta_price_pct": 0.48
-        },
-        "2h": {
-          "t": "2026-12-12T18:58:03.353040+00:00",
-          "price": 47714.26,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 26590094.57,
-          "delta_price_pct": 0.48
-        },
-        "4h": {
-          "t": "2026-12-12T18:58:03.353040+00:00",
-          "price": 47714.26,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 26590094.57,
-          "delta_price_pct": 0.48
-        }
-      },
-      "flags": [],
-      "relevance": "low",
-      "summary": "「ビットコイン、3万ドル台前半まで下落の可能性＝SkyBridge創業者スカラムチ氏」の報道後、BTCは4時間で+0.5%。Fear & Greedも7から7へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-22T17:28:50.055418+00:00"
+  "updated_at_utc": "2026-12-22T22:23:44.841414+00:00"
 }
