@@ -1,6 +1,44 @@
 {
   "events": [
     {
+      "title": "トランプ・メディア、バイビットに500BTC送金＝アナリスト",
+      "link": "https://coinpost.jp/?p=753329",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-23T06:00:07+00:00",
+      "detected_at_utc": "2026-12-23T09:13:31.207455+00:00",
+      "baseline": {
+        "t": "2026-12-23T09:13:31.207455+00:00",
+        "price": 47380.14,
+        "funding_rate_pct": null,
+        "fear_greed_value": 10,
+        "volume_1h": 40128480.22
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
+      "title": "リミックスポイント、6000万円で8.09BTC追加購入",
+      "link": "https://coinpost.jp/?p=753317",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-23T03:31:51+00:00",
+      "detected_at_utc": "2026-12-23T09:13:31.207455+00:00",
+      "baseline": {
+        "t": "2026-12-23T09:13:31.207455+00:00",
+        "price": 47380.14,
+        "funding_rate_pct": null,
+        "fear_greed_value": 10,
+        "volume_1h": 40128480.22
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
       "title": "ビットコイン、5万ドル回復なるか　クリスマスに約94億ドルのオプション満期｜仮想NISHI",
       "link": "https://coinpost.jp/?p=753260",
       "source": "CoinPost",
@@ -13,11 +51,44 @@
         "fear_greed_value": 10,
         "volume_1h": 83046751.68
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-23T09:13:31.207455+00:00",
+          "price": 47380.14,
+          "funding_rate_pct": null,
+          "fear_greed_value": 10,
+          "volume_1h": 40128480.22,
+          "delta_price_pct": 0.58
+        },
+        "1h": {
+          "t": "2026-12-23T09:13:31.207455+00:00",
+          "price": 47380.14,
+          "funding_rate_pct": null,
+          "fear_greed_value": 10,
+          "volume_1h": 40128480.22,
+          "delta_price_pct": 0.58
+        },
+        "2h": {
+          "t": "2026-12-23T09:13:31.207455+00:00",
+          "price": 47380.14,
+          "funding_rate_pct": null,
+          "fear_greed_value": 10,
+          "volume_1h": 40128480.22,
+          "delta_price_pct": 0.58
+        },
+        "4h": {
+          "t": "2026-12-23T09:13:31.207455+00:00",
+          "price": 47380.14,
+          "funding_rate_pct": null,
+          "fear_greed_value": 10,
+          "volume_1h": 40128480.22,
+          "delta_price_pct": 0.58
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「ビットコイン、5万ドル回復なるか　クリスマスに約94億ドルのオプション満期｜仮想NISHI」の報道後、BTCは4時間で+0.6%。Fear & Greedも10から10へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "アンソロピック、ビットコイン量子対策を分析",
@@ -3070,115 +3141,7 @@
       "relevance": "medium",
       "summary": "「ビットコイン軟調、米国株23時間取引開始とクリスマス休暇を警戒｜仮想NISHI」の報道後、BTCは4時間で-1.9%。Fear & Greedも7から7へ横ばい。価格急変（-1.9%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": true
-    },
-    {
-      "title": "量子リスクへの懸念で、ビットコイン供給量の3％超が新アドレスへ移動",
-      "link": "https://coinpost.jp/?p=751946",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-12T12:00:55+00:00",
-      "detected_at_utc": "2026-12-12T18:58:03.353040+00:00",
-      "baseline": {
-        "t": "2026-12-12T18:58:03.353040+00:00",
-        "price": 47714.26,
-        "funding_rate_pct": null,
-        "fear_greed_value": 7,
-        "volume_1h": 26590094.57
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-13T07:56:04.944559+00:00",
-          "price": 48658.32,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 32403838.09,
-          "delta_price_pct": 1.98
-        },
-        "1h": {
-          "t": "2026-12-13T07:56:04.944559+00:00",
-          "price": 48658.32,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 32403838.09,
-          "delta_price_pct": 1.98
-        },
-        "2h": {
-          "t": "2026-12-13T07:56:04.944559+00:00",
-          "price": 48658.32,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 32403838.09,
-          "delta_price_pct": 1.98
-        },
-        "4h": {
-          "t": "2026-12-13T07:56:04.944559+00:00",
-          "price": 48658.32,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 32403838.09,
-          "delta_price_pct": 1.98
-        }
-      },
-      "flags": [
-        "価格急変（+2.0%）"
-      ],
-      "relevance": "medium",
-      "summary": "「量子リスクへの懸念で、ビットコイン供給量の3％超が新アドレスへ移動」の報道後、BTCは4時間で+2.0%。Fear & Greedも7から7へ横ばい。価格急変（+2.0%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
-    },
-    {
-      "title": "ビットコインは環境に良い存在か、2031〜47年にCO2削減が排出上回る可能性＝アナリスト試算",
-      "link": "https://coinpost.jp/?p=751916",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-12T09:00:22+00:00",
-      "detected_at_utc": "2026-12-12T18:58:03.353040+00:00",
-      "baseline": {
-        "t": "2026-12-12T18:58:03.353040+00:00",
-        "price": 47714.26,
-        "funding_rate_pct": null,
-        "fear_greed_value": 7,
-        "volume_1h": 26590094.57
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-13T07:56:04.944559+00:00",
-          "price": 48658.32,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 32403838.09,
-          "delta_price_pct": 1.98
-        },
-        "1h": {
-          "t": "2026-12-13T07:56:04.944559+00:00",
-          "price": 48658.32,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 32403838.09,
-          "delta_price_pct": 1.98
-        },
-        "2h": {
-          "t": "2026-12-13T07:56:04.944559+00:00",
-          "price": 48658.32,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 32403838.09,
-          "delta_price_pct": 1.98
-        },
-        "4h": {
-          "t": "2026-12-13T07:56:04.944559+00:00",
-          "price": 48658.32,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 32403838.09,
-          "delta_price_pct": 1.98
-        }
-      },
-      "flags": [
-        "価格急変（+2.0%）"
-      ],
-      "relevance": "medium",
-      "summary": "「ビットコインは環境に良い存在か、2031〜47年にCO2削減が排出上回る可能性＝アナリスト試算」の報道後、BTCは4時間で+2.0%。Fear & Greedも7から7へ横ばい。価格急変（+2.0%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-23T02:45:56.906424+00:00"
+  "updated_at_utc": "2026-12-23T09:13:31.207455+00:00"
 }
