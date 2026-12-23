@@ -1,6 +1,25 @@
 {
   "events": [
     {
+      "title": "ビットコイン、5万ドル回復なるか　クリスマスに約94億ドルのオプション満期｜仮想NISHI",
+      "link": "https://coinpost.jp/?p=753260",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-23T00:15:44+00:00",
+      "detected_at_utc": "2026-12-23T02:45:56.906424+00:00",
+      "baseline": {
+        "t": "2026-12-23T02:45:56.906424+00:00",
+        "price": 47105.0,
+        "funding_rate_pct": null,
+        "fear_greed_value": 10,
+        "volume_1h": 83046751.68
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
       "title": "アンソロピック、ビットコイン量子対策を分析",
       "link": "https://coinpost.jp/?p=753202",
       "source": "CoinPost",
@@ -13,11 +32,46 @@
         "fear_greed_value": 12,
         "volume_1h": 177954093.4
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-23T02:45:56.906424+00:00",
+          "price": 47105.0,
+          "funding_rate_pct": null,
+          "fear_greed_value": 10,
+          "volume_1h": 83046751.68,
+          "delta_price_pct": -4.3
+        },
+        "1h": {
+          "t": "2026-12-23T02:45:56.906424+00:00",
+          "price": 47105.0,
+          "funding_rate_pct": null,
+          "fear_greed_value": 10,
+          "volume_1h": 83046751.68,
+          "delta_price_pct": -4.3
+        },
+        "2h": {
+          "t": "2026-12-23T02:45:56.906424+00:00",
+          "price": 47105.0,
+          "funding_rate_pct": null,
+          "fear_greed_value": 10,
+          "volume_1h": 83046751.68,
+          "delta_price_pct": -4.3
+        },
+        "4h": {
+          "t": "2026-12-23T02:45:56.906424+00:00",
+          "price": 47105.0,
+          "funding_rate_pct": null,
+          "fear_greed_value": 10,
+          "volume_1h": 83046751.68,
+          "delta_price_pct": -4.3
+        }
+      },
+      "flags": [
+        "価格急変（-4.3%）"
+      ],
+      "relevance": "medium",
+      "summary": "「アンソロピック、ビットコイン量子対策を分析」の報道後、BTCは4時間で-4.3%。Fear & Greedも12から10へ悪化。価格急変（-4.3%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "ビットコイン価格、年末年始も4万1000ドルから5万1000ドルで推移か＝レポート",
@@ -32,11 +86,46 @@
         "fear_greed_value": 12,
         "volume_1h": 177954093.4
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-23T02:45:56.906424+00:00",
+          "price": 47105.0,
+          "funding_rate_pct": null,
+          "fear_greed_value": 10,
+          "volume_1h": 83046751.68,
+          "delta_price_pct": -4.3
+        },
+        "1h": {
+          "t": "2026-12-23T02:45:56.906424+00:00",
+          "price": 47105.0,
+          "funding_rate_pct": null,
+          "fear_greed_value": 10,
+          "volume_1h": 83046751.68,
+          "delta_price_pct": -4.3
+        },
+        "2h": {
+          "t": "2026-12-23T02:45:56.906424+00:00",
+          "price": 47105.0,
+          "funding_rate_pct": null,
+          "fear_greed_value": 10,
+          "volume_1h": 83046751.68,
+          "delta_price_pct": -4.3
+        },
+        "4h": {
+          "t": "2026-12-23T02:45:56.906424+00:00",
+          "price": 47105.0,
+          "funding_rate_pct": null,
+          "fear_greed_value": 10,
+          "volume_1h": 83046751.68,
+          "delta_price_pct": -4.3
+        }
+      },
+      "flags": [
+        "価格急変（-4.3%）"
+      ],
+      "relevance": "medium",
+      "summary": "「ビットコイン価格、年末年始も4万1000ドルから5万1000ドルで推移か＝レポート」の報道後、BTCは4時間で-4.3%。Fear & Greedも12から10へ悪化。価格急変（-4.3%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "ビットコインの資金流出、2020年以降で最大ペース＝グラスノード",
@@ -3089,61 +3178,7 @@
       "relevance": "medium",
       "summary": "「ビットコインは環境に良い存在か、2031〜47年にCO2削減が排出上回る可能性＝アナリスト試算」の報道後、BTCは4時間で+2.0%。Fear & Greedも7から7へ横ばい。価格急変（+2.0%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": true
-    },
-    {
-      "title": "ビル・ゲイツ「AIでビットコインの暗号技術を破れる」と発言　業界リーダーの見解は？",
-      "link": "https://coinpost.jp/?p=751926",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-12T04:55:29+00:00",
-      "detected_at_utc": "2026-12-12T18:58:03.353040+00:00",
-      "baseline": {
-        "t": "2026-12-12T18:58:03.353040+00:00",
-        "price": 47714.26,
-        "funding_rate_pct": null,
-        "fear_greed_value": 7,
-        "volume_1h": 26590094.57
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-13T07:56:04.944559+00:00",
-          "price": 48658.32,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 32403838.09,
-          "delta_price_pct": 1.98
-        },
-        "1h": {
-          "t": "2026-12-13T07:56:04.944559+00:00",
-          "price": 48658.32,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 32403838.09,
-          "delta_price_pct": 1.98
-        },
-        "2h": {
-          "t": "2026-12-13T07:56:04.944559+00:00",
-          "price": 48658.32,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 32403838.09,
-          "delta_price_pct": 1.98
-        },
-        "4h": {
-          "t": "2026-12-13T07:56:04.944559+00:00",
-          "price": 48658.32,
-          "funding_rate_pct": null,
-          "fear_greed_value": 7,
-          "volume_1h": 32403838.09,
-          "delta_price_pct": 1.98
-        }
-      },
-      "flags": [
-        "価格急変（+2.0%）"
-      ],
-      "relevance": "medium",
-      "summary": "「ビル・ゲイツ「AIでビットコインの暗号技術を破れる」と発言　業界リーダーの見解は？」の報道後、BTCは4時間で+2.0%。Fear & Greedも7から7へ横ばい。価格急変（+2.0%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-22T22:23:44.841414+00:00"
+  "updated_at_utc": "2026-12-23T02:45:56.906424+00:00"
 }
