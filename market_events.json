@@ -1,6 +1,44 @@
 {
   "events": [
     {
+      "title": "ビットコインの量子対策の現在地と、保有者が今できること",
+      "link": "https://coinpost.jp/?p=751595",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-24T05:25:59+00:00",
+      "detected_at_utc": "2026-12-24T08:40:35.947810+00:00",
+      "baseline": {
+        "t": "2026-12-24T08:40:35.947810+00:00",
+        "price": 48137.51,
+        "funding_rate_pct": null,
+        "fear_greed_value": 13,
+        "volume_1h": 80881319.76
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
+      "title": "米シティ、ブラックロックのビットコイン現物ETFに連動する仕組み債を発行へ",
+      "link": "https://coinpost.jp/?p=753447",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-24T04:10:46+00:00",
+      "detected_at_utc": "2026-12-24T08:40:35.947810+00:00",
+      "baseline": {
+        "t": "2026-12-24T08:40:35.947810+00:00",
+        "price": 48137.51,
+        "funding_rate_pct": null,
+        "fear_greed_value": 13,
+        "volume_1h": 80881319.76
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
       "title": "リミックスポイント、5.22BTCを追加購入　5億円枠の86％を消化",
       "link": "https://coinpost.jp/?p=753472",
       "source": "CoinPost",
@@ -13,11 +51,47 @@
         "fear_greed_value": 13,
         "volume_1h": 23387169.89
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-24T08:40:35.947810+00:00",
+          "price": 48137.51,
+          "funding_rate_pct": null,
+          "fear_greed_value": 13,
+          "volume_1h": 80881319.76,
+          "delta_price_pct": 2.06
+        },
+        "1h": {
+          "t": "2026-12-24T08:40:35.947810+00:00",
+          "price": 48137.51,
+          "funding_rate_pct": null,
+          "fear_greed_value": 13,
+          "volume_1h": 80881319.76,
+          "delta_price_pct": 2.06
+        },
+        "2h": {
+          "t": "2026-12-24T08:40:35.947810+00:00",
+          "price": 48137.51,
+          "funding_rate_pct": null,
+          "fear_greed_value": 13,
+          "volume_1h": 80881319.76,
+          "delta_price_pct": 2.06
+        },
+        "4h": {
+          "t": "2026-12-24T08:40:35.947810+00:00",
+          "price": 48137.51,
+          "funding_rate_pct": null,
+          "fear_greed_value": 13,
+          "volume_1h": 80881319.76,
+          "delta_price_pct": 2.06
+        }
+      },
+      "flags": [
+        "価格急変（+2.1%）",
+        "出来高急増（+246%）"
+      ],
+      "relevance": "high",
+      "summary": "「リミックスポイント、5.22BTCを追加購入　5億円枠の86％を消化」の報道後、BTCは4時間で+2.1%。Fear & Greedも13から13へ横ばい。価格急変（+2.1%）、出来高急増（+246%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "ビットコイン量子対策の主要2案、現行署名の扱いで対立＝クリプトクアント",
@@ -32,11 +106,47 @@
         "fear_greed_value": 13,
         "volume_1h": 23387169.89
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-24T08:40:35.947810+00:00",
+          "price": 48137.51,
+          "funding_rate_pct": null,
+          "fear_greed_value": 13,
+          "volume_1h": 80881319.76,
+          "delta_price_pct": 2.06
+        },
+        "1h": {
+          "t": "2026-12-24T08:40:35.947810+00:00",
+          "price": 48137.51,
+          "funding_rate_pct": null,
+          "fear_greed_value": 13,
+          "volume_1h": 80881319.76,
+          "delta_price_pct": 2.06
+        },
+        "2h": {
+          "t": "2026-12-24T08:40:35.947810+00:00",
+          "price": 48137.51,
+          "funding_rate_pct": null,
+          "fear_greed_value": 13,
+          "volume_1h": 80881319.76,
+          "delta_price_pct": 2.06
+        },
+        "4h": {
+          "t": "2026-12-24T08:40:35.947810+00:00",
+          "price": 48137.51,
+          "funding_rate_pct": null,
+          "fear_greed_value": 13,
+          "volume_1h": 80881319.76,
+          "delta_price_pct": 2.06
+        }
+      },
+      "flags": [
+        "価格急変（+2.1%）",
+        "出来高急増（+246%）"
+      ],
+      "relevance": "high",
+      "summary": "「ビットコイン量子対策の主要2案、現行署名の扱いで対立＝クリプトクアント」の報道後、BTCは4時間で+2.1%。Fear & Greedも13から13へ横ばい。価格急変（+2.1%）、出来高急増（+246%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "ビットコインの量子対策、分散型ゆえ他の主要銘柄にやや後れ＝モルガン・スタンレー",
@@ -51,11 +161,47 @@
         "fear_greed_value": 13,
         "volume_1h": 23387169.89
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-24T08:40:35.947810+00:00",
+          "price": 48137.51,
+          "funding_rate_pct": null,
+          "fear_greed_value": 13,
+          "volume_1h": 80881319.76,
+          "delta_price_pct": 2.06
+        },
+        "1h": {
+          "t": "2026-12-24T08:40:35.947810+00:00",
+          "price": 48137.51,
+          "funding_rate_pct": null,
+          "fear_greed_value": 13,
+          "volume_1h": 80881319.76,
+          "delta_price_pct": 2.06
+        },
+        "2h": {
+          "t": "2026-12-24T08:40:35.947810+00:00",
+          "price": 48137.51,
+          "funding_rate_pct": null,
+          "fear_greed_value": 13,
+          "volume_1h": 80881319.76,
+          "delta_price_pct": 2.06
+        },
+        "4h": {
+          "t": "2026-12-24T08:40:35.947810+00:00",
+          "price": 48137.51,
+          "funding_rate_pct": null,
+          "fear_greed_value": 13,
+          "volume_1h": 80881319.76,
+          "delta_price_pct": 2.06
+        }
+      },
+      "flags": [
+        "価格急変（+2.1%）",
+        "出来高急増（+246%）"
+      ],
+      "relevance": "high",
+      "summary": "「ビットコインの量子対策、分散型ゆえ他の主要銘柄にやや後れ＝モルガン・スタンレー」の報道後、BTCは4時間で+2.1%。Fear & Greedも13から13へ横ばい。価格急変（+2.1%）、出来高急増（+246%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "アンソロピックのビットコイン量子研究、多くは開発者が着手済み＝ブロックストリーム幹部",
@@ -70,11 +216,47 @@
         "fear_greed_value": 13,
         "volume_1h": 23387169.89
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-24T08:40:35.947810+00:00",
+          "price": 48137.51,
+          "funding_rate_pct": null,
+          "fear_greed_value": 13,
+          "volume_1h": 80881319.76,
+          "delta_price_pct": 2.06
+        },
+        "1h": {
+          "t": "2026-12-24T08:40:35.947810+00:00",
+          "price": 48137.51,
+          "funding_rate_pct": null,
+          "fear_greed_value": 13,
+          "volume_1h": 80881319.76,
+          "delta_price_pct": 2.06
+        },
+        "2h": {
+          "t": "2026-12-24T08:40:35.947810+00:00",
+          "price": 48137.51,
+          "funding_rate_pct": null,
+          "fear_greed_value": 13,
+          "volume_1h": 80881319.76,
+          "delta_price_pct": 2.06
+        },
+        "4h": {
+          "t": "2026-12-24T08:40:35.947810+00:00",
+          "price": 48137.51,
+          "funding_rate_pct": null,
+          "fear_greed_value": 13,
+          "volume_1h": 80881319.76,
+          "delta_price_pct": 2.06
+        }
+      },
+      "flags": [
+        "価格急変（+2.1%）",
+        "出来高急増（+246%）"
+      ],
+      "relevance": "high",
+      "summary": "「アンソロピックのビットコイン量子研究、多くは開発者が着手済み＝ブロックストリーム幹部」の報道後、BTCは4時間で+2.1%。Fear & Greedも13から13へ横ばい。価格急変（+2.1%）、出来高急増（+246%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "アンソロピックのAI、ビットコイン量子攻撃対策の旧案に抜け道を指摘　改訂版で解消",
@@ -2951,117 +3133,7 @@
       "relevance": "high",
       "summary": "「ヨーロピアン× Joe Takayama「トレーダーが語るビットコイン市場の10年とこれから」」の報道後、BTCは4時間で-5.5%。Fear & Greedも6から5へ悪化。価格急変（-5.5%）、出来高急増（+335%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": true
-    },
-    {
-      "title": "仮説によるエンジニアの試算「アンソロピックの発見にビットコインは影響受けない可能性」",
-      "link": "https://coinpost.jp/?p=752039",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-14T07:00:16+00:00",
-      "detected_at_utc": "2026-12-14T11:01:07.476369+00:00",
-      "baseline": {
-        "t": "2026-12-14T11:01:07.476369+00:00",
-        "price": 46857.01,
-        "funding_rate_pct": null,
-        "fear_greed_value": 6,
-        "volume_1h": 20045863.18
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-15T08:33:03.330319+00:00",
-          "price": 44289.98,
-          "funding_rate_pct": null,
-          "fear_greed_value": 5,
-          "volume_1h": 87227186.86,
-          "delta_price_pct": -5.48
-        },
-        "1h": {
-          "t": "2026-12-15T08:33:03.330319+00:00",
-          "price": 44289.98,
-          "funding_rate_pct": null,
-          "fear_greed_value": 5,
-          "volume_1h": 87227186.86,
-          "delta_price_pct": -5.48
-        },
-        "2h": {
-          "t": "2026-12-15T08:33:03.330319+00:00",
-          "price": 44289.98,
-          "funding_rate_pct": null,
-          "fear_greed_value": 5,
-          "volume_1h": 87227186.86,
-          "delta_price_pct": -5.48
-        },
-        "4h": {
-          "t": "2026-12-15T08:33:03.330319+00:00",
-          "price": 44289.98,
-          "funding_rate_pct": null,
-          "fear_greed_value": 5,
-          "volume_1h": 87227186.86,
-          "delta_price_pct": -5.48
-        }
-      },
-      "flags": [
-        "価格急変（-5.5%）",
-        "出来高急増（+335%）"
-      ],
-      "relevance": "high",
-      "summary": "「仮説によるエンジニアの試算「アンソロピックの発見にビットコインは影響受けない可能性」」の報道後、BTCは4時間で-5.5%。Fear & Greedも6から5へ悪化。価格急変（-5.5%）、出来高急増（+335%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
-    },
-    {
-      "title": "ビットコイン週間下落率22.5％、FTX破綻週を上回る＝グラスノード",
-      "link": "https://coinpost.jp/?p=752032",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-14T06:30:08+00:00",
-      "detected_at_utc": "2026-12-14T11:01:07.476369+00:00",
-      "baseline": {
-        "t": "2026-12-14T11:01:07.476369+00:00",
-        "price": 46857.01,
-        "funding_rate_pct": null,
-        "fear_greed_value": 6,
-        "volume_1h": 20045863.18
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-15T08:33:03.330319+00:00",
-          "price": 44289.98,
-          "funding_rate_pct": null,
-          "fear_greed_value": 5,
-          "volume_1h": 87227186.86,
-          "delta_price_pct": -5.48
-        },
-        "1h": {
-          "t": "2026-12-15T08:33:03.330319+00:00",
-          "price": 44289.98,
-          "funding_rate_pct": null,
-          "fear_greed_value": 5,
-          "volume_1h": 87227186.86,
-          "delta_price_pct": -5.48
-        },
-        "2h": {
-          "t": "2026-12-15T08:33:03.330319+00:00",
-          "price": 44289.98,
-          "funding_rate_pct": null,
-          "fear_greed_value": 5,
-          "volume_1h": 87227186.86,
-          "delta_price_pct": -5.48
-        },
-        "4h": {
-          "t": "2026-12-15T08:33:03.330319+00:00",
-          "price": 44289.98,
-          "funding_rate_pct": null,
-          "fear_greed_value": 5,
-          "volume_1h": 87227186.86,
-          "delta_price_pct": -5.48
-        }
-      },
-      "flags": [
-        "価格急変（-5.5%）",
-        "出来高急増（+335%）"
-      ],
-      "relevance": "high",
-      "summary": "「ビットコイン週間下落率22.5％、FTX破綻週を上回る＝グラスノード」の報道後、BTCは4時間で-5.5%。Fear & Greedも6から5へ悪化。価格急変（-5.5%）、出来高急増（+335%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-24T01:56:53.327828+00:00"
+  "updated_at_utc": "2026-12-24T08:40:35.947810+00:00"
 }
