@@ -1,6 +1,25 @@
 {
   "events": [
     {
+      "title": "XRPやソラナの現物ETFは2026年も流入超、ビットコインは1.2億兆円流出",
+      "link": "https://coinpost.jp/?p=753642",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-24T21:00:46+00:00",
+      "detected_at_utc": "2026-12-24T21:14:05.691202+00:00",
+      "baseline": {
+        "t": "2026-12-24T21:14:05.691202+00:00",
+        "price": 48541.51,
+        "funding_rate_pct": null,
+        "fear_greed_value": 13,
+        "volume_1h": 55260724.4
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
       "title": "ロシア最大手銀スベルバンク、アプリでビットコインとイーサリアムの売買開始",
       "link": "https://coinpost.jp/?p=753602",
       "source": "CoinPost",
@@ -13,11 +32,46 @@
         "fear_greed_value": 13,
         "volume_1h": 181467218.22
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-24T21:14:05.691202+00:00",
+          "price": 48541.51,
+          "funding_rate_pct": null,
+          "fear_greed_value": 13,
+          "volume_1h": 55260724.4,
+          "delta_price_pct": -1.8
+        },
+        "1h": {
+          "t": "2026-12-24T21:14:05.691202+00:00",
+          "price": 48541.51,
+          "funding_rate_pct": null,
+          "fear_greed_value": 13,
+          "volume_1h": 55260724.4,
+          "delta_price_pct": -1.8
+        },
+        "2h": {
+          "t": "2026-12-24T21:14:05.691202+00:00",
+          "price": 48541.51,
+          "funding_rate_pct": null,
+          "fear_greed_value": 13,
+          "volume_1h": 55260724.4,
+          "delta_price_pct": -1.8
+        },
+        "4h": {
+          "t": "2026-12-24T21:14:05.691202+00:00",
+          "price": 48541.51,
+          "funding_rate_pct": null,
+          "fear_greed_value": 13,
+          "volume_1h": 55260724.4,
+          "delta_price_pct": -1.8
+        }
+      },
+      "flags": [
+        "価格急変（-1.8%）"
+      ],
+      "relevance": "medium",
+      "summary": "「ロシア最大手銀スベルバンク、アプリでビットコインとイーサリアムの売買開始」の報道後、BTCは4時間で-1.8%。Fear & Greedも13から13へ横ばい。価格急変（-1.8%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "ビットコインの量子対策の現在地と、保有者が今できること",
@@ -3117,59 +3171,7 @@
       "relevance": "low",
       "summary": "「メタプラネット傘下スーパープラネット、8ビットコインを追加購入　10週連続買い増し」の報道後、BTCは4時間で+1.2%。Fear & Greedも5から6へ改善。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": true
-    },
-    {
-      "title": "リミックスポイント、5.45ビットコインを4000万円で追加購入",
-      "link": "https://coinpost.jp/?p=752218",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-15T01:55:50+00:00",
-      "detected_at_utc": "2026-12-15T08:33:03.330319+00:00",
-      "baseline": {
-        "t": "2026-12-15T08:33:03.330319+00:00",
-        "price": 44289.98,
-        "funding_rate_pct": null,
-        "fear_greed_value": 5,
-        "volume_1h": 87227186.86
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-16T03:55:46.726290+00:00",
-          "price": 44816.56,
-          "funding_rate_pct": null,
-          "fear_greed_value": 6,
-          "volume_1h": 35158138.5,
-          "delta_price_pct": 1.19
-        },
-        "1h": {
-          "t": "2026-12-16T03:55:46.726290+00:00",
-          "price": 44816.56,
-          "funding_rate_pct": null,
-          "fear_greed_value": 6,
-          "volume_1h": 35158138.5,
-          "delta_price_pct": 1.19
-        },
-        "2h": {
-          "t": "2026-12-16T03:55:46.726290+00:00",
-          "price": 44816.56,
-          "funding_rate_pct": null,
-          "fear_greed_value": 6,
-          "volume_1h": 35158138.5,
-          "delta_price_pct": 1.19
-        },
-        "4h": {
-          "t": "2026-12-16T03:55:46.726290+00:00",
-          "price": 44816.56,
-          "funding_rate_pct": null,
-          "fear_greed_value": 6,
-          "volume_1h": 35158138.5,
-          "delta_price_pct": 1.19
-        }
-      },
-      "flags": [],
-      "relevance": "low",
-      "summary": "「リミックスポイント、5.45ビットコインを4000万円で追加購入」の報道後、BTCは4時間で+1.2%。Fear & Greedも5から6へ改善。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-24T15:56:55.690212+00:00"
+  "updated_at_utc": "2026-12-24T21:14:05.691202+00:00"
 }
