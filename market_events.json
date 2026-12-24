@@ -1,6 +1,82 @@
 {
   "events": [
     {
+      "title": "リミックスポイント、5.22BTCを追加購入　5億円枠の86％を消化",
+      "link": "https://coinpost.jp/?p=753472",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-24T01:30:24+00:00",
+      "detected_at_utc": "2026-12-24T01:56:53.327828+00:00",
+      "baseline": {
+        "t": "2026-12-24T01:56:53.327828+00:00",
+        "price": 47166.7,
+        "funding_rate_pct": null,
+        "fear_greed_value": 13,
+        "volume_1h": 23387169.89
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
+      "title": "ビットコイン量子対策の主要2案、現行署名の扱いで対立＝クリプトクアント",
+      "link": "https://coinpost.jp/?p=753439",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-24T00:20:49+00:00",
+      "detected_at_utc": "2026-12-24T01:56:53.327828+00:00",
+      "baseline": {
+        "t": "2026-12-24T01:56:53.327828+00:00",
+        "price": 47166.7,
+        "funding_rate_pct": null,
+        "fear_greed_value": 13,
+        "volume_1h": 23387169.89
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
+      "title": "ビットコインの量子対策、分散型ゆえ他の主要銘柄にやや後れ＝モルガン・スタンレー",
+      "link": "https://coinpost.jp/?p=753423",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-23T22:50:34+00:00",
+      "detected_at_utc": "2026-12-24T01:56:53.327828+00:00",
+      "baseline": {
+        "t": "2026-12-24T01:56:53.327828+00:00",
+        "price": 47166.7,
+        "funding_rate_pct": null,
+        "fear_greed_value": 13,
+        "volume_1h": 23387169.89
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
+      "title": "アンソロピックのビットコイン量子研究、多くは開発者が着手済み＝ブロックストリーム幹部",
+      "link": "https://coinpost.jp/?p=753425",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-23T21:40:38+00:00",
+      "detected_at_utc": "2026-12-24T01:56:53.327828+00:00",
+      "baseline": {
+        "t": "2026-12-24T01:56:53.327828+00:00",
+        "price": 47166.7,
+        "funding_rate_pct": null,
+        "fear_greed_value": 13,
+        "volume_1h": 23387169.89
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
       "title": "アンソロピックのAI、ビットコイン量子攻撃対策の旧案に抜け道を指摘　改訂版で解消",
       "link": "https://coinpost.jp/?p=753427",
       "source": "CoinPost",
@@ -13,11 +89,44 @@
         "fear_greed_value": 10,
         "volume_1h": 43963110.2
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-24T01:56:53.327828+00:00",
+          "price": 47166.7,
+          "funding_rate_pct": null,
+          "fear_greed_value": 13,
+          "volume_1h": 23387169.89,
+          "delta_price_pct": 0.49
+        },
+        "1h": {
+          "t": "2026-12-24T01:56:53.327828+00:00",
+          "price": 47166.7,
+          "funding_rate_pct": null,
+          "fear_greed_value": 13,
+          "volume_1h": 23387169.89,
+          "delta_price_pct": 0.49
+        },
+        "2h": {
+          "t": "2026-12-24T01:56:53.327828+00:00",
+          "price": 47166.7,
+          "funding_rate_pct": null,
+          "fear_greed_value": 13,
+          "volume_1h": 23387169.89,
+          "delta_price_pct": 0.49
+        },
+        "4h": {
+          "t": "2026-12-24T01:56:53.327828+00:00",
+          "price": 47166.7,
+          "funding_rate_pct": null,
+          "fear_greed_value": 13,
+          "volume_1h": 23387169.89,
+          "delta_price_pct": 0.49
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「アンソロピックのAI、ビットコイン量子攻撃対策の旧案に抜け道を指摘　改訂版で解消」の報道後、BTCは4時間で+0.5%。Fear & Greedも10から13へ改善。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "ビットコイン量子対策の9論点、5つは開発者着手済み＝バイナンスリサーチ",
@@ -2952,227 +3061,7 @@
       "relevance": "high",
       "summary": "「ビットコイン週間下落率22.5％、FTX破綻週を上回る＝グラスノード」の報道後、BTCは4時間で-5.5%。Fear & Greedも6から5へ悪化。価格急変（-5.5%）、出来高急増（+335%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": true
-    },
-    {
-      "title": "ビットコイン取引所入金アドレス、7月の2倍に　量子懸念が背景か＝アナリスト",
-      "link": "https://coinpost.jp/?p=752017",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-14T06:00:01+00:00",
-      "detected_at_utc": "2026-12-14T11:01:07.476369+00:00",
-      "baseline": {
-        "t": "2026-12-14T11:01:07.476369+00:00",
-        "price": 46857.01,
-        "funding_rate_pct": null,
-        "fear_greed_value": 6,
-        "volume_1h": 20045863.18
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-15T08:33:03.330319+00:00",
-          "price": 44289.98,
-          "funding_rate_pct": null,
-          "fear_greed_value": 5,
-          "volume_1h": 87227186.86,
-          "delta_price_pct": -5.48
-        },
-        "1h": {
-          "t": "2026-12-15T08:33:03.330319+00:00",
-          "price": 44289.98,
-          "funding_rate_pct": null,
-          "fear_greed_value": 5,
-          "volume_1h": 87227186.86,
-          "delta_price_pct": -5.48
-        },
-        "2h": {
-          "t": "2026-12-15T08:33:03.330319+00:00",
-          "price": 44289.98,
-          "funding_rate_pct": null,
-          "fear_greed_value": 5,
-          "volume_1h": 87227186.86,
-          "delta_price_pct": -5.48
-        },
-        "4h": {
-          "t": "2026-12-15T08:33:03.330319+00:00",
-          "price": 44289.98,
-          "funding_rate_pct": null,
-          "fear_greed_value": 5,
-          "volume_1h": 87227186.86,
-          "delta_price_pct": -5.48
-        }
-      },
-      "flags": [
-        "価格急変（-5.5%）",
-        "出来高急増（+335%）"
-      ],
-      "relevance": "high",
-      "summary": "「ビットコイン取引所入金アドレス、7月の2倍に　量子懸念が背景か＝アナリスト」の報道後、BTCは4時間で-5.5%。Fear & Greedも6から5へ悪化。価格急変（-5.5%）、出来高急増（+335%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
-    },
-    {
-      "title": "リミックスポイント、約4BTCを追加取得　3000万円分を指値で約定",
-      "link": "https://coinpost.jp/?p=752043",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-14T02:19:38+00:00",
-      "detected_at_utc": "2026-12-14T11:01:07.476369+00:00",
-      "baseline": {
-        "t": "2026-12-14T11:01:07.476369+00:00",
-        "price": 46857.01,
-        "funding_rate_pct": null,
-        "fear_greed_value": 6,
-        "volume_1h": 20045863.18
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-15T08:33:03.330319+00:00",
-          "price": 44289.98,
-          "funding_rate_pct": null,
-          "fear_greed_value": 5,
-          "volume_1h": 87227186.86,
-          "delta_price_pct": -5.48
-        },
-        "1h": {
-          "t": "2026-12-15T08:33:03.330319+00:00",
-          "price": 44289.98,
-          "funding_rate_pct": null,
-          "fear_greed_value": 5,
-          "volume_1h": 87227186.86,
-          "delta_price_pct": -5.48
-        },
-        "2h": {
-          "t": "2026-12-15T08:33:03.330319+00:00",
-          "price": 44289.98,
-          "funding_rate_pct": null,
-          "fear_greed_value": 5,
-          "volume_1h": 87227186.86,
-          "delta_price_pct": -5.48
-        },
-        "4h": {
-          "t": "2026-12-15T08:33:03.330319+00:00",
-          "price": 44289.98,
-          "funding_rate_pct": null,
-          "fear_greed_value": 5,
-          "volume_1h": 87227186.86,
-          "delta_price_pct": -5.48
-        }
-      },
-      "flags": [
-        "価格急変（-5.5%）",
-        "出来高急増（+335%）"
-      ],
-      "relevance": "high",
-      "summary": "「リミックスポイント、約4BTCを追加取得　3000万円分を指値で約定」の報道後、BTCは4時間で-5.5%。Fear & Greedも6から5へ悪化。価格急変（-5.5%）、出来高急増（+335%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
-    },
-    {
-      "title": "コインベースCEO「ビットコインはエネルギーと計算資源に基づいた通貨」",
-      "link": "https://coinpost.jp/?p=752001",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-14T01:15:04+00:00",
-      "detected_at_utc": "2026-12-14T11:01:07.476369+00:00",
-      "baseline": {
-        "t": "2026-12-14T11:01:07.476369+00:00",
-        "price": 46857.01,
-        "funding_rate_pct": null,
-        "fear_greed_value": 6,
-        "volume_1h": 20045863.18
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-15T08:33:03.330319+00:00",
-          "price": 44289.98,
-          "funding_rate_pct": null,
-          "fear_greed_value": 5,
-          "volume_1h": 87227186.86,
-          "delta_price_pct": -5.48
-        },
-        "1h": {
-          "t": "2026-12-15T08:33:03.330319+00:00",
-          "price": 44289.98,
-          "funding_rate_pct": null,
-          "fear_greed_value": 5,
-          "volume_1h": 87227186.86,
-          "delta_price_pct": -5.48
-        },
-        "2h": {
-          "t": "2026-12-15T08:33:03.330319+00:00",
-          "price": 44289.98,
-          "funding_rate_pct": null,
-          "fear_greed_value": 5,
-          "volume_1h": 87227186.86,
-          "delta_price_pct": -5.48
-        },
-        "4h": {
-          "t": "2026-12-15T08:33:03.330319+00:00",
-          "price": 44289.98,
-          "funding_rate_pct": null,
-          "fear_greed_value": 5,
-          "volume_1h": 87227186.86,
-          "delta_price_pct": -5.48
-        }
-      },
-      "flags": [
-        "価格急変（-5.5%）",
-        "出来高急増（+335%）"
-      ],
-      "relevance": "high",
-      "summary": "「コインベースCEO「ビットコインはエネルギーと計算資源に基づいた通貨」」の報道後、BTCは4時間で-5.5%。Fear & Greedも6から5へ悪化。価格急変（-5.5%）、出来高急増（+335%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
-    },
-    {
-      "title": "アダム・バック氏「AIは魔法ではない」　ビットコイン暗号更新案を解説",
-      "link": "https://coinpost.jp/?p=751990",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-13T22:43:06+00:00",
-      "detected_at_utc": "2026-12-13T23:41:24.781909+00:00",
-      "baseline": {
-        "t": "2026-12-13T23:41:24.781909+00:00",
-        "price": 47725.02,
-        "funding_rate_pct": null,
-        "fear_greed_value": 7,
-        "volume_1h": 12996007.3
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-14T11:01:07.476369+00:00",
-          "price": 46857.01,
-          "funding_rate_pct": null,
-          "fear_greed_value": 6,
-          "volume_1h": 20045863.18,
-          "delta_price_pct": -1.82
-        },
-        "1h": {
-          "t": "2026-12-14T11:01:07.476369+00:00",
-          "price": 46857.01,
-          "funding_rate_pct": null,
-          "fear_greed_value": 6,
-          "volume_1h": 20045863.18,
-          "delta_price_pct": -1.82
-        },
-        "2h": {
-          "t": "2026-12-14T11:01:07.476369+00:00",
-          "price": 46857.01,
-          "funding_rate_pct": null,
-          "fear_greed_value": 6,
-          "volume_1h": 20045863.18,
-          "delta_price_pct": -1.82
-        },
-        "4h": {
-          "t": "2026-12-14T11:01:07.476369+00:00",
-          "price": 46857.01,
-          "funding_rate_pct": null,
-          "fear_greed_value": 6,
-          "volume_1h": 20045863.18,
-          "delta_price_pct": -1.82
-        }
-      },
-      "flags": [
-        "価格急変（-1.8%）",
-        "出来高急増（+54%）"
-      ],
-      "relevance": "high",
-      "summary": "「アダム・バック氏「AIは魔法ではない」　ビットコイン暗号更新案を解説」の報道後、BTCは4時間で-1.8%。Fear & Greedも7から6へ悪化。価格急変（-1.8%）、出来高急増（+54%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-23T21:38:35.930024+00:00"
+  "updated_at_utc": "2026-12-24T01:56:53.327828+00:00"
 }
