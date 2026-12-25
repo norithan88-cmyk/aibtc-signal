@@ -13,11 +13,44 @@
         "fear_greed_value": 15,
         "volume_1h": 45869032.69
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-25T20:53:48.230320+00:00",
+          "price": 49416.7,
+          "funding_rate_pct": null,
+          "fear_greed_value": 15,
+          "volume_1h": 18440854.62,
+          "delta_price_pct": 0.18
+        },
+        "1h": {
+          "t": "2026-12-25T20:53:48.230320+00:00",
+          "price": 49416.7,
+          "funding_rate_pct": null,
+          "fear_greed_value": 15,
+          "volume_1h": 18440854.62,
+          "delta_price_pct": 0.18
+        },
+        "2h": {
+          "t": "2026-12-25T20:53:48.230320+00:00",
+          "price": 49416.7,
+          "funding_rate_pct": null,
+          "fear_greed_value": 15,
+          "volume_1h": 18440854.62,
+          "delta_price_pct": 0.18
+        },
+        "4h": {
+          "t": "2026-12-25T20:53:48.230320+00:00",
+          "price": 49416.7,
+          "funding_rate_pct": null,
+          "fear_greed_value": 15,
+          "volume_1h": 18440854.62,
+          "delta_price_pct": 0.18
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「ビットコイン、市場全体の含み損が21日連続＝アナリスト」の報道後、BTCは4時間で+0.2%。Fear & Greedも15から15へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "ヘイズ氏、ビットコイン最大9万ドルへ反発も　仮想通貨の冬は続くと予想",
@@ -32,11 +65,44 @@
         "fear_greed_value": 15,
         "volume_1h": 45869032.69
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-25T20:53:48.230320+00:00",
+          "price": 49416.7,
+          "funding_rate_pct": null,
+          "fear_greed_value": 15,
+          "volume_1h": 18440854.62,
+          "delta_price_pct": 0.18
+        },
+        "1h": {
+          "t": "2026-12-25T20:53:48.230320+00:00",
+          "price": 49416.7,
+          "funding_rate_pct": null,
+          "fear_greed_value": 15,
+          "volume_1h": 18440854.62,
+          "delta_price_pct": 0.18
+        },
+        "2h": {
+          "t": "2026-12-25T20:53:48.230320+00:00",
+          "price": 49416.7,
+          "funding_rate_pct": null,
+          "fear_greed_value": 15,
+          "volume_1h": 18440854.62,
+          "delta_price_pct": 0.18
+        },
+        "4h": {
+          "t": "2026-12-25T20:53:48.230320+00:00",
+          "price": 49416.7,
+          "funding_rate_pct": null,
+          "fear_greed_value": 15,
+          "volume_1h": 18440854.62,
+          "delta_price_pct": 0.18
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「ヘイズ氏、ビットコイン最大9万ドルへ反発も　仮想通貨の冬は続くと予想」の報道後、BTCは4時間で+0.2%。Fear & Greedも15から15へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "機関12社の2026年ビットコイン・仮想通貨予測の結果、的中率47％",
@@ -51,11 +117,44 @@
         "fear_greed_value": 15,
         "volume_1h": 45869032.69
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-25T20:53:48.230320+00:00",
+          "price": 49416.7,
+          "funding_rate_pct": null,
+          "fear_greed_value": 15,
+          "volume_1h": 18440854.62,
+          "delta_price_pct": 0.18
+        },
+        "1h": {
+          "t": "2026-12-25T20:53:48.230320+00:00",
+          "price": 49416.7,
+          "funding_rate_pct": null,
+          "fear_greed_value": 15,
+          "volume_1h": 18440854.62,
+          "delta_price_pct": 0.18
+        },
+        "2h": {
+          "t": "2026-12-25T20:53:48.230320+00:00",
+          "price": 49416.7,
+          "funding_rate_pct": null,
+          "fear_greed_value": 15,
+          "volume_1h": 18440854.62,
+          "delta_price_pct": 0.18
+        },
+        "4h": {
+          "t": "2026-12-25T20:53:48.230320+00:00",
+          "price": 49416.7,
+          "funding_rate_pct": null,
+          "fear_greed_value": 15,
+          "volume_1h": 18440854.62,
+          "delta_price_pct": 0.18
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「機関12社の2026年ビットコイン・仮想通貨予測の結果、的中率47％」の報道後、BTCは4時間で+0.2%。Fear & Greedも15から15へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "ビットコイン、現物買い主導で5万ドルに迫る　メジャーSQの需給に注目｜仮想NISHI",
@@ -3102,5 +3201,5 @@
       "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-25T15:39:08.509168+00:00"
+  "updated_at_utc": "2026-12-25T20:53:48.230320+00:00"
 }
