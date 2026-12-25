@@ -1,6 +1,82 @@
 {
   "events": [
     {
+      "title": "ビットコイン、現物買い主導で5万ドルに迫る　メジャーSQの需給に注目｜仮想NISHI",
+      "link": "https://coinpost.jp/?p=753671",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-25T00:00:32+00:00",
+      "detected_at_utc": "2026-12-25T01:27:25.389443+00:00",
+      "baseline": {
+        "t": "2026-12-25T01:27:25.389443+00:00",
+        "price": 49377.17,
+        "funding_rate_pct": null,
+        "fear_greed_value": 15,
+        "volume_1h": 50290070.58
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
+      "title": "ビットコイン暗号技術SHA-256、42段階の簡略版が突破されるも完全版に影響なし",
+      "link": "https://coinpost.jp/?p=753659",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-24T23:05:59+00:00",
+      "detected_at_utc": "2026-12-25T01:27:25.389443+00:00",
+      "baseline": {
+        "t": "2026-12-25T01:27:25.389443+00:00",
+        "price": 49377.17,
+        "funding_rate_pct": null,
+        "fear_greed_value": 15,
+        "volume_1h": 50290070.58
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
+      "title": "バイナンス、量子対策で1週間に50万BTCを移動、リスクのある保有分は21％まで減少",
+      "link": "https://coinpost.jp/?p=753638",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-24T22:40:36+00:00",
+      "detected_at_utc": "2026-12-25T01:27:25.389443+00:00",
+      "baseline": {
+        "t": "2026-12-25T01:27:25.389443+00:00",
+        "price": 49377.17,
+        "funding_rate_pct": null,
+        "fear_greed_value": 15,
+        "volume_1h": 50290070.58
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
+      "title": "セイラー会長が予測「最後のビットコイン採掘後の2140年もネットワークは強固」",
+      "link": "https://coinpost.jp/?p=753640",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-24T21:40:42+00:00",
+      "detected_at_utc": "2026-12-25T01:27:25.389443+00:00",
+      "baseline": {
+        "t": "2026-12-25T01:27:25.389443+00:00",
+        "price": 49377.17,
+        "funding_rate_pct": null,
+        "fear_greed_value": 15,
+        "volume_1h": 50290070.58
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
       "title": "XRPやソラナの現物ETFは2026年も流入超、ビットコインは1.2億兆円流出",
       "link": "https://coinpost.jp/?p=753642",
       "source": "CoinPost",
@@ -13,11 +89,46 @@
         "fear_greed_value": 13,
         "volume_1h": 55260724.4
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-25T01:27:25.389443+00:00",
+          "price": 49377.17,
+          "funding_rate_pct": null,
+          "fear_greed_value": 15,
+          "volume_1h": 50290070.58,
+          "delta_price_pct": 1.72
+        },
+        "1h": {
+          "t": "2026-12-25T01:27:25.389443+00:00",
+          "price": 49377.17,
+          "funding_rate_pct": null,
+          "fear_greed_value": 15,
+          "volume_1h": 50290070.58,
+          "delta_price_pct": 1.72
+        },
+        "2h": {
+          "t": "2026-12-25T01:27:25.389443+00:00",
+          "price": 49377.17,
+          "funding_rate_pct": null,
+          "fear_greed_value": 15,
+          "volume_1h": 50290070.58,
+          "delta_price_pct": 1.72
+        },
+        "4h": {
+          "t": "2026-12-25T01:27:25.389443+00:00",
+          "price": 49377.17,
+          "funding_rate_pct": null,
+          "fear_greed_value": 15,
+          "volume_1h": 50290070.58,
+          "delta_price_pct": 1.72
+        }
+      },
+      "flags": [
+        "価格急変（+1.7%）"
+      ],
+      "relevance": "medium",
+      "summary": "「XRPやソラナの現物ETFは2026年も流入超、ビットコインは1.2億兆円流出」の報道後、BTCは4時間で+1.7%。Fear & Greedも13から15へ改善。価格急変（+1.7%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "ロシア最大手銀スベルバンク、アプリでビットコインとイーサリアムの売買開始",
@@ -2957,221 +3068,7 @@
       "relevance": "high",
       "summary": "「ビットコインが4万5000ドル台、米利上げとドル高で直近安値圏へ再下落のリスク＝グラスノード」の報道後、BTCは4時間で-3.4%。Fear & Greedも6から6へ横ばい。価格急変（-3.4%）、出来高急増（+239%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": true
-    },
-    {
-      "title": "ストラテジー、「調達資金を全額ビットコインの購入に回すべきではなかった」",
-      "link": "https://coinpost.jp/?p=752333",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-15T21:12:14+00:00",
-      "detected_at_utc": "2026-12-16T03:55:46.726290+00:00",
-      "baseline": {
-        "t": "2026-12-16T03:55:46.726290+00:00",
-        "price": 44816.56,
-        "funding_rate_pct": null,
-        "fear_greed_value": 6,
-        "volume_1h": 35158138.5
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-16T15:15:48.264129+00:00",
-          "price": 43299.0,
-          "funding_rate_pct": null,
-          "fear_greed_value": 6,
-          "volume_1h": 119286597.85,
-          "delta_price_pct": -3.39
-        },
-        "1h": {
-          "t": "2026-12-16T15:15:48.264129+00:00",
-          "price": 43299.0,
-          "funding_rate_pct": null,
-          "fear_greed_value": 6,
-          "volume_1h": 119286597.85,
-          "delta_price_pct": -3.39
-        },
-        "2h": {
-          "t": "2026-12-16T15:15:48.264129+00:00",
-          "price": 43299.0,
-          "funding_rate_pct": null,
-          "fear_greed_value": 6,
-          "volume_1h": 119286597.85,
-          "delta_price_pct": -3.39
-        },
-        "4h": {
-          "t": "2026-12-16T15:15:48.264129+00:00",
-          "price": 43299.0,
-          "funding_rate_pct": null,
-          "fear_greed_value": 6,
-          "volume_1h": 119286597.85,
-          "delta_price_pct": -3.39
-        }
-      },
-      "flags": [
-        "価格急変（-3.4%）",
-        "出来高急増（+239%）"
-      ],
-      "relevance": "high",
-      "summary": "「ストラテジー、「調達資金を全額ビットコインの購入に回すべきではなかった」」の報道後、BTCは4時間で-3.4%。Fear & Greedも6から6へ横ばい。価格急変（-3.4%）、出来高急増（+239%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
-    },
-    {
-      "title": "ビットコインの耐量子化へ2段階案、強制移行なしのソフトフォーク",
-      "link": "https://coinpost.jp/?p=752304",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-15T13:30:56+00:00",
-      "detected_at_utc": "2026-12-16T03:55:46.726290+00:00",
-      "baseline": {
-        "t": "2026-12-16T03:55:46.726290+00:00",
-        "price": 44816.56,
-        "funding_rate_pct": null,
-        "fear_greed_value": 6,
-        "volume_1h": 35158138.5
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-16T15:15:48.264129+00:00",
-          "price": 43299.0,
-          "funding_rate_pct": null,
-          "fear_greed_value": 6,
-          "volume_1h": 119286597.85,
-          "delta_price_pct": -3.39
-        },
-        "1h": {
-          "t": "2026-12-16T15:15:48.264129+00:00",
-          "price": 43299.0,
-          "funding_rate_pct": null,
-          "fear_greed_value": 6,
-          "volume_1h": 119286597.85,
-          "delta_price_pct": -3.39
-        },
-        "2h": {
-          "t": "2026-12-16T15:15:48.264129+00:00",
-          "price": 43299.0,
-          "funding_rate_pct": null,
-          "fear_greed_value": 6,
-          "volume_1h": 119286597.85,
-          "delta_price_pct": -3.39
-        },
-        "4h": {
-          "t": "2026-12-16T15:15:48.264129+00:00",
-          "price": 43299.0,
-          "funding_rate_pct": null,
-          "fear_greed_value": 6,
-          "volume_1h": 119286597.85,
-          "delta_price_pct": -3.39
-        }
-      },
-      "flags": [
-        "価格急変（-3.4%）",
-        "出来高急増（+239%）"
-      ],
-      "relevance": "high",
-      "summary": "「ビットコインの耐量子化へ2段階案、強制移行なしのソフトフォーク」の報道後、BTCは4時間で-3.4%。Fear & Greedも6から6へ横ばい。価格急変（-3.4%）、出来高急増（+239%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
-    },
-    {
-      "title": "メタプラネット、1600BTC移動　12月の純移動は保有の32％に＝分析",
-      "link": "https://coinpost.jp/?p=752270",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-15T05:35:26+00:00",
-      "detected_at_utc": "2026-12-15T08:33:03.330319+00:00",
-      "baseline": {
-        "t": "2026-12-15T08:33:03.330319+00:00",
-        "price": 44289.98,
-        "funding_rate_pct": null,
-        "fear_greed_value": 5,
-        "volume_1h": 87227186.86
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-16T03:55:46.726290+00:00",
-          "price": 44816.56,
-          "funding_rate_pct": null,
-          "fear_greed_value": 6,
-          "volume_1h": 35158138.5,
-          "delta_price_pct": 1.19
-        },
-        "1h": {
-          "t": "2026-12-16T03:55:46.726290+00:00",
-          "price": 44816.56,
-          "funding_rate_pct": null,
-          "fear_greed_value": 6,
-          "volume_1h": 35158138.5,
-          "delta_price_pct": 1.19
-        },
-        "2h": {
-          "t": "2026-12-16T03:55:46.726290+00:00",
-          "price": 44816.56,
-          "funding_rate_pct": null,
-          "fear_greed_value": 6,
-          "volume_1h": 35158138.5,
-          "delta_price_pct": 1.19
-        },
-        "4h": {
-          "t": "2026-12-16T03:55:46.726290+00:00",
-          "price": 44816.56,
-          "funding_rate_pct": null,
-          "fear_greed_value": 6,
-          "volume_1h": 35158138.5,
-          "delta_price_pct": 1.19
-        }
-      },
-      "flags": [],
-      "relevance": "low",
-      "summary": "「メタプラネット、1600BTC移動　12月の純移動は保有の32％に＝分析」の報道後、BTCは4時間で+1.2%。Fear & Greedも5から6へ改善。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
-    },
-    {
-      "title": "メタプラネット傘下スーパープラネット、8ビットコインを追加購入　10週連続買い増し",
-      "link": "https://coinpost.jp/?p=752185",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-15T02:30:31+00:00",
-      "detected_at_utc": "2026-12-15T08:33:03.330319+00:00",
-      "baseline": {
-        "t": "2026-12-15T08:33:03.330319+00:00",
-        "price": 44289.98,
-        "funding_rate_pct": null,
-        "fear_greed_value": 5,
-        "volume_1h": 87227186.86
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-16T03:55:46.726290+00:00",
-          "price": 44816.56,
-          "funding_rate_pct": null,
-          "fear_greed_value": 6,
-          "volume_1h": 35158138.5,
-          "delta_price_pct": 1.19
-        },
-        "1h": {
-          "t": "2026-12-16T03:55:46.726290+00:00",
-          "price": 44816.56,
-          "funding_rate_pct": null,
-          "fear_greed_value": 6,
-          "volume_1h": 35158138.5,
-          "delta_price_pct": 1.19
-        },
-        "2h": {
-          "t": "2026-12-16T03:55:46.726290+00:00",
-          "price": 44816.56,
-          "funding_rate_pct": null,
-          "fear_greed_value": 6,
-          "volume_1h": 35158138.5,
-          "delta_price_pct": 1.19
-        },
-        "4h": {
-          "t": "2026-12-16T03:55:46.726290+00:00",
-          "price": 44816.56,
-          "funding_rate_pct": null,
-          "fear_greed_value": 6,
-          "volume_1h": 35158138.5,
-          "delta_price_pct": 1.19
-        }
-      },
-      "flags": [],
-      "relevance": "low",
-      "summary": "「メタプラネット傘下スーパープラネット、8ビットコインを追加購入　10週連続買い増し」の報道後、BTCは4時間で+1.2%。Fear & Greedも5から6へ改善。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-24T21:14:05.691202+00:00"
+  "updated_at_utc": "2026-12-25T01:27:25.389443+00:00"
 }
