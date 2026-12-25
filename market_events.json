@@ -13,11 +13,46 @@
         "fear_greed_value": 15,
         "volume_1h": 50290070.58
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-25T08:00:59.992811+00:00",
+          "price": 49743.61,
+          "funding_rate_pct": null,
+          "fear_greed_value": 15,
+          "volume_1h": 103487060.24,
+          "delta_price_pct": 0.74
+        },
+        "1h": {
+          "t": "2026-12-25T08:00:59.992811+00:00",
+          "price": 49743.61,
+          "funding_rate_pct": null,
+          "fear_greed_value": 15,
+          "volume_1h": 103487060.24,
+          "delta_price_pct": 0.74
+        },
+        "2h": {
+          "t": "2026-12-25T08:00:59.992811+00:00",
+          "price": 49743.61,
+          "funding_rate_pct": null,
+          "fear_greed_value": 15,
+          "volume_1h": 103487060.24,
+          "delta_price_pct": 0.74
+        },
+        "4h": {
+          "t": "2026-12-25T08:00:59.992811+00:00",
+          "price": 49743.61,
+          "funding_rate_pct": null,
+          "fear_greed_value": 15,
+          "volume_1h": 103487060.24,
+          "delta_price_pct": 0.74
+        }
+      },
+      "flags": [
+        "出来高急増（+106%）"
+      ],
+      "relevance": "medium",
+      "summary": "「ビットコイン、現物買い主導で5万ドルに迫る　メジャーSQの需給に注目｜仮想NISHI」の報道後、BTCは4時間で+0.7%。Fear & Greedも15から15へ横ばい。出来高急増（+106%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "ビットコイン暗号技術SHA-256、42段階の簡略版が突破されるも完全版に影響なし",
@@ -32,11 +67,46 @@
         "fear_greed_value": 15,
         "volume_1h": 50290070.58
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-25T08:00:59.992811+00:00",
+          "price": 49743.61,
+          "funding_rate_pct": null,
+          "fear_greed_value": 15,
+          "volume_1h": 103487060.24,
+          "delta_price_pct": 0.74
+        },
+        "1h": {
+          "t": "2026-12-25T08:00:59.992811+00:00",
+          "price": 49743.61,
+          "funding_rate_pct": null,
+          "fear_greed_value": 15,
+          "volume_1h": 103487060.24,
+          "delta_price_pct": 0.74
+        },
+        "2h": {
+          "t": "2026-12-25T08:00:59.992811+00:00",
+          "price": 49743.61,
+          "funding_rate_pct": null,
+          "fear_greed_value": 15,
+          "volume_1h": 103487060.24,
+          "delta_price_pct": 0.74
+        },
+        "4h": {
+          "t": "2026-12-25T08:00:59.992811+00:00",
+          "price": 49743.61,
+          "funding_rate_pct": null,
+          "fear_greed_value": 15,
+          "volume_1h": 103487060.24,
+          "delta_price_pct": 0.74
+        }
+      },
+      "flags": [
+        "出来高急増（+106%）"
+      ],
+      "relevance": "medium",
+      "summary": "「ビットコイン暗号技術SHA-256、42段階の簡略版が突破されるも完全版に影響なし」の報道後、BTCは4時間で+0.7%。Fear & Greedも15から15へ横ばい。出来高急増（+106%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "バイナンス、量子対策で1週間に50万BTCを移動、リスクのある保有分は21％まで減少",
@@ -51,11 +121,46 @@
         "fear_greed_value": 15,
         "volume_1h": 50290070.58
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-25T08:00:59.992811+00:00",
+          "price": 49743.61,
+          "funding_rate_pct": null,
+          "fear_greed_value": 15,
+          "volume_1h": 103487060.24,
+          "delta_price_pct": 0.74
+        },
+        "1h": {
+          "t": "2026-12-25T08:00:59.992811+00:00",
+          "price": 49743.61,
+          "funding_rate_pct": null,
+          "fear_greed_value": 15,
+          "volume_1h": 103487060.24,
+          "delta_price_pct": 0.74
+        },
+        "2h": {
+          "t": "2026-12-25T08:00:59.992811+00:00",
+          "price": 49743.61,
+          "funding_rate_pct": null,
+          "fear_greed_value": 15,
+          "volume_1h": 103487060.24,
+          "delta_price_pct": 0.74
+        },
+        "4h": {
+          "t": "2026-12-25T08:00:59.992811+00:00",
+          "price": 49743.61,
+          "funding_rate_pct": null,
+          "fear_greed_value": 15,
+          "volume_1h": 103487060.24,
+          "delta_price_pct": 0.74
+        }
+      },
+      "flags": [
+        "出来高急増（+106%）"
+      ],
+      "relevance": "medium",
+      "summary": "「バイナンス、量子対策で1週間に50万BTCを移動、リスクのある保有分は21％まで減少」の報道後、BTCは4時間で+0.7%。Fear & Greedも15から15へ横ばい。出来高急増（+106%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "セイラー会長が予測「最後のビットコイン採掘後の2140年もネットワークは強固」",
@@ -70,11 +175,46 @@
         "fear_greed_value": 15,
         "volume_1h": 50290070.58
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-25T08:00:59.992811+00:00",
+          "price": 49743.61,
+          "funding_rate_pct": null,
+          "fear_greed_value": 15,
+          "volume_1h": 103487060.24,
+          "delta_price_pct": 0.74
+        },
+        "1h": {
+          "t": "2026-12-25T08:00:59.992811+00:00",
+          "price": 49743.61,
+          "funding_rate_pct": null,
+          "fear_greed_value": 15,
+          "volume_1h": 103487060.24,
+          "delta_price_pct": 0.74
+        },
+        "2h": {
+          "t": "2026-12-25T08:00:59.992811+00:00",
+          "price": 49743.61,
+          "funding_rate_pct": null,
+          "fear_greed_value": 15,
+          "volume_1h": 103487060.24,
+          "delta_price_pct": 0.74
+        },
+        "4h": {
+          "t": "2026-12-25T08:00:59.992811+00:00",
+          "price": 49743.61,
+          "funding_rate_pct": null,
+          "fear_greed_value": 15,
+          "volume_1h": 103487060.24,
+          "delta_price_pct": 0.74
+        }
+      },
+      "flags": [
+        "出来高急増（+106%）"
+      ],
+      "relevance": "medium",
+      "summary": "「セイラー会長が予測「最後のビットコイン採掘後の2140年もネットワークは強固」」の報道後、BTCは4時間で+0.7%。Fear & Greedも15から15へ横ばい。出来高急増（+106%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "XRPやソラナの現物ETFは2026年も流入超、ビットコインは1.2億兆円流出",
@@ -3070,5 +3210,5 @@
       "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-25T01:27:25.389443+00:00"
+  "updated_at_utc": "2026-12-25T08:00:59.992811+00:00"
 }
