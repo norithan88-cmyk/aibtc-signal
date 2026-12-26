@@ -1,6 +1,25 @@
 {
   "events": [
     {
+      "title": "ビットコイン採掘企業のAIデータセンター、原発約1.5基分の規模が収益化＝2026年12月時点",
+      "link": "https://coinpost.jp/?p=753898",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-26T00:00:28+00:00",
+      "detected_at_utc": "2026-12-26T00:58:34.621107+00:00",
+      "baseline": {
+        "t": "2026-12-26T00:58:34.621107+00:00",
+        "price": 49921.44,
+        "funding_rate_pct": null,
+        "fear_greed_value": 15,
+        "volume_1h": 35186679.81
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
       "title": "ビットコイン、市場全体の含み損が21日連続＝アナリスト",
       "link": "https://coinpost.jp/?p=753877",
       "source": "CoinPost",
@@ -3144,62 +3163,7 @@
       "relevance": "medium",
       "summary": "「「安全性低下の恐れ」、ビットコイン新署名方式案についてビットゴーCEOがアダム・バックと議論」の報道後、BTCは4時間で+2.0%。Fear & Greedも6から6へ横ばい。価格急変（+2.0%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": true
-    },
-    {
-      "title": "リミックスポイント、16.61ビットコインを追加購入　3日間で計26BTC超",
-      "link": "https://coinpost.jp/?p=752396",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-16T01:25:41+00:00",
-      "detected_at_utc": "2026-12-16T03:55:46.726290+00:00",
-      "baseline": {
-        "t": "2026-12-16T03:55:46.726290+00:00",
-        "price": 44816.56,
-        "funding_rate_pct": null,
-        "fear_greed_value": 6,
-        "volume_1h": 35158138.5
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-16T15:15:48.264129+00:00",
-          "price": 43299.0,
-          "funding_rate_pct": null,
-          "fear_greed_value": 6,
-          "volume_1h": 119286597.85,
-          "delta_price_pct": -3.39
-        },
-        "1h": {
-          "t": "2026-12-16T15:15:48.264129+00:00",
-          "price": 43299.0,
-          "funding_rate_pct": null,
-          "fear_greed_value": 6,
-          "volume_1h": 119286597.85,
-          "delta_price_pct": -3.39
-        },
-        "2h": {
-          "t": "2026-12-16T15:15:48.264129+00:00",
-          "price": 43299.0,
-          "funding_rate_pct": null,
-          "fear_greed_value": 6,
-          "volume_1h": 119286597.85,
-          "delta_price_pct": -3.39
-        },
-        "4h": {
-          "t": "2026-12-16T15:15:48.264129+00:00",
-          "price": 43299.0,
-          "funding_rate_pct": null,
-          "fear_greed_value": 6,
-          "volume_1h": 119286597.85,
-          "delta_price_pct": -3.39
-        }
-      },
-      "flags": [
-        "価格急変（-3.4%）",
-        "出来高急増（+239%）"
-      ],
-      "relevance": "high",
-      "summary": "「リミックスポイント、16.61ビットコインを追加購入　3日間で計26BTC超」の報道後、BTCは4時間で-3.4%。Fear & Greedも6から6へ横ばい。価格急変（-3.4%）、出来高急増（+239%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-25T20:53:48.230320+00:00"
+  "updated_at_utc": "2026-12-26T00:58:34.621107+00:00"
 }
