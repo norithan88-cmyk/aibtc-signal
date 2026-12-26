@@ -1,6 +1,25 @@
 {
   "events": [
     {
+      "title": "将来の量子攻撃リスクがあるビットコイン、27％が289アドレスに集中",
+      "link": "https://coinpost.jp/?p=753923",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-26T07:00:31+00:00",
+      "detected_at_utc": "2026-12-26T07:10:06.531723+00:00",
+      "baseline": {
+        "t": "2026-12-26T07:10:06.531723+00:00",
+        "price": 48941.92,
+        "funding_rate_pct": null,
+        "fear_greed_value": 15,
+        "volume_1h": 37550940.78
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
       "title": "ビットコイン採掘企業のAIデータセンター、原発約1.5基分の規模が収益化＝2026年12月時点",
       "link": "https://coinpost.jp/?p=753898",
       "source": "CoinPost",
@@ -13,11 +32,46 @@
         "fear_greed_value": 15,
         "volume_1h": 35186679.81
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-26T07:10:06.531723+00:00",
+          "price": 48941.92,
+          "funding_rate_pct": null,
+          "fear_greed_value": 15,
+          "volume_1h": 37550940.78,
+          "delta_price_pct": -1.96
+        },
+        "1h": {
+          "t": "2026-12-26T07:10:06.531723+00:00",
+          "price": 48941.92,
+          "funding_rate_pct": null,
+          "fear_greed_value": 15,
+          "volume_1h": 37550940.78,
+          "delta_price_pct": -1.96
+        },
+        "2h": {
+          "t": "2026-12-26T07:10:06.531723+00:00",
+          "price": 48941.92,
+          "funding_rate_pct": null,
+          "fear_greed_value": 15,
+          "volume_1h": 37550940.78,
+          "delta_price_pct": -1.96
+        },
+        "4h": {
+          "t": "2026-12-26T07:10:06.531723+00:00",
+          "price": 48941.92,
+          "funding_rate_pct": null,
+          "fear_greed_value": 15,
+          "volume_1h": 37550940.78,
+          "delta_price_pct": -1.96
+        }
+      },
+      "flags": [
+        "価格急変（-2.0%）"
+      ],
+      "relevance": "medium",
+      "summary": "「ビットコイン採掘企業のAIデータセンター、原発約1.5基分の規模が収益化＝2026年12月時点」の報道後、BTCは4時間で-2.0%。Fear & Greedも15から15へ横ばい。価格急変（-2.0%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "ビットコイン、市場全体の含み損が21日連続＝アナリスト",
@@ -3109,61 +3163,7 @@
       "relevance": "medium",
       "summary": "「AI執筆の論文、楕円曲線の新解法を主張　ビットコイン攻撃は示さず」の報道後、BTCは4時間で+2.0%。Fear & Greedも6から6へ横ばい。価格急変（+2.0%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": true
-    },
-    {
-      "title": "「安全性低下の恐れ」、ビットコイン新署名方式案についてビットゴーCEOがアダム・バックと議論",
-      "link": "https://coinpost.jp/?p=752338",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-16T04:35:24+00:00",
-      "detected_at_utc": "2026-12-16T15:15:48.264129+00:00",
-      "baseline": {
-        "t": "2026-12-16T15:15:48.264129+00:00",
-        "price": 43299.0,
-        "funding_rate_pct": null,
-        "fear_greed_value": 6,
-        "volume_1h": 119286597.85
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-16T22:41:24.029851+00:00",
-          "price": 44157.69,
-          "funding_rate_pct": null,
-          "fear_greed_value": 6,
-          "volume_1h": 39029270.81,
-          "delta_price_pct": 1.98
-        },
-        "1h": {
-          "t": "2026-12-16T22:41:24.029851+00:00",
-          "price": 44157.69,
-          "funding_rate_pct": null,
-          "fear_greed_value": 6,
-          "volume_1h": 39029270.81,
-          "delta_price_pct": 1.98
-        },
-        "2h": {
-          "t": "2026-12-16T22:41:24.029851+00:00",
-          "price": 44157.69,
-          "funding_rate_pct": null,
-          "fear_greed_value": 6,
-          "volume_1h": 39029270.81,
-          "delta_price_pct": 1.98
-        },
-        "4h": {
-          "t": "2026-12-16T22:41:24.029851+00:00",
-          "price": 44157.69,
-          "funding_rate_pct": null,
-          "fear_greed_value": 6,
-          "volume_1h": 39029270.81,
-          "delta_price_pct": 1.98
-        }
-      },
-      "flags": [
-        "価格急変（+2.0%）"
-      ],
-      "relevance": "medium",
-      "summary": "「「安全性低下の恐れ」、ビットコイン新署名方式案についてビットゴーCEOがアダム・バックと議論」の報道後、BTCは4時間で+2.0%。Fear & Greedも6から6へ横ばい。価格急変（+2.0%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-26T00:58:34.621107+00:00"
+  "updated_at_utc": "2026-12-26T07:10:06.531723+00:00"
 }
