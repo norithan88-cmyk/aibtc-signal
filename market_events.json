@@ -13,11 +13,44 @@
         "fear_greed_value": 15,
         "volume_1h": 37550940.78
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-26T14:14:08.369660+00:00",
+          "price": 49440.43,
+          "funding_rate_pct": null,
+          "fear_greed_value": 15,
+          "volume_1h": 23280700.47,
+          "delta_price_pct": 1.02
+        },
+        "1h": {
+          "t": "2026-12-26T14:14:08.369660+00:00",
+          "price": 49440.43,
+          "funding_rate_pct": null,
+          "fear_greed_value": 15,
+          "volume_1h": 23280700.47,
+          "delta_price_pct": 1.02
+        },
+        "2h": {
+          "t": "2026-12-26T14:14:08.369660+00:00",
+          "price": 49440.43,
+          "funding_rate_pct": null,
+          "fear_greed_value": 15,
+          "volume_1h": 23280700.47,
+          "delta_price_pct": 1.02
+        },
+        "4h": {
+          "t": "2026-12-26T14:14:08.369660+00:00",
+          "price": 49440.43,
+          "funding_rate_pct": null,
+          "fear_greed_value": 15,
+          "volume_1h": 23280700.47,
+          "delta_price_pct": 1.02
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「将来の量子攻撃リスクがあるビットコイン、27％が289アドレスに集中」の報道後、BTCは4時間で+1.0%。Fear & Greedも15から15へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "ビットコイン採掘企業のAIデータセンター、原発約1.5基分の規模が収益化＝2026年12月時点",
@@ -3165,5 +3198,5 @@
       "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-26T07:10:06.531723+00:00"
+  "updated_at_utc": "2026-12-26T14:14:08.369660+00:00"
 }
