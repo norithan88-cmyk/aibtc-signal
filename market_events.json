@@ -1,6 +1,44 @@
 {
   "events": [
     {
+      "title": "メタプラネット関連ウォレットに7832BTC流入　購入は未確認＝分析",
+      "link": "https://coinpost.jp/?p=753973",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-28T06:30:49+00:00",
+      "detected_at_utc": "2026-12-28T16:16:17.175929+00:00",
+      "baseline": {
+        "t": "2026-12-28T16:16:17.175929+00:00",
+        "price": 48520.43,
+        "funding_rate_pct": null,
+        "fear_greed_value": 13,
+        "volume_1h": 30032997.26
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
+      "title": "アダム・バック、ビットコインの耐量子移行で折衷案　現行署名も選択可に",
+      "link": "https://coinpost.jp/?p=753949",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-28T06:00:07+00:00",
+      "detected_at_utc": "2026-12-28T16:16:17.175929+00:00",
+      "baseline": {
+        "t": "2026-12-28T16:16:17.175929+00:00",
+        "price": 48520.43,
+        "funding_rate_pct": null,
+        "fear_greed_value": 13,
+        "volume_1h": 30032997.26
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
       "title": "ビットコイン、27年に8万ドル台後半も　過去サイクル分析＝アナリスト",
       "link": "https://coinpost.jp/?p=753934",
       "source": "CoinPost",
@@ -3092,113 +3130,7 @@
       "relevance": "low",
       "summary": "「クリプトクアントCEO、量子攻撃の最大損失を約200万ビットコインと試算」の報道後、BTCは4時間で+1.4%。Fear & Greedも8から8へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": true
-    },
-    {
-      "title": "ビットコインは銀行より量子・AIに強いか、5項目で比較＝レポート",
-      "link": "https://coinpost.jp/?p=752608",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-17T13:30:53+00:00",
-      "detected_at_utc": "2026-12-17T15:55:50.287128+00:00",
-      "baseline": {
-        "t": "2026-12-17T15:55:50.287128+00:00",
-        "price": 45451.47,
-        "funding_rate_pct": null,
-        "fear_greed_value": 8,
-        "volume_1h": 84066980.14
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-17T20:26:53.491078+00:00",
-          "price": 46090.77,
-          "funding_rate_pct": null,
-          "fear_greed_value": 8,
-          "volume_1h": 51631556.27,
-          "delta_price_pct": 1.41
-        },
-        "1h": {
-          "t": "2026-12-17T20:26:53.491078+00:00",
-          "price": 46090.77,
-          "funding_rate_pct": null,
-          "fear_greed_value": 8,
-          "volume_1h": 51631556.27,
-          "delta_price_pct": 1.41
-        },
-        "2h": {
-          "t": "2026-12-17T20:26:53.491078+00:00",
-          "price": 46090.77,
-          "funding_rate_pct": null,
-          "fear_greed_value": 8,
-          "volume_1h": 51631556.27,
-          "delta_price_pct": 1.41
-        },
-        "4h": {
-          "t": "2026-12-17T20:26:53.491078+00:00",
-          "price": 46090.77,
-          "funding_rate_pct": null,
-          "fear_greed_value": 8,
-          "volume_1h": 51631556.27,
-          "delta_price_pct": 1.41
-        }
-      },
-      "flags": [],
-      "relevance": "low",
-      "summary": "「ビットコインは銀行より量子・AIに強いか、5項目で比較＝レポート」の報道後、BTCは4時間で+1.4%。Fear & Greedも8から8へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
-    },
-    {
-      "title": "半減期後のビットコイン採掘コスト、現難易度なら12.4万ドル　現価格の約3倍",
-      "link": "https://coinpost.jp/?p=752590",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-17T06:00:14+00:00",
-      "detected_at_utc": "2026-12-17T09:18:54.285812+00:00",
-      "baseline": {
-        "t": "2026-12-17T09:18:54.285812+00:00",
-        "price": 44953.0,
-        "funding_rate_pct": null,
-        "fear_greed_value": 8,
-        "volume_1h": 40137647.41
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-17T15:55:50.287128+00:00",
-          "price": 45451.47,
-          "funding_rate_pct": null,
-          "fear_greed_value": 8,
-          "volume_1h": 84066980.14,
-          "delta_price_pct": 1.11
-        },
-        "1h": {
-          "t": "2026-12-17T15:55:50.287128+00:00",
-          "price": 45451.47,
-          "funding_rate_pct": null,
-          "fear_greed_value": 8,
-          "volume_1h": 84066980.14,
-          "delta_price_pct": 1.11
-        },
-        "2h": {
-          "t": "2026-12-17T15:55:50.287128+00:00",
-          "price": 45451.47,
-          "funding_rate_pct": null,
-          "fear_greed_value": 8,
-          "volume_1h": 84066980.14,
-          "delta_price_pct": 1.11
-        },
-        "4h": {
-          "t": "2026-12-17T15:55:50.287128+00:00",
-          "price": 45451.47,
-          "funding_rate_pct": null,
-          "fear_greed_value": 8,
-          "volume_1h": 84066980.14,
-          "delta_price_pct": 1.11
-        }
-      },
-      "flags": [
-        "出来高急増（+109%）"
-      ],
-      "relevance": "medium",
-      "summary": "「半減期後のビットコイン採掘コスト、現難易度なら12.4万ドル　現価格の約3倍」の報道後、BTCは4時間で+1.1%。Fear & Greedも8から8へ横ばい。出来高急増（+109%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-28T05:56:55.281496+00:00"
+  "updated_at_utc": "2026-12-28T16:16:17.175929+00:00"
 }
