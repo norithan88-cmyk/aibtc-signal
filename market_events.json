@@ -1,6 +1,63 @@
 {
   "events": [
     {
+      "title": "ビットコインETF、初の年間純流出へ　13.3万BTC流出＝アナリスト",
+      "link": "https://coinpost.jp/?p=754015",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-29T06:30:23+00:00",
+      "detected_at_utc": "2026-12-29T07:42:39.612345+00:00",
+      "baseline": {
+        "t": "2026-12-29T07:42:39.612345+00:00",
+        "price": 48609.01,
+        "funding_rate_pct": null,
+        "fear_greed_value": 12,
+        "volume_1h": 33263958.93
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
+      "title": "ビットコイン現物出来高、7月比74％増　需要回復とは限らず＝アナリスト",
+      "link": "https://coinpost.jp/?p=754000",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-29T01:30:27+00:00",
+      "detected_at_utc": "2026-12-29T07:42:39.612345+00:00",
+      "baseline": {
+        "t": "2026-12-29T07:42:39.612345+00:00",
+        "price": 48609.01,
+        "funding_rate_pct": null,
+        "fear_greed_value": 12,
+        "volume_1h": 33263958.93
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
+      "title": "「2027年、ビットコインは8万ドルに到達と予想」ドラゴンフライ・キャピタル共同経営者",
+      "link": "https://coinpost.jp/?p=753989",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-29T01:00:45+00:00",
+      "detected_at_utc": "2026-12-29T07:42:39.612345+00:00",
+      "baseline": {
+        "t": "2026-12-29T07:42:39.612345+00:00",
+        "price": 48609.01,
+        "funding_rate_pct": null,
+        "fear_greed_value": 12,
+        "volume_1h": 33263958.93
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
       "title": "ストラテジー、ビットコイン購入を見送り　ストライブは94BTC追加",
       "link": "https://coinpost.jp/?p=753994",
       "source": "CoinPost",
@@ -13,11 +70,44 @@
         "fear_greed_value": 12,
         "volume_1h": 56504260.91
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-29T07:42:39.612345+00:00",
+          "price": 48609.01,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 33263958.93,
+          "delta_price_pct": -0.92
+        },
+        "1h": {
+          "t": "2026-12-29T07:42:39.612345+00:00",
+          "price": 48609.01,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 33263958.93,
+          "delta_price_pct": -0.92
+        },
+        "2h": {
+          "t": "2026-12-29T07:42:39.612345+00:00",
+          "price": 48609.01,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 33263958.93,
+          "delta_price_pct": -0.92
+        },
+        "4h": {
+          "t": "2026-12-29T07:42:39.612345+00:00",
+          "price": 48609.01,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 33263958.93,
+          "delta_price_pct": -0.92
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「ストラテジー、ビットコイン購入を見送り　ストライブは94BTC追加」の報道後、BTCは4時間で-0.9%。Fear & Greedも12から12へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "メタプラネット関連ウォレットに7832BTC流入　購入は未確認＝分析",
@@ -3009,165 +3099,7 @@
       "relevance": "low",
       "summary": "「ビットコイン長期保有者の売り、実際は見かけの約半分＝ギャラクシー」の報道後、BTCは4時間で+1.4%。Fear & Greedも10から10へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": true
-    },
-    {
-      "title": "ビットコイン開発者、批判受け暗号の更新案を修正　導入しやすさを重視",
-      "link": "https://coinpost.jp/?p=752759",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-18T07:00:40+00:00",
-      "detected_at_utc": "2026-12-18T09:24:43.828589+00:00",
-      "baseline": {
-        "t": "2026-12-18T09:24:43.828589+00:00",
-        "price": 44612.31,
-        "funding_rate_pct": null,
-        "fear_greed_value": 10,
-        "volume_1h": 27383738.94
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-18T15:54:46.046832+00:00",
-          "price": 45026.19,
-          "funding_rate_pct": null,
-          "fear_greed_value": 10,
-          "volume_1h": 113199411.16,
-          "delta_price_pct": 0.93
-        },
-        "1h": {
-          "t": "2026-12-18T15:54:46.046832+00:00",
-          "price": 45026.19,
-          "funding_rate_pct": null,
-          "fear_greed_value": 10,
-          "volume_1h": 113199411.16,
-          "delta_price_pct": 0.93
-        },
-        "2h": {
-          "t": "2026-12-18T15:54:46.046832+00:00",
-          "price": 45026.19,
-          "funding_rate_pct": null,
-          "fear_greed_value": 10,
-          "volume_1h": 113199411.16,
-          "delta_price_pct": 0.93
-        },
-        "4h": {
-          "t": "2026-12-18T15:54:46.046832+00:00",
-          "price": 45026.19,
-          "funding_rate_pct": null,
-          "fear_greed_value": 10,
-          "volume_1h": 113199411.16,
-          "delta_price_pct": 0.93
-        }
-      },
-      "flags": [
-        "出来高急増（+313%）"
-      ],
-      "relevance": "medium",
-      "summary": "「ビットコイン開発者、批判受け暗号の更新案を修正　導入しやすさを重視」の報道後、BTCは4時間で+0.9%。Fear & Greedも10から10へ横ばい。出来高急増（+313%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
-    },
-    {
-      "title": "米採掘大手クリーンスパーク、9月末以降にビットコインを約7442BTC売却",
-      "link": "https://coinpost.jp/?p=752700",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-17T23:55:04+00:00",
-      "detected_at_utc": "2026-12-18T02:58:55.582944+00:00",
-      "baseline": {
-        "t": "2026-12-18T02:58:55.582944+00:00",
-        "price": 44542.52,
-        "funding_rate_pct": null,
-        "fear_greed_value": 8,
-        "volume_1h": 61731918.93
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-18T09:24:43.828589+00:00",
-          "price": 44612.31,
-          "funding_rate_pct": null,
-          "fear_greed_value": 10,
-          "volume_1h": 27383738.94,
-          "delta_price_pct": 0.16
-        },
-        "1h": {
-          "t": "2026-12-18T09:24:43.828589+00:00",
-          "price": 44612.31,
-          "funding_rate_pct": null,
-          "fear_greed_value": 10,
-          "volume_1h": 27383738.94,
-          "delta_price_pct": 0.16
-        },
-        "2h": {
-          "t": "2026-12-18T09:24:43.828589+00:00",
-          "price": 44612.31,
-          "funding_rate_pct": null,
-          "fear_greed_value": 10,
-          "volume_1h": 27383738.94,
-          "delta_price_pct": 0.16
-        },
-        "4h": {
-          "t": "2026-12-18T09:24:43.828589+00:00",
-          "price": 44612.31,
-          "funding_rate_pct": null,
-          "fear_greed_value": 10,
-          "volume_1h": 27383738.94,
-          "delta_price_pct": 0.16
-        }
-      },
-      "flags": [],
-      "relevance": "low",
-      "summary": "「米採掘大手クリーンスパーク、9月末以降にビットコインを約7442BTC売却」の報道後、BTCは4時間で+0.2%。Fear & Greedも8から10へ改善。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
-    },
-    {
-      "title": "量子懸念でビットコインが「極端な弱気水準」に、JPモルガン分析",
-      "link": "https://coinpost.jp/?p=752686",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-17T21:15:17+00:00",
-      "detected_at_utc": "2026-12-17T23:48:14.721864+00:00",
-      "baseline": {
-        "t": "2026-12-17T23:48:14.721864+00:00",
-        "price": 44733.16,
-        "funding_rate_pct": null,
-        "fear_greed_value": 8,
-        "volume_1h": 74332360.16
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-18T02:58:55.582944+00:00",
-          "price": 44542.52,
-          "funding_rate_pct": null,
-          "fear_greed_value": 8,
-          "volume_1h": 61731918.93,
-          "delta_price_pct": -0.43
-        },
-        "1h": {
-          "t": "2026-12-18T02:58:55.582944+00:00",
-          "price": 44542.52,
-          "funding_rate_pct": null,
-          "fear_greed_value": 8,
-          "volume_1h": 61731918.93,
-          "delta_price_pct": -0.43
-        },
-        "2h": {
-          "t": "2026-12-18T02:58:55.582944+00:00",
-          "price": 44542.52,
-          "funding_rate_pct": null,
-          "fear_greed_value": 8,
-          "volume_1h": 61731918.93,
-          "delta_price_pct": -0.43
-        },
-        "4h": {
-          "t": "2026-12-18T09:24:43.828589+00:00",
-          "price": 44612.31,
-          "funding_rate_pct": null,
-          "fear_greed_value": 10,
-          "volume_1h": 27383738.94,
-          "delta_price_pct": -0.27
-        }
-      },
-      "flags": [],
-      "relevance": "low",
-      "summary": "「量子懸念でビットコインが「極端な弱気水準」に、JPモルガン分析」の報道後、BTCは4時間で-0.3%。Fear & Greedも8から10へ改善。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-29T00:40:16.670709+00:00"
+  "updated_at_utc": "2026-12-29T07:42:39.612345+00:00"
 }
