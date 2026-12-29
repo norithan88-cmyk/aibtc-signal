@@ -13,11 +13,44 @@
         "fear_greed_value": 12,
         "volume_1h": 61371200.47
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-29T22:09:01.948118+00:00",
+          "price": 48115.05,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 53892172.65,
+          "delta_price_pct": -0.38
+        },
+        "1h": {
+          "t": "2026-12-29T22:09:01.948118+00:00",
+          "price": 48115.05,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 53892172.65,
+          "delta_price_pct": -0.38
+        },
+        "2h": {
+          "t": "2026-12-29T22:09:01.948118+00:00",
+          "price": 48115.05,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 53892172.65,
+          "delta_price_pct": -0.38
+        },
+        "4h": {
+          "t": "2026-12-29T22:09:01.948118+00:00",
+          "price": 48115.05,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 53892172.65,
+          "delta_price_pct": -0.38
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「ビットコイン量子対策、ウォレット間の署名前データ規格に草案」の報道後、BTCは4時間で-0.4%。Fear & Greedも12から12へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "ビットコインは「失われた10年」か、価格は極めて割安＝ビットワイズ幹部",
@@ -32,11 +65,44 @@
         "fear_greed_value": 12,
         "volume_1h": 61371200.47
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-29T22:09:01.948118+00:00",
+          "price": 48115.05,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 53892172.65,
+          "delta_price_pct": -0.38
+        },
+        "1h": {
+          "t": "2026-12-29T22:09:01.948118+00:00",
+          "price": 48115.05,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 53892172.65,
+          "delta_price_pct": -0.38
+        },
+        "2h": {
+          "t": "2026-12-29T22:09:01.948118+00:00",
+          "price": 48115.05,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 53892172.65,
+          "delta_price_pct": -0.38
+        },
+        "4h": {
+          "t": "2026-12-29T22:09:01.948118+00:00",
+          "price": 48115.05,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 53892172.65,
+          "delta_price_pct": -0.38
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「ビットコインは「失われた10年」か、価格は極めて割安＝ビットワイズ幹部」の報道後、BTCは4時間で-0.4%。Fear & Greedも12から12へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "アルト86銘柄の過半が半値以下、HYPE除くとBTC下回る＝SoSoValue",
@@ -51,11 +117,44 @@
         "fear_greed_value": 12,
         "volume_1h": 61371200.47
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-29T22:09:01.948118+00:00",
+          "price": 48115.05,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 53892172.65,
+          "delta_price_pct": -0.38
+        },
+        "1h": {
+          "t": "2026-12-29T22:09:01.948118+00:00",
+          "price": 48115.05,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 53892172.65,
+          "delta_price_pct": -0.38
+        },
+        "2h": {
+          "t": "2026-12-29T22:09:01.948118+00:00",
+          "price": 48115.05,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 53892172.65,
+          "delta_price_pct": -0.38
+        },
+        "4h": {
+          "t": "2026-12-29T22:09:01.948118+00:00",
+          "price": 48115.05,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 53892172.65,
+          "delta_price_pct": -0.38
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「アルト86銘柄の過半が半値以下、HYPE除くとBTC下回る＝SoSoValue」の報道後、BTCは4時間で-0.4%。Fear & Greedも12から12へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "メタプラネット、ビットコインが貯まるクレジットカードを提供へ",
@@ -70,11 +169,44 @@
         "fear_greed_value": 12,
         "volume_1h": 61371200.47
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-29T22:09:01.948118+00:00",
+          "price": 48115.05,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 53892172.65,
+          "delta_price_pct": -0.38
+        },
+        "1h": {
+          "t": "2026-12-29T22:09:01.948118+00:00",
+          "price": 48115.05,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 53892172.65,
+          "delta_price_pct": -0.38
+        },
+        "2h": {
+          "t": "2026-12-29T22:09:01.948118+00:00",
+          "price": 48115.05,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 53892172.65,
+          "delta_price_pct": -0.38
+        },
+        "4h": {
+          "t": "2026-12-29T22:09:01.948118+00:00",
+          "price": 48115.05,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 53892172.65,
+          "delta_price_pct": -0.38
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「メタプラネット、ビットコインが貯まるクレジットカードを提供へ」の報道後、BTCは4時間で-0.4%。Fear & Greedも12から12へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "ビットコインETF、初の年間純流出へ　13.3万BTC流出＝アナリスト",
@@ -3068,5 +3200,5 @@
       "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-29T15:59:09.459911+00:00"
+  "updated_at_utc": "2026-12-29T22:09:01.948118+00:00"
 }
