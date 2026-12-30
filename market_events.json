@@ -13,11 +13,44 @@
         "fear_greed_value": 10,
         "volume_1h": 51891494.85
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2026-12-30T09:57:12.886411+00:00",
+          "price": 48687.43,
+          "funding_rate_pct": null,
+          "fear_greed_value": 10,
+          "volume_1h": 30419832.45,
+          "delta_price_pct": 1.07
+        },
+        "1h": {
+          "t": "2026-12-30T09:57:12.886411+00:00",
+          "price": 48687.43,
+          "funding_rate_pct": null,
+          "fear_greed_value": 10,
+          "volume_1h": 30419832.45,
+          "delta_price_pct": 1.07
+        },
+        "2h": {
+          "t": "2026-12-30T09:57:12.886411+00:00",
+          "price": 48687.43,
+          "funding_rate_pct": null,
+          "fear_greed_value": 10,
+          "volume_1h": 30419832.45,
+          "delta_price_pct": 1.07
+        },
+        "4h": {
+          "t": "2026-12-30T09:57:12.886411+00:00",
+          "price": 48687.43,
+          "funding_rate_pct": null,
+          "fear_greed_value": 10,
+          "volume_1h": 30419832.45,
+          "delta_price_pct": 1.07
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「2027年のビットコイン価格、6〜9万ドルで推移と予想＝コインシェアーズ」の報道後、BTCは4時間で+1.1%。Fear & Greedも10から10へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "ビットコイン量子対策、ウォレット間の署名前データ規格に草案",
@@ -3167,5 +3200,5 @@
       "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-30T02:42:57.435065+00:00"
+  "updated_at_utc": "2026-12-30T09:57:12.886411+00:00"
 }
