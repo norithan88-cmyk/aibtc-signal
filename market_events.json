@@ -1,6 +1,25 @@
 {
   "events": [
     {
+      "title": "2027年のビットコイン価格、6〜9万ドルで推移と予想＝コインシェアーズ",
+      "link": "https://coinpost.jp/?p=750466",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-30T00:00:07+00:00",
+      "detected_at_utc": "2026-12-30T02:42:57.435065+00:00",
+      "baseline": {
+        "t": "2026-12-30T02:42:57.435065+00:00",
+        "price": 48174.32,
+        "funding_rate_pct": null,
+        "fear_greed_value": 10,
+        "volume_1h": 51891494.85
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
       "title": "ビットコイン量子対策、ウォレット間の署名前データ規格に草案",
       "link": "https://coinpost.jp/?p=754034",
       "source": "CoinPost",
@@ -3146,59 +3165,7 @@
       "relevance": "medium",
       "summary": "「週刊仮想通貨ニュース（12/18）｜量子対策・半減期後のBTC採掘コスト・国税庁の取引調査のまとめ」の報道後、BTCは4時間で-0.7%。Fear & Greedも13から13へ横ばい。出来高急増（+255%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": true
-    },
-    {
-      "title": "ヴァンエック、ビットコインの12か月見通しは「慎重ながら楽観的」 耐量子化の進展が焦点",
-      "link": "https://coinpost.jp/?p=752863",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-19T11:00:49+00:00",
-      "detected_at_utc": "2026-12-19T15:11:42.956026+00:00",
-      "baseline": {
-        "t": "2026-12-19T15:11:42.956026+00:00",
-        "price": 47330.0,
-        "funding_rate_pct": null,
-        "fear_greed_value": 12,
-        "volume_1h": 21459316.63
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-19T19:08:45.849399+00:00",
-          "price": 46901.15,
-          "funding_rate_pct": null,
-          "fear_greed_value": 12,
-          "volume_1h": 17529228.26,
-          "delta_price_pct": -0.91
-        },
-        "1h": {
-          "t": "2026-12-19T19:08:45.849399+00:00",
-          "price": 46901.15,
-          "funding_rate_pct": null,
-          "fear_greed_value": 12,
-          "volume_1h": 17529228.26,
-          "delta_price_pct": -0.91
-        },
-        "2h": {
-          "t": "2026-12-19T19:08:45.849399+00:00",
-          "price": 46901.15,
-          "funding_rate_pct": null,
-          "fear_greed_value": 12,
-          "volume_1h": 17529228.26,
-          "delta_price_pct": -0.91
-        },
-        "4h": {
-          "t": "2026-12-19T22:11:38.112391+00:00",
-          "price": 47103.19,
-          "funding_rate_pct": null,
-          "fear_greed_value": 12,
-          "volume_1h": 15080013.51,
-          "delta_price_pct": -0.48
-        }
-      },
-      "flags": [],
-      "relevance": "low",
-      "summary": "「ヴァンエック、ビットコインの12か月見通しは「慎重ながら楽観的」 耐量子化の進展が焦点」の報道後、BTCは4時間で-0.5%。Fear & Greedも12から12へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-29T22:09:01.948118+00:00"
+  "updated_at_utc": "2026-12-30T02:42:57.435065+00:00"
 }
