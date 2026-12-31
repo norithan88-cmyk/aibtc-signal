@@ -1,6 +1,63 @@
 {
   "events": [
     {
+      "title": "ビットコイン5万ドル台回復、量子対策案で最大の対立点が解消へ",
+      "link": "https://coinpost.jp/?p=754044",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-31T02:20:23+00:00",
+      "detected_at_utc": "2026-12-31T03:35:57.454035+00:00",
+      "baseline": {
+        "t": "2026-12-31T03:35:57.454035+00:00",
+        "price": 50929.35,
+        "funding_rate_pct": null,
+        "fear_greed_value": 19,
+        "volume_1h": 36839979.83
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
+      "title": "米政府が早期移行すべき暗号技術を明示、ビットコインや銀行が使う方式も該当",
+      "link": "https://coinpost.jp/?p=754045",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-31T01:50:33+00:00",
+      "detected_at_utc": "2026-12-31T03:35:57.454035+00:00",
+      "baseline": {
+        "t": "2026-12-31T03:35:57.454035+00:00",
+        "price": 50929.35,
+        "funding_rate_pct": null,
+        "fear_greed_value": 19,
+        "volume_1h": 36839979.83
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
+      "title": "ブラックロック、2027年はAI活用企業に注目　ビットコインと金の分散効果に疑問符",
+      "link": "https://coinpost.jp/?p=750517",
+      "source": "CoinPost",
+      "published_at_utc": "2026-12-31T00:00:12+00:00",
+      "detected_at_utc": "2026-12-31T03:35:57.454035+00:00",
+      "baseline": {
+        "t": "2026-12-31T03:35:57.454035+00:00",
+        "price": 50929.35,
+        "funding_rate_pct": null,
+        "fear_greed_value": 19,
+        "volume_1h": 36839979.83
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
       "title": "2027年のビットコイン価格、6〜9万ドルで推移と予想＝コインシェアーズ",
       "link": "https://coinpost.jp/?p=750466",
       "source": "CoinPost",
@@ -3038,167 +3095,7 @@
       "relevance": "medium",
       "summary": "「ビットコイン含み損64兆円超、2022年の約2倍に＝報道」の報道後、BTCは4時間で-1.7%。Fear & Greedも13から14へ改善。価格急変（-1.7%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": true
-    },
-    {
-      "title": "セイラー氏、サトシ保有ビットコインの鍵は18年無傷　量子対策の拙速に警鐘",
-      "link": "https://coinpost.jp/?p=752909",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-20T22:22:15+00:00",
-      "detected_at_utc": "2026-12-20T23:56:30.738024+00:00",
-      "baseline": {
-        "t": "2026-12-20T23:56:30.738024+00:00",
-        "price": 46438.03,
-        "funding_rate_pct": null,
-        "fear_greed_value": 13,
-        "volume_1h": 32675116.81
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-21T05:14:35.500013+00:00",
-          "price": 45641.12,
-          "funding_rate_pct": null,
-          "fear_greed_value": 14,
-          "volume_1h": 26574741.5,
-          "delta_price_pct": -1.72
-        },
-        "1h": {
-          "t": "2026-12-21T05:14:35.500013+00:00",
-          "price": 45641.12,
-          "funding_rate_pct": null,
-          "fear_greed_value": 14,
-          "volume_1h": 26574741.5,
-          "delta_price_pct": -1.72
-        },
-        "2h": {
-          "t": "2026-12-21T05:14:35.500013+00:00",
-          "price": 45641.12,
-          "funding_rate_pct": null,
-          "fear_greed_value": 14,
-          "volume_1h": 26574741.5,
-          "delta_price_pct": -1.72
-        },
-        "4h": {
-          "t": "2026-12-21T05:14:35.500013+00:00",
-          "price": 45641.12,
-          "funding_rate_pct": null,
-          "fear_greed_value": 14,
-          "volume_1h": 26574741.5,
-          "delta_price_pct": -1.72
-        }
-      },
-      "flags": [
-        "価格急変（-1.7%）"
-      ],
-      "relevance": "medium",
-      "summary": "「セイラー氏、サトシ保有ビットコインの鍵は18年無傷　量子対策の拙速に警鐘」の報道後、BTCは4時間で-1.7%。Fear & Greedも13から14へ改善。価格急変（-1.7%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
-    },
-    {
-      "title": "ビットコイン、一時700万円割れ　マイクロン決算と23日PCE発表が焦点｜bitbankアナリスト寄稿",
-      "link": "https://coinpost.jp/?p=752710",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-20T02:30:57+00:00",
-      "detected_at_utc": "2026-12-20T06:13:38.205989+00:00",
-      "baseline": {
-        "t": "2026-12-20T06:13:38.205989+00:00",
-        "price": 46651.29,
-        "funding_rate_pct": null,
-        "fear_greed_value": 13,
-        "volume_1h": 41636326.76
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-20T12:37:14.673778+00:00",
-          "price": 46509.17,
-          "funding_rate_pct": null,
-          "fear_greed_value": 13,
-          "volume_1h": 33239551.89,
-          "delta_price_pct": -0.3
-        },
-        "1h": {
-          "t": "2026-12-20T12:37:14.673778+00:00",
-          "price": 46509.17,
-          "funding_rate_pct": null,
-          "fear_greed_value": 13,
-          "volume_1h": 33239551.89,
-          "delta_price_pct": -0.3
-        },
-        "2h": {
-          "t": "2026-12-20T12:37:14.673778+00:00",
-          "price": 46509.17,
-          "funding_rate_pct": null,
-          "fear_greed_value": 13,
-          "volume_1h": 33239551.89,
-          "delta_price_pct": -0.3
-        },
-        "4h": {
-          "t": "2026-12-20T12:37:14.673778+00:00",
-          "price": 46509.17,
-          "funding_rate_pct": null,
-          "fear_greed_value": 13,
-          "volume_1h": 33239551.89,
-          "delta_price_pct": -0.3
-        }
-      },
-      "flags": [],
-      "relevance": "low",
-      "summary": "「ビットコイン、一時700万円割れ　マイクロン決算と23日PCE発表が焦点｜bitbankアナリスト寄稿」の報道後、BTCは4時間で-0.3%。Fear & Greedも13から13へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
-    },
-    {
-      "title": "週刊仮想通貨ニュース（12/18）｜量子対策・半減期後のBTC採掘コスト・国税庁の取引調査のまとめ",
-      "link": "https://coinpost.jp/?p=752743",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-20T00:25:23+00:00",
-      "detected_at_utc": "2026-12-20T01:04:09.199546+00:00",
-      "baseline": {
-        "t": "2026-12-20T01:04:09.199546+00:00",
-        "price": 46995.94,
-        "funding_rate_pct": null,
-        "fear_greed_value": 13,
-        "volume_1h": 11736626.32
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-20T06:13:38.205989+00:00",
-          "price": 46651.29,
-          "funding_rate_pct": null,
-          "fear_greed_value": 13,
-          "volume_1h": 41636326.76,
-          "delta_price_pct": -0.73
-        },
-        "1h": {
-          "t": "2026-12-20T06:13:38.205989+00:00",
-          "price": 46651.29,
-          "funding_rate_pct": null,
-          "fear_greed_value": 13,
-          "volume_1h": 41636326.76,
-          "delta_price_pct": -0.73
-        },
-        "2h": {
-          "t": "2026-12-20T06:13:38.205989+00:00",
-          "price": 46651.29,
-          "funding_rate_pct": null,
-          "fear_greed_value": 13,
-          "volume_1h": 41636326.76,
-          "delta_price_pct": -0.73
-        },
-        "4h": {
-          "t": "2026-12-20T06:13:38.205989+00:00",
-          "price": 46651.29,
-          "funding_rate_pct": null,
-          "fear_greed_value": 13,
-          "volume_1h": 41636326.76,
-          "delta_price_pct": -0.73
-        }
-      },
-      "flags": [
-        "出来高急増（+255%）"
-      ],
-      "relevance": "medium",
-      "summary": "「週刊仮想通貨ニュース（12/18）｜量子対策・半減期後のBTC採掘コスト・国税庁の取引調査のまとめ」の報道後、BTCは4時間で-0.7%。Fear & Greedも13から13へ横ばい。出来高急増（+255%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
     }
   ],
-  "updated_at_utc": "2026-12-30T22:57:13.897777+00:00"
+  "updated_at_utc": "2026-12-31T03:35:57.454035+00:00"
 }
