@@ -1,15 +1,15 @@
 {
-  "generated_at_utc": "2027-01-01T00:20:05.859614+00:00",
+  "generated_at_utc": "2027-01-01T07:24:05.530543+00:00",
   "pair": "BTC/USDT",
-  "latest_price": 49477.22,
-  "day_change_pct": -2.71,
+  "latest_price": 49343.49,
+  "day_change_pct": -3.26,
   "signal": {
     "bias": "WAIT",
     "bias_label": "方向感なし",
     "stars": 2,
     "confidence": 50,
     "confidence_breakdown": {
-      "timeframes_note": "5分足:中央 / 15分足:中央 / 1時間足:中央 → 3時間足の方向が一致していません",
+      "timeframes_note": "5分足:中央 / 15分足:上方向 / 1時間足:中央 → 3時間足の方向が一致していません",
       "calc_note": "3時間足の方向が揃っていないため、基本値50%のままです。"
     }
   },
@@ -27,116 +27,110 @@
     {
       "key": "m5",
       "label": "5分足",
-      "position_sigma": 0.03,
-      "trend": "DOWN",
+      "position_sigma": 1.21,
+      "trend": "UP",
       "momentum": "FLAT",
-      "mid": 49470.25,
-      "upper": 49731.45,
-      "lower": 49209.06
+      "mid": 49237.89,
+      "upper": 49413.15,
+      "lower": 49062.62
     },
     {
       "key": "m15",
       "label": "15分足",
-      "position_sigma": 0.33,
-      "trend": "UP",
-      "momentum": "FLAT",
-      "mid": 49298.28,
-      "upper": 50353.63,
-      "lower": 48242.92
+      "position_sigma": 1.42,
+      "trend": "FLAT",
+      "momentum": "UP",
+      "mid": 48719.82,
+      "upper": 49596.02,
+      "lower": 47843.62
     },
     {
       "key": "h1",
       "label": "1時間足",
-      "position_sigma": -0.57,
+      "position_sigma": -0.84,
       "trend": "DOWN",
       "momentum": "FLAT",
-      "mid": 49924.4,
-      "upper": 51528.46,
-      "lower": 48320.33
+      "mid": 49989.61,
+      "upper": 51536.41,
+      "lower": 48442.82
     }
   ],
   "macro": {
     "fear_greed_value": 19,
     "fear_greed_label": "Extreme Fear",
     "funding_rate_pct": null,
-    "btc_dominance_pct": 54.47
+    "btc_dominance_pct": 54.43
   },
   "commentary": "方向感のない日は、休むも相場。無理に取りにいかない。",
-  "market_context": "BTC/USDTは現在$49,477付近で推移（直近1時間比-2.71%）。5分・15分・1時間足の方向が揃っておらず、方向感に乏しいレンジ地合い。市場心理は「Extreme Fear」（19/100）、BTCドミナンスは54.5%。明確な方向一致が出るまでは、無理に取りにいかず様子見が無難な局面。※このまとめは実データから自動生成された定型解説です。個別のニュース速報の内容までは反映していません。",
+  "market_context": "BTC/USDTは現在$49,343付近で推移（直近1時間比-3.26%）。5分・15分・1時間足の方向が揃っておらず、方向感に乏しいレンジ地合い。市場心理は「Extreme Fear」（19/100）、BTCドミナンスは54.4%。明確な方向一致が出るまでは、無理に取りにいかず様子見が無難な局面。※このまとめは実データから自動生成された定型解説です。個別のニュース速報の内容までは反映していません。",
   "news": [
     {
       "source": "CoinPost",
-      "title": "Delphi Digitalの2027年の仮想通貨市場展望、ビットコインは量子・AIリスクが重しに",
-      "link": "https://coinpost.jp/?p=752740",
-      "published_at_utc": "2026-12-31T05:00:24+00:00"
+      "title": "2027年のビットコイン、「供給よりも需要」が価格を左右する可能性＝フィデリティ",
+      "link": "https://coinpost.jp/?p=750862",
+      "published_at_utc": "2027-01-01T05:00:20+00:00"
     },
     {
       "source": "CoinPost",
-      "title": "ビットコイン5万ドル台回復、量子対策案で最大の対立点が解消へ",
-      "link": "https://coinpost.jp/?p=754044",
-      "published_at_utc": "2026-12-31T02:20:23+00:00"
-    },
-    {
-      "source": "CoinPost",
-      "title": "米政府、銀行も使う暗号技術の期限を8年早め2027年末に　ビットコインの方式も早期移行対象",
-      "link": "https://coinpost.jp/?p=754045",
-      "published_at_utc": "2026-12-31T01:50:33+00:00"
+      "title": "ビットコイン、史上初の2年連続下落　2027年の正月相場はショートカバーに期待｜仮想NISHI",
+      "link": "https://coinpost.jp/?p=753899",
+      "published_at_utc": "2027-01-01T03:15:30+00:00"
     }
   ],
   "disclaimer": "本データはルールベースの参考情報であり、投資成果を保証するものではありません。",
   "daily_analysis": {
-    "generated_at_utc": "2027-01-01T00:20:05.859614+00:00",
+    "generated_at_utc": "2027-01-01T07:24:05.530543+00:00",
     "title": "今日のBTC/USDT分析",
     "conclusion": "方向一致が出るまで見送り。休むも相場を優先。",
-    "market_context": "BTC/USDTは現在$49,477付近で推移（直近1時間比-2.71%）。5分・15分・1時間足の方向が揃っておらず、方向感に乏しいレンジ地合い。市場心理は「Extreme Fear」（19/100）、BTCドミナンスは54.5%。明確な方向一致が出るまでは、無理に取りにいかず様子見が無難な局面。※このまとめは実データから自動生成された定型解説です。個別のニュース速報の内容までは反映していません。",
-    "support": 48320.33,
-    "resistance": 51528.46,
+    "market_context": "BTC/USDTは現在$49,343付近で推移（直近1時間比-3.26%）。5分・15分・1時間足の方向が揃っておらず、方向感に乏しいレンジ地合い。市場心理は「Extreme Fear」（19/100）、BTCドミナンスは54.4%。明確な方向一致が出るまでは、無理に取りにいかず様子見が無難な局面。※このまとめは実データから自動生成された定型解説です。個別のニュース速報の内容までは反映していません。",
+    "support": 48442.82,
+    "resistance": 51536.41,
     "timeframes": [
       {
         "key": "m5",
         "label": "5分足",
-        "position_sigma": 0.03,
-        "trend": "DOWN",
+        "position_sigma": 1.21,
+        "trend": "UP",
         "momentum": "FLAT",
-        "mid": 49470.25,
-        "upper": 49731.45,
-        "lower": 49209.06
+        "mid": 49237.89,
+        "upper": 49413.15,
+        "lower": 49062.62
       },
       {
         "key": "m15",
         "label": "15分足",
-        "position_sigma": 0.33,
-        "trend": "UP",
-        "momentum": "FLAT",
-        "mid": 49298.28,
-        "upper": 50353.63,
-        "lower": 48242.92
+        "position_sigma": 1.42,
+        "trend": "FLAT",
+        "momentum": "UP",
+        "mid": 48719.82,
+        "upper": 49596.02,
+        "lower": 47843.62
       },
       {
         "key": "h1",
         "label": "1時間足",
-        "position_sigma": -0.57,
+        "position_sigma": -0.84,
         "trend": "DOWN",
         "momentum": "FLAT",
-        "mid": 49924.4,
-        "upper": 51528.46,
-        "lower": 48320.33
+        "mid": 49989.61,
+        "upper": 51536.41,
+        "lower": 48442.82
       }
     ],
     "scenarios": [
       {
         "name": "上昇",
-        "condition": "$51,528を明確に上抜けて定着",
+        "condition": "$51,536を明確に上抜けて定着",
         "action": "押し目を待って買いを検討。高値への飛び乗りは避ける。"
       },
       {
         "name": "レンジ",
-        "condition": "$48,320〜$51,528で往来",
+        "condition": "$48,443〜$51,536で往来",
         "action": "中央では見送り、上下限で反発確認後のみ検討。"
       },
       {
         "name": "下落",
-        "condition": "$48,320を明確に下抜け",
+        "condition": "$48,443を明確に下抜け",
         "action": "戻りを待って売りを検討。急落後の安値追いは避ける。"
       }
     ],
@@ -145,7 +139,7 @@
       "label": "Extreme Fear"
     },
     "funding_rate_pct": null,
-    "btc_dominance_pct": 54.47,
+    "btc_dominance_pct": 54.43,
     "priority_trade": {
       "lead": "様子見 ― 5分・15分・1時間足の方向が一致していない",
       "entry": null,

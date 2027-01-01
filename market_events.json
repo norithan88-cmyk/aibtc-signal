@@ -1,6 +1,44 @@
 {
   "events": [
     {
+      "title": "2027年のビットコイン、「供給よりも需要」が価格を左右する可能性＝フィデリティ",
+      "link": "https://coinpost.jp/?p=750862",
+      "source": "CoinPost",
+      "published_at_utc": "2027-01-01T05:00:20+00:00",
+      "detected_at_utc": "2027-01-01T07:24:05.530543+00:00",
+      "baseline": {
+        "t": "2027-01-01T07:24:05.530543+00:00",
+        "price": 49343.49,
+        "funding_rate_pct": null,
+        "fear_greed_value": 19,
+        "volume_1h": 18880982.96
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
+      "title": "ビットコイン、史上初の2年連続下落　2027年の正月相場はショートカバーに期待｜仮想NISHI",
+      "link": "https://coinpost.jp/?p=753899",
+      "source": "CoinPost",
+      "published_at_utc": "2027-01-01T03:15:30+00:00",
+      "detected_at_utc": "2027-01-01T07:24:05.530543+00:00",
+      "baseline": {
+        "t": "2027-01-01T07:24:05.530543+00:00",
+        "price": 49343.49,
+        "funding_rate_pct": null,
+        "fear_greed_value": 19,
+        "volume_1h": 18880982.96
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
       "title": "Delphi Digitalの2027年の仮想通貨市場展望、ビットコインは量子・AIリスクが重しに",
       "link": "https://coinpost.jp/?p=752740",
       "source": "CoinPost",
@@ -3090,111 +3128,7 @@
       "relevance": "low",
       "summary": "「公開鍵露出のビットコイン、供給の28％に　12月に156万BTC減＝アナリスト」の報道後、BTCは4時間で-1.1%。Fear & Greedも14から14へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": true
-    },
-    {
-      "title": "オープンAIの楕円曲線論文、ビットコインの鍵には影響せず＝スカイブリッジ創設者",
-      "link": "https://coinpost.jp/?p=752922",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-21T01:00:49+00:00",
-      "detected_at_utc": "2026-12-21T05:14:35.500013+00:00",
-      "baseline": {
-        "t": "2026-12-21T05:14:35.500013+00:00",
-        "price": 45641.12,
-        "funding_rate_pct": null,
-        "fear_greed_value": 14,
-        "volume_1h": 26574741.5
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-21T13:14:46.758858+00:00",
-          "price": 45122.88,
-          "funding_rate_pct": null,
-          "fear_greed_value": 14,
-          "volume_1h": 18453735.94,
-          "delta_price_pct": -1.14
-        },
-        "1h": {
-          "t": "2026-12-21T13:14:46.758858+00:00",
-          "price": 45122.88,
-          "funding_rate_pct": null,
-          "fear_greed_value": 14,
-          "volume_1h": 18453735.94,
-          "delta_price_pct": -1.14
-        },
-        "2h": {
-          "t": "2026-12-21T13:14:46.758858+00:00",
-          "price": 45122.88,
-          "funding_rate_pct": null,
-          "fear_greed_value": 14,
-          "volume_1h": 18453735.94,
-          "delta_price_pct": -1.14
-        },
-        "4h": {
-          "t": "2026-12-21T13:14:46.758858+00:00",
-          "price": 45122.88,
-          "funding_rate_pct": null,
-          "fear_greed_value": 14,
-          "volume_1h": 18453735.94,
-          "delta_price_pct": -1.14
-        }
-      },
-      "flags": [],
-      "relevance": "low",
-      "summary": "「オープンAIの楕円曲線論文、ビットコインの鍵には影響せず＝スカイブリッジ創設者」の報道後、BTCは4時間で-1.1%。Fear & Greedも14から14へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
-    },
-    {
-      "title": "衛星でビットコインを採掘、米発明家の特許出願が公開",
-      "link": "https://coinpost.jp/?p=752926",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-21T00:12:04+00:00",
-      "detected_at_utc": "2026-12-21T05:14:35.500013+00:00",
-      "baseline": {
-        "t": "2026-12-21T05:14:35.500013+00:00",
-        "price": 45641.12,
-        "funding_rate_pct": null,
-        "fear_greed_value": 14,
-        "volume_1h": 26574741.5
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-21T13:14:46.758858+00:00",
-          "price": 45122.88,
-          "funding_rate_pct": null,
-          "fear_greed_value": 14,
-          "volume_1h": 18453735.94,
-          "delta_price_pct": -1.14
-        },
-        "1h": {
-          "t": "2026-12-21T13:14:46.758858+00:00",
-          "price": 45122.88,
-          "funding_rate_pct": null,
-          "fear_greed_value": 14,
-          "volume_1h": 18453735.94,
-          "delta_price_pct": -1.14
-        },
-        "2h": {
-          "t": "2026-12-21T13:14:46.758858+00:00",
-          "price": 45122.88,
-          "funding_rate_pct": null,
-          "fear_greed_value": 14,
-          "volume_1h": 18453735.94,
-          "delta_price_pct": -1.14
-        },
-        "4h": {
-          "t": "2026-12-21T13:14:46.758858+00:00",
-          "price": 45122.88,
-          "funding_rate_pct": null,
-          "fear_greed_value": 14,
-          "volume_1h": 18453735.94,
-          "delta_price_pct": -1.14
-        }
-      },
-      "flags": [],
-      "relevance": "low",
-      "summary": "「衛星でビットコインを採掘、米発明家の特許出願が公開」の報道後、BTCは4時間で-1.1%。Fear & Greedも14から14へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
     }
   ],
-  "updated_at_utc": "2027-01-01T00:20:05.859614+00:00"
+  "updated_at_utc": "2027-01-01T07:24:05.530543+00:00"
 }
