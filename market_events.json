@@ -1,6 +1,44 @@
 {
   "events": [
     {
+      "title": "ビットコインの2027年高値、米金融政策と量子対策次第で最大9万9000ドルか＝CryptoQuant",
+      "link": "https://coinpost.jp/?p=754078",
+      "source": "CoinPost",
+      "published_at_utc": "2027-01-01T21:20:06+00:00",
+      "detected_at_utc": "2027-01-01T22:07:33.013867+00:00",
+      "baseline": {
+        "t": "2027-01-01T22:07:33.013867+00:00",
+        "price": 47773.54,
+        "funding_rate_pct": null,
+        "fear_greed_value": 19,
+        "volume_1h": 130812694.09
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
+      "title": "ストラテジーのビットコイン保有量、2026年に18万2500BTC増加し発行上限の4％超に",
+      "link": "https://coinpost.jp/?p=754079",
+      "source": "CoinPost",
+      "published_at_utc": "2027-01-01T20:50:08+00:00",
+      "detected_at_utc": "2027-01-01T22:07:33.013867+00:00",
+      "baseline": {
+        "t": "2027-01-01T22:07:33.013867+00:00",
+        "price": 47773.54,
+        "funding_rate_pct": null,
+        "fear_greed_value": 19,
+        "volume_1h": 130812694.09
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
       "title": "2027年のビットコイン、「供給よりも需要」が価格を左右する可能性＝フィデリティ",
       "link": "https://coinpost.jp/?p=750862",
       "source": "CoinPost",
@@ -3094,111 +3132,7 @@
       "relevance": "medium",
       "summary": "「コールドカード盗難5カ月、盗まれたビットコインの行方　73％が未移動」の報道後、BTCは4時間で-0.7%。Fear & Greedも14から14へ横ばい。出来高急増（+91%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": true
-    },
-    {
-      "title": "マイクロソフトCEO、AI防御に3提言　BTCも揺れた暗号切替に言及",
-      "link": "https://coinpost.jp/?p=752952",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-21T05:00:29+00:00",
-      "detected_at_utc": "2026-12-21T05:14:35.500013+00:00",
-      "baseline": {
-        "t": "2026-12-21T05:14:35.500013+00:00",
-        "price": 45641.12,
-        "funding_rate_pct": null,
-        "fear_greed_value": 14,
-        "volume_1h": 26574741.5
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-21T13:14:46.758858+00:00",
-          "price": 45122.88,
-          "funding_rate_pct": null,
-          "fear_greed_value": 14,
-          "volume_1h": 18453735.94,
-          "delta_price_pct": -1.14
-        },
-        "1h": {
-          "t": "2026-12-21T13:14:46.758858+00:00",
-          "price": 45122.88,
-          "funding_rate_pct": null,
-          "fear_greed_value": 14,
-          "volume_1h": 18453735.94,
-          "delta_price_pct": -1.14
-        },
-        "2h": {
-          "t": "2026-12-21T13:14:46.758858+00:00",
-          "price": 45122.88,
-          "funding_rate_pct": null,
-          "fear_greed_value": 14,
-          "volume_1h": 18453735.94,
-          "delta_price_pct": -1.14
-        },
-        "4h": {
-          "t": "2026-12-21T13:14:46.758858+00:00",
-          "price": 45122.88,
-          "funding_rate_pct": null,
-          "fear_greed_value": 14,
-          "volume_1h": 18453735.94,
-          "delta_price_pct": -1.14
-        }
-      },
-      "flags": [],
-      "relevance": "low",
-      "summary": "「マイクロソフトCEO、AI防御に3提言　BTCも揺れた暗号切替に言及」の報道後、BTCは4時間で-1.1%。Fear & Greedも14から14へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
-    },
-    {
-      "title": "公開鍵露出のビットコイン、供給の28％に　12月に156万BTC減＝アナリスト",
-      "link": "https://coinpost.jp/?p=752937",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-21T02:00:31+00:00",
-      "detected_at_utc": "2026-12-21T05:14:35.500013+00:00",
-      "baseline": {
-        "t": "2026-12-21T05:14:35.500013+00:00",
-        "price": 45641.12,
-        "funding_rate_pct": null,
-        "fear_greed_value": 14,
-        "volume_1h": 26574741.5
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-21T13:14:46.758858+00:00",
-          "price": 45122.88,
-          "funding_rate_pct": null,
-          "fear_greed_value": 14,
-          "volume_1h": 18453735.94,
-          "delta_price_pct": -1.14
-        },
-        "1h": {
-          "t": "2026-12-21T13:14:46.758858+00:00",
-          "price": 45122.88,
-          "funding_rate_pct": null,
-          "fear_greed_value": 14,
-          "volume_1h": 18453735.94,
-          "delta_price_pct": -1.14
-        },
-        "2h": {
-          "t": "2026-12-21T13:14:46.758858+00:00",
-          "price": 45122.88,
-          "funding_rate_pct": null,
-          "fear_greed_value": 14,
-          "volume_1h": 18453735.94,
-          "delta_price_pct": -1.14
-        },
-        "4h": {
-          "t": "2026-12-21T13:14:46.758858+00:00",
-          "price": 45122.88,
-          "funding_rate_pct": null,
-          "fear_greed_value": 14,
-          "volume_1h": 18453735.94,
-          "delta_price_pct": -1.14
-        }
-      },
-      "flags": [],
-      "relevance": "low",
-      "summary": "「公開鍵露出のビットコイン、供給の28％に　12月に156万BTC減＝アナリスト」の報道後、BTCは4時間で-1.1%。Fear & Greedも14から14へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
     }
   ],
-  "updated_at_utc": "2027-01-01T15:58:07.749385+00:00"
+  "updated_at_utc": "2027-01-01T22:07:33.013867+00:00"
 }
