@@ -13,11 +13,46 @@
         "fear_greed_value": 19,
         "volume_1h": 18880982.96
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2027-01-01T15:58:07.749385+00:00",
+          "price": 49083.45,
+          "funding_rate_pct": null,
+          "fear_greed_value": 19,
+          "volume_1h": 34561060.39,
+          "delta_price_pct": -0.53
+        },
+        "1h": {
+          "t": "2027-01-01T15:58:07.749385+00:00",
+          "price": 49083.45,
+          "funding_rate_pct": null,
+          "fear_greed_value": 19,
+          "volume_1h": 34561060.39,
+          "delta_price_pct": -0.53
+        },
+        "2h": {
+          "t": "2027-01-01T15:58:07.749385+00:00",
+          "price": 49083.45,
+          "funding_rate_pct": null,
+          "fear_greed_value": 19,
+          "volume_1h": 34561060.39,
+          "delta_price_pct": -0.53
+        },
+        "4h": {
+          "t": "2027-01-01T15:58:07.749385+00:00",
+          "price": 49083.45,
+          "funding_rate_pct": null,
+          "fear_greed_value": 19,
+          "volume_1h": 34561060.39,
+          "delta_price_pct": -0.53
+        }
+      },
+      "flags": [
+        "出来高急増（+83%）"
+      ],
+      "relevance": "medium",
+      "summary": "「2027年のビットコイン、「供給よりも需要」が価格を左右する可能性＝フィデリティ」の報道後、BTCは4時間で-0.5%。Fear & Greedも19から19へ横ばい。出来高急増（+83%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "ビットコイン、史上初の2年連続下落　2027年の正月相場はショートカバーに期待｜仮想NISHI",
@@ -32,11 +67,46 @@
         "fear_greed_value": 19,
         "volume_1h": 18880982.96
       },
-      "checkpoints": {},
-      "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "checkpoints": {
+        "30m": {
+          "t": "2027-01-01T15:58:07.749385+00:00",
+          "price": 49083.45,
+          "funding_rate_pct": null,
+          "fear_greed_value": 19,
+          "volume_1h": 34561060.39,
+          "delta_price_pct": -0.53
+        },
+        "1h": {
+          "t": "2027-01-01T15:58:07.749385+00:00",
+          "price": 49083.45,
+          "funding_rate_pct": null,
+          "fear_greed_value": 19,
+          "volume_1h": 34561060.39,
+          "delta_price_pct": -0.53
+        },
+        "2h": {
+          "t": "2027-01-01T15:58:07.749385+00:00",
+          "price": 49083.45,
+          "funding_rate_pct": null,
+          "fear_greed_value": 19,
+          "volume_1h": 34561060.39,
+          "delta_price_pct": -0.53
+        },
+        "4h": {
+          "t": "2027-01-01T15:58:07.749385+00:00",
+          "price": 49083.45,
+          "funding_rate_pct": null,
+          "fear_greed_value": 19,
+          "volume_1h": 34561060.39,
+          "delta_price_pct": -0.53
+        }
+      },
+      "flags": [
+        "出来高急増（+83%）"
+      ],
+      "relevance": "medium",
+      "summary": "「ビットコイン、史上初の2年連続下落　2027年の正月相場はショートカバーに期待｜仮想NISHI」の報道後、BTCは4時間で-0.5%。Fear & Greedも19から19へ横ばい。出来高急増（+83%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "Delphi Digitalの2027年の仮想通貨市場展望、ビットコインは量子・AIリスクが重しに",
@@ -3130,5 +3200,5 @@
       "finalized": true
     }
   ],
-  "updated_at_utc": "2027-01-01T07:24:05.530543+00:00"
+  "updated_at_utc": "2027-01-01T15:58:07.749385+00:00"
 }
