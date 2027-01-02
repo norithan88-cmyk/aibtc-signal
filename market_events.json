@@ -13,11 +13,44 @@
         "fear_greed_value": 12,
         "volume_1h": 29461230.37
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2027-01-02T09:38:11.026697+00:00",
+          "price": 47032.97,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 16250698.18,
+          "delta_price_pct": -0.5
+        },
+        "1h": {
+          "t": "2027-01-02T09:38:11.026697+00:00",
+          "price": 47032.97,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 16250698.18,
+          "delta_price_pct": -0.5
+        },
+        "2h": {
+          "t": "2027-01-02T09:38:11.026697+00:00",
+          "price": 47032.97,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 16250698.18,
+          "delta_price_pct": -0.5
+        },
+        "4h": {
+          "t": "2027-01-02T09:38:11.026697+00:00",
+          "price": 47032.97,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 16250698.18,
+          "delta_price_pct": -0.5
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「アダム・バック、米政府の早急な暗号移行勧告受けビットコインの長期保管に2段構えの新署名を提案」の報道後、BTCは4時間で-0.5%。Fear & Greedも12から12へ横ばい。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "ビットコインの2027年高値、米金融政策と量子対策次第で最大9万9000ドルか＝CryptoQuant",
@@ -3165,5 +3198,5 @@
       "finalized": true
     }
   ],
-  "updated_at_utc": "2027-01-02T02:41:38.752426+00:00"
+  "updated_at_utc": "2027-01-02T09:38:11.026697+00:00"
 }
