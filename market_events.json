@@ -1,6 +1,25 @@
 {
   "events": [
     {
+      "title": "アダム・バック、米政府の早急な暗号移行勧告受けビットコインの長期保管に2段構えの新署名を提案",
+      "link": "https://coinpost.jp/?p=754082",
+      "source": "CoinPost",
+      "published_at_utc": "2027-01-01T23:00:16+00:00",
+      "detected_at_utc": "2027-01-02T02:41:38.752426+00:00",
+      "baseline": {
+        "t": "2027-01-02T02:41:38.752426+00:00",
+        "price": 47271.13,
+        "funding_rate_pct": null,
+        "fear_greed_value": 12,
+        "volume_1h": 29461230.37
+      },
+      "checkpoints": {},
+      "flags": [],
+      "relevance": "unknown",
+      "summary": null,
+      "finalized": false
+    },
+    {
       "title": "ビットコインの2027年高値、米金融政策と量子対策次第で最大9万9000ドルか＝CryptoQuant",
       "link": "https://coinpost.jp/?p=754078",
       "source": "CoinPost",
@@ -13,11 +32,44 @@
         "fear_greed_value": 19,
         "volume_1h": 130812694.09
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2027-01-02T02:41:38.752426+00:00",
+          "price": 47271.13,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 29461230.37,
+          "delta_price_pct": -1.05
+        },
+        "1h": {
+          "t": "2027-01-02T02:41:38.752426+00:00",
+          "price": 47271.13,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 29461230.37,
+          "delta_price_pct": -1.05
+        },
+        "2h": {
+          "t": "2027-01-02T02:41:38.752426+00:00",
+          "price": 47271.13,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 29461230.37,
+          "delta_price_pct": -1.05
+        },
+        "4h": {
+          "t": "2027-01-02T02:41:38.752426+00:00",
+          "price": 47271.13,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 29461230.37,
+          "delta_price_pct": -1.05
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「ビットコインの2027年高値、米金融政策と量子対策次第で最大9万9000ドルか＝CryptoQuant」の報道後、BTCは4時間で-1.1%。Fear & Greedも19から12へ悪化。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "ストラテジーのビットコイン保有量、2026年に18万2500BTC増加し発行上限の4％超に",
@@ -32,11 +84,44 @@
         "fear_greed_value": 19,
         "volume_1h": 130812694.09
       },
-      "checkpoints": {},
+      "checkpoints": {
+        "30m": {
+          "t": "2027-01-02T02:41:38.752426+00:00",
+          "price": 47271.13,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 29461230.37,
+          "delta_price_pct": -1.05
+        },
+        "1h": {
+          "t": "2027-01-02T02:41:38.752426+00:00",
+          "price": 47271.13,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 29461230.37,
+          "delta_price_pct": -1.05
+        },
+        "2h": {
+          "t": "2027-01-02T02:41:38.752426+00:00",
+          "price": 47271.13,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 29461230.37,
+          "delta_price_pct": -1.05
+        },
+        "4h": {
+          "t": "2027-01-02T02:41:38.752426+00:00",
+          "price": 47271.13,
+          "funding_rate_pct": null,
+          "fear_greed_value": 12,
+          "volume_1h": 29461230.37,
+          "delta_price_pct": -1.05
+        }
+      },
       "flags": [],
-      "relevance": "unknown",
-      "summary": null,
-      "finalized": false
+      "relevance": "low",
+      "summary": "「ストラテジーのビットコイン保有量、2026年に18万2500BTC増加し発行上限の4％超に」の報道後、BTCは4時間で-1.1%。Fear & Greedも19から12へ悪化。ただし相関の一致であり、因果関係は確定できません。",
+      "finalized": true
     },
     {
       "title": "2027年のビットコイン、「供給よりも需要」が価格を左右する可能性＝フィデリティ",
@@ -3078,61 +3163,7 @@
       "relevance": "high",
       "summary": "「ストラテジーが1500BTCを追加購入、2位のストライブも買い増し」の報道後、BTCは4時間で+1.5%。Fear & Greedも14から12へ悪化。価格急変（+1.5%）、出来高急増（+64%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
       "finalized": true
-    },
-    {
-      "title": "コールドカード盗難5カ月、盗まれたビットコインの行方　73％が未移動",
-      "link": "https://coinpost.jp/?p=752940",
-      "source": "CoinPost",
-      "published_at_utc": "2026-12-21T06:00:09+00:00",
-      "detected_at_utc": "2026-12-21T13:14:46.758858+00:00",
-      "baseline": {
-        "t": "2026-12-21T13:14:46.758858+00:00",
-        "price": 45122.88,
-        "funding_rate_pct": null,
-        "fear_greed_value": 14,
-        "volume_1h": 18453735.94
-      },
-      "checkpoints": {
-        "30m": {
-          "t": "2026-12-21T21:43:56.186568+00:00",
-          "price": 44806.61,
-          "funding_rate_pct": null,
-          "fear_greed_value": 14,
-          "volume_1h": 35212744.57,
-          "delta_price_pct": -0.7
-        },
-        "1h": {
-          "t": "2026-12-21T21:43:56.186568+00:00",
-          "price": 44806.61,
-          "funding_rate_pct": null,
-          "fear_greed_value": 14,
-          "volume_1h": 35212744.57,
-          "delta_price_pct": -0.7
-        },
-        "2h": {
-          "t": "2026-12-21T21:43:56.186568+00:00",
-          "price": 44806.61,
-          "funding_rate_pct": null,
-          "fear_greed_value": 14,
-          "volume_1h": 35212744.57,
-          "delta_price_pct": -0.7
-        },
-        "4h": {
-          "t": "2026-12-21T21:43:56.186568+00:00",
-          "price": 44806.61,
-          "funding_rate_pct": null,
-          "fear_greed_value": 14,
-          "volume_1h": 35212744.57,
-          "delta_price_pct": -0.7
-        }
-      },
-      "flags": [
-        "出来高急増（+91%）"
-      ],
-      "relevance": "medium",
-      "summary": "「コールドカード盗難5カ月、盗まれたビットコインの行方　73％が未移動」の報道後、BTCは4時間で-0.7%。Fear & Greedも14から14へ横ばい。出来高急増（+91%）の兆候が見られます。ただし相関の一致であり、因果関係は確定できません。",
-      "finalized": true
     }
   ],
-  "updated_at_utc": "2027-01-01T22:07:33.013867+00:00"
+  "updated_at_utc": "2027-01-02T02:41:38.752426+00:00"
 }
